@@ -1,5 +1,20 @@
 [
   {
+    "title": "El diario íntimo del Papa Francisco en Argentina: cuándo sale, cuánto cuesta y dónde comprarlo",
+    "slug": "el-diario-intimo-del-papa-francisco-en-argentina-cuando-sale",
+    "category": "economia",
+    "date": "2026-11-28",
+    "summary": "La publicación reúne anotaciones personales de Jorge Bergoglio y tendrá dos presentaciones en el mercado local, con distintos valores y fechas de disponibilidad.",
+    "link": "https://www.ambito.com/economia/el-diario-intimo-del-papa-francisco-argentina-cuando-sale-cuanto-cuesta-y-donde-comprarlo-n6349559",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "El costo de la transformación productiva: la economía perdió más de 31.500 empleadores y crece la brecha entre sectores",
     "slug": "el-costo-de-la-transformacion-productiva-la-economia-perdio-",
     "category": "economia",
@@ -59,6 +74,22 @@
       "economía",
       "argentina",
       "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Economía fría, deuda y elecciones, los riesgos que 3 gigantes financieros ven en Argentina",
+    "slug": "economia-fria-deuda-y-elecciones-los-riesgos-que-3-gigantes-",
+    "category": "economia",
+    "date": "2026-11-28",
+    "summary": "Pese al renovado optimismo del oficialismo, analistas financieros advierten por un nivel de actividad que no repunta y el manejo de los vencimientos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/economia/470061-3-grandes-riesgos-que-ven-tres-bancos-globales-para-la-economia-argentina",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "deuda"
     ],
     "featured": false,
     "related": []
@@ -126,6 +157,21 @@
     "related": []
   },
   {
+    "title": "El Banco de Japón pide proteger el dinero digital ante el avance de la IA",
+    "slug": "el-banco-de-japon-pide-proteger-el-dinero-digital-ante-el-av",
+    "category": "cripto",
+    "date": "2026-11-28",
+    "summary": "CriptoTendencia El Banco de Japón advierte sobre los riesgos de la IA en los sistemas de dinero digital y pide reforzar su seguridad y marco jurídico. La entrada El Banco de Japón pide proteger el dinero digital ante el avance de la IA se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/11/28/banco-japon-alerta-riesgos-dinero-digital-ia/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Cierran United Fidelity, la mayor quiebra bancaria de EE. UU. desde abril de 2024",
     "slug": "cierran-united-fidelity-la-mayor-quiebra-bancaria-de-ee-uu-d",
     "category": "cripto",
@@ -186,13 +232,28 @@
     "related": []
   },
   {
-    "title": "Alinea estima que GTA 6 vendió 53 millones de copias en su primera semana",
-    "slug": "alinea-estima-que-gta-6-vendio-53-millones-de-copias-en-su-p",
+    "title": "Vitalik Buterin acepta críticas a EIP-8037 y pide no acelerar Glamsterdam",
+    "slug": "vitalik-buterin-acepta-criticas-a-eip-8037-y-pide-no-acelera",
     "category": "cripto",
     "date": "2026-11-28",
-    "summary": "CriptoTendencia PlayStation 5 concentró el 75,7% de las copias, según Alinea. Take-Two solo publicó sus cifras del estreno y de las preventas.",
-    "link": "https://criptotendencia.com/2026/11/28/gta-6-53-millones-alinea-primera-semana/",
-    "source": "CriptoTendencia",
+    "summary": "Vitalik propone que los core developers de Ethereum asuman la responsabilidad de ayudar a las aplicaciones afectadas por cambios como la EIP-8037.",
+    "link": "https://www.criptonoticias.com/tecnologia/vitalik-buterin-acepta-criticas-a-eip-8037-pide/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Cierran United Fidelity Bank: mayor quiebra de un banco en EE.UU. desde 2024",
+    "slug": "cierran-united-fidelity-bank-mayor-quiebra-de-un-banco-en-ee",
+    "category": "cripto",
+    "date": "2026-11-28",
+    "summary": "El cierre de United Fidelity Bank costará USD 1. 830 millones al Fondo de Seguro de Depósitos de la FDIC.",
+    "link": "https://www.criptonoticias.com/finanzas/cierran-united-fidelity-bank-mayor-quiebra-banco-ee/",
+    "source": "CriptoNoticias",
     "tags": [
       "cripto",
       "bitcoin"
@@ -242,6 +303,21 @@
       "cripto",
       "bitcoin",
       "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Alinea estima que GTA 6 vendió 53 millones de copias en su primera semana",
+    "slug": "alinea-estima-que-gta-6-vendio-53-millones-de-copias-en-su-p",
+    "category": "cripto",
+    "date": "2026-11-28",
+    "summary": "CriptoTendencia PlayStation 5 concentró el 75,7% de las copias, según Alinea. Take-Two solo publicó sus cifras del estreno y de las preventas.",
+    "link": "https://criptotendencia.com/2026/11/28/gta-6-53-millones-alinea-primera-semana/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
     ],
     "featured": false,
     "related": []
@@ -1474,81 +1550,6 @@
     "summary": "CriptoTendencia El Senado francés rechazó un registro de billeteras propias desde €100. 000 y Suiza exige garantías para compartir datos sobre criptoactivos.",
     "link": "https://criptotendencia.com/2026/11/26/quien-guarda-datos-cripto-fisco-intermediarios/",
     "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Argentina prohíbe al Banco Central emitir dinero para financiar al Tesoro",
-    "slug": "argentina-prohibe-al-banco-central-emitir-dinero-para-financ",
-    "category": "cripto",
-    "date": "2026-11-26",
-    "summary": "Es ley: el Congreso impone un límite a una práctica monetaria que durante décadas contribuyó a deteriorar el poder adquisitivo del peso argentino.",
-    "link": "https://www.criptonoticias.com/finanzas/argentina-prohibe-banco-central-emitir-dinero-financiar-tesoro/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La reserva de bitcoin de EE. UU. quedó lista para votarse en la Cámara de Representantes",
-    "slug": "la-reserva-de-bitcoin-de-ee-uu-quedo-lista-para-votarse-en-l",
-    "category": "cripto",
-    "date": "2026-11-26",
-    "summary": "El proyecto de ley entró al calendario legislativo, aunque aún no tiene fecha asignada para su debate en el pleno.",
-    "link": "https://www.criptonoticias.com/regulacion/reserva-bitcoin-eeuu-lista-votarse-camara-representantes/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La IA abarata los cálculos cuánticos, pero solo en el papel",
-    "slug": "la-ia-abarata-los-calculos-cuanticos-pero-solo-en-el-papel",
-    "category": "cripto",
-    "date": "2026-11-26",
-    "summary": "La evidencia revela mejoras teóricas drásticas en diseños cuánticos, pero resultados más modestos cuando se ponen a prueba en hardware real.",
-    "link": "https://www.criptonoticias.com/tecnologia/ia-abarata-calculos-cuanticos-pero-solo-papel/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Expropiación o espionaje: el mapa de los ataques que rodean a bitcoin",
-    "slug": "expropiacion-o-espionaje-el-mapa-de-los-ataques-que-rodean-a",
-    "category": "cripto",
-    "date": "2026-11-26",
-    "summary": "Las capas de vigilancia y custodia enfrentan un riesgo geopolítico creciente que obliga a revisar dónde se confían los fondos.",
-    "link": "https://www.criptonoticias.com/seguridad-bitcoin/expropiacion-espionaje-mapa-ataques-rodean-a-bitcoin/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Hacienda rastrea criptomonedas para embargar a deudores en España",
-    "slug": "hacienda-rastrea-criptomonedas-para-embargar-a-deudores-en-e",
-    "category": "cripto",
-    "date": "2026-11-26",
-    "summary": "La OCDE destaca cómo España incorpora nuevas tecnologías a sus procedimientos de recaudación fiscal.",
-    "link": "https://www.criptonoticias.com/regulacion/hacienda-rastrea-criptomonedas-embargar-deudores-espana/",
-    "source": "CriptoNoticias",
     "tags": [
       "cripto",
       "bitcoin"
