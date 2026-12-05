@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transparencia y metodología | CotizaYa</title>
+<meta name="description" content="Cómo funciona CotizaYa: de dónde salen las cotizaciones, qué contenido se redacta con inteligencia artificial, qué límites tiene y cómo reportar un error.">
+<link rel="canonical" href="https://cotizaya.ar/metodologia">
+<style>
+:root{
+  --bg:#fbfaf7; --text:#1d2430; --muted:#5a6473; --line:#dcdfe5; --accent:#1d4e89; --note:#eef3f9;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#14181f; --text:#e6e9ee; --muted:#9aa4b2; --line:#2b323d; --accent:#7fb0ea; --note:#1b2330; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+nav a,.volver{font:15px/1.4 system-ui,sans-serif;color:var(--accent)}
+h1{font-size:2rem;line-height:1.2;margin:1.5rem 0 .5rem}
+h2{font-size:1.3rem;line-height:1.3;margin:2.5rem 0 .5rem}
+p,li{max-width:65ch}
+li{margin:.35rem 0}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.fecha{color:var(--muted);font:15px/1.4 system-ui,sans-serif;margin:0 0 1.5rem}
+.nota{background:var(--note);border-left:4px solid var(--accent);padding:.9rem 1.1rem;margin:1.5rem 0;border-radius:0 6px 6px 0}
+.nota p{margin:.3rem 0}
+.tabla{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font:15px/1.5 system-ui,sans-serif;min-width:30rem}
+th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<a class="volver" href="/">Volver a CotizaYa</a>
+
+<h1>Transparencia y metodología</h1>
+<p class="fecha">Última revisión: 3 de diciembre de 2026</p>
+
+<p>CotizaYa muestra cotizaciones del dólar y otras monedas en Argentina, con conversores, historial y noticias económicas. Esta página explica, sin vueltas, de dónde sale cada cosa, qué parte se redacta con inteligencia artificial (IA) y qué límites tiene el sitio hoy.</p>
+
+<div class="nota">
+<p><strong>En resumen:</strong> los valores numéricos vienen de fuentes externas y no los inventa la IA. La IA se usa para redactar textos (resúmenes, notas y explicaciones). Hoy no todos esos textos pasan por revisión humana.</p>
+</div>
+
+<h2>De dónde salen los datos</h2>
+<ul>
+<li><strong>Cotizaciones del dólar</strong> (blue, oficial, MEP, CCL, tarjeta, mayorista): se consultan a <a href="https://dolarapi.com" rel="noopener">DolarAPI</a>.</li>
+<li><strong>Criptomonedas:</strong> se consultan a <a href="https://www.coingecko.com" rel="noopener">CoinGecko</a>.</li>
+<li><strong>Últimos titulares:</strong> se toman de los feeds RSS de medios periodísticos. Cada titular enlaza a la nota original, que pertenece a su medio.</li>
+</ul>
+
+<h2>Qué calcula el sistema</h2>
+<p>Las diferencias entre cotizaciones (por ejemplo, la brecha entre el dólar blue y el oficial), las variaciones y las conversiones se calculan con código a partir de los datos anteriores. No las estima ni las escribe la IA.</p>
+
+<h2>Qué se redacta con IA</h2>
+<ul>
+<li><strong>Resumen del día:</strong> un texto breve que se genera automáticamente con un modelo de IA (Claude Haiku, de Anthropic) a partir de los valores del día.</li>
+<li><strong>Notas y explicaciones económicas:</strong> artículos sobre temas como el dólar, el monotributo o las percepciones, redactados con asistencia de IA.</li>
+<li><strong>Páginas históricas:</strong> incluyen párrafos contextuales generados con ayuda de scripts e IA, junto con los valores de cada fecha.</li>
+</ul>
+<p>Las páginas que contienen texto redactado con IA lo indican con un aviso.</p>
+
+<h2>Límites actuales</h2>
+<ul>
+<li>No todos los textos generados con IA son revisados por una persona antes de publicarse.</li>
+<li>Las fuentes externas pueden fallar o demorarse. Si una cotización no se actualiza, puede verse un valor anterior.</li>
+<li>El resumen del día describe lo que muestran los datos; no pretende explicar sus causas.</li>
+<li>Estamos armando un historial propio que conserve los resúmenes de cada día. Todavía está en construcción.</li>
+</ul>
+
+<h2>Qué información no es</h2>
+<p>El contenido de CotizaYa es informativo. No es asesoramiento financiero, legal ni impositivo. Antes de operar, verificá el valor en tu banco, casa de cambio o plataforma.</p>
+
+<h2>Cómo reportar un error</h2>
+<p>Si ves una cotización incorrecta, una cuenta mal hecha o un texto que no cuadra con los datos, escribinos a <a href="mailto:cotizayaargentina@gmail.com">cotizayaargentina@gmail.com</a> con el enlace de la página y qué viste. Corregimos lo que corresponda.</p>
+
+<h2>Publicidad</h2>
+<p>CotizaYa puede mostrar anuncios de Google AdSense. La publicidad no influye en las cotizaciones ni en el contenido. Más detalles en la <a href="/privacidad">política de privacidad</a>.</p>
+
+<p class="fecha">Actualizamos esta página cuando cambia algo de lo que describe.</p>
+</main>
+</body>
+</html>
