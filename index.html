@@ -244,6 +244,8 @@
   margin: 0;
   max-width: 780px;
 }
+.resumen-ia-note { font-size: 12px; line-height: 1.5; color: rgba(255,255,255,0.65); margin: 0; max-width: 780px; }
+.resumen-ia-note a { color: #60a5fa; }
 .resumen-diario-fecha {
   font-size: 11px;
   color: rgba(255,255,255,0.3);
@@ -383,13 +385,14 @@
     <section id="resumen-mercado" class="section">
       <div class="section-header">
         <h2>Resumen del día</h2>
-        <p class="section-subtitle">Análisis diario del mercado cambiario argentino.</p>
+        <p class="section-subtitle">Resumen diario generado con inteligencia artificial a partir de los datos del día.</p>
       </div>
       <div class="resumen-diario-card">
         <div class="resumen-diario-overlay">
           <div class="resumen-diario-badge">📊 Cierre del mercado</div>
           <p id="market-summary" class="resumen-diario-texto">Cargando resumen del mercado…</p>
           <span class="resumen-diario-fecha" id="resumen-fecha"></span>
+          <p class="resumen-ia-note">Cotizaciones de DolarAPI; los cálculos los hace el sistema y el texto lo redacta una IA (Claude Haiku). No pasa por revisión humana antes de publicarse. <a href="/metodologia">Cómo funciona CotizaYa</a>.</p>
         </div>
       </div>
     </section>
@@ -611,7 +614,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-  <p>© <span id="year"></span> CotizaYa · <a href="/privacy.html" style="color:inherit;opacity:0.7;">Privacidad</a> · <a href="/terms.html" style="color:inherit;opacity:0.7;">Términos</a> · <a href="/contact.html" style="color:inherit;opacity:0.7;">Contacto</a> · Información orientativa, no es asesoramiento financiero.</p>    
+  <p>© <span id="year"></span> CotizaYa · <a href="/privacy.html" style="color:inherit;opacity:0.7;">Privacidad</a> · <a href="/terms.html" style="color:inherit;opacity:0.7;">Términos</a> · <a href="/contact.html" style="color:inherit;opacity:0.7;">Contacto</a> · <a href="/metodologia" style="color:inherit;opacity:0.7;">Metodología</a> · Información orientativa, no es asesoramiento financiero.</p>    
     </div>
   </footer>
 
