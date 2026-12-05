@@ -329,14 +329,14 @@
 
   async function loadData(){
     try{
-      const [bR,oR,mR]=await Promise.all([
-        fetch('https://dolarapi.com/v1/dolares/blue'),
-        fetch('https://dolarapi.com/v1/dolares/oficial'),
-        fetch('https://dolarapi.com/v1/dolares/bolsa'),
-        fetch('https://dolarapi.com/v1/dolares/tarjeta'),
-        fetch('https://dolarapi.com/v1/dolares/mayorista')
-      ]);
-      const blue=await bR.json(), of=await oR.json(), mep=await mR.json();
+      const [bR,oR,mR,tR,yR]=await Promise.all([
+  fetch('https://dolarapi.com/v1/dolares/blue'),
+  fetch('https://dolarapi.com/v1/dolares/oficial'),
+  fetch('https://dolarapi.com/v1/dolares/bolsa'),
+  fetch('https://dolarapi.com/v1/dolares/tarjeta'),
+  fetch('https://dolarapi.com/v1/dolares/mayorista')
+]);
+const blue=await bR.json(), of=await oR.json(), mep=await mR.json(), tar=await tR.json(), may=await yR.json();
 
       blueVenta = blue.venta;
       document.getElementById('blue-compra').textContent=fmt(blue.compra);
