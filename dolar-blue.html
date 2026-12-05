@@ -116,6 +116,8 @@
     .breadcrumb { font-size: 13px; color: var(--muted, #888); padding: 12px 0 0; }
     .breadcrumb a { color: var(--accent, #2563eb); text-decoration: none; }
     .breadcrumb a:hover { text-decoration: underline; }
+    .ia-note { font-size: 13px; color: var(--muted, #888); text-align: center; max-width: 560px; margin: 12px auto 0; line-height: 1.5; }
+    .ia-note a { color: var(--accent, #2563eb); }
     @media (max-width: 480px) {
       .price-box { padding: 20px 24px; min-width: 130px; }
       .brecha-item { min-width: 100px; padding: 10px 14px; }
@@ -133,7 +135,6 @@
 </script>
 </head>
 <body>
-  <div style="background:#006400;color:white;text-align:center;padding:12px;font-size:15px;position:sticky;top:0;z-index:9999;">⚽ <strong>Radar Mundial</strong> — Pronósticos y datos gratis antes de cada partido. <a href="https://whatsapp.com/channel/0029VbCjv5I7oQhbdOpcfz2K?utm_source=cotizaya&utm_medium=banner&utm_campaign=radar-mundial" style="color:#FFD700;font-weight:bold;">→ Unirme gratis</a></div>
 
   <header class="topbar">
     <div class="container topbar-inner">
@@ -173,6 +174,7 @@
         </div>
       </div>
       <p class="price-timestamp">Actualizado: <span id="blue-timestamp">cargando…</span></p>
+      <p class="ia-note">Cotizaciones de DolarAPI; los cálculos los hace el sistema. Los textos explicativos de esta página fueron redactados con asistencia de inteligencia artificial. <a href="/metodologia">Cómo funciona CotizaYa</a>.</p>
     </section>
 
     <!-- BRECHA + COMPARACIÓN -->
@@ -293,7 +295,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© <span id="year"></span> CotizaYa · <a href="/privacy.html" style="color:inherit;opacity:0.7;">Privacidad</a> · <a href="/terms.html" style="color:inherit;opacity:0.7;">Términos</a> · <a href="/contact.html" style="color:inherit;opacity:0.7;">Contacto</a> · Información orientativa, no es asesoramiento financiero.</p>
+      <p>© <span id="year"></span> CotizaYa · <a href="/privacy.html" style="color:inherit;opacity:0.7;">Privacidad</a> · <a href="/terms.html" style="color:inherit;opacity:0.7;">Términos</a> · <a href="/contact.html" style="color:inherit;opacity:0.7;">Contacto</a> · <a href="/metodologia" style="color:inherit;opacity:0.7;">Metodología</a> · Información orientativa, no es asesoramiento financiero.</p>
     </div>
   </footer>
 
