@@ -860,7 +860,9 @@ async function loadNews() {
       return;
     }
 
-    statusEl.textContent = `Actualizado: ${new Date().toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit" })}`;
+    const fechasNoticias = items.map((it) => it.date).filter(Boolean).sort();
+    const ultimaNoticia = fechasNoticias[fechasNoticias.length - 1];
+    statusEl.textContent = ultimaNoticia ? `Titulares al ${ultimaNoticia.split("-").reverse().join("/")}` : "Titulares recientes";
 
     listEl.innerHTML = items
       .slice(0, CONFIG.DEFAULT_NEWS_LIMIT)
