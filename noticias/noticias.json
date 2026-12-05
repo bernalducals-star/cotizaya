@@ -1,5 +1,529 @@
 [
   {
+    "title": "La industria sigue sin repuntar: cae la demanda interna y crecen las dificultades financieras de las empresas",
+    "slug": "la-industria-sigue-sin-repuntar-cae-la-demanda-interna-y-cre",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "La actividad fabril mostró una leve mejora en octubre respecto del relevamiento del tercer trimestre, pero se mantuvo por debajo de los niveles de un año atrás. La caída de la demanda interna, las dificultades para afrontar pagos y el aumento de la morosidad condicionan al sector, mientras que las expectativas para 2027 volvieron a deteriorarse.",
+    "link": "https://www.ambito.com/economia/la-industria-sigue-repuntar-cae-la-demanda-interna-y-crecen-las-dificultades-financieras-las-empresas-n6352784",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Milei redobló las críticas contra la UCA por la medición de pobreza: sacó de contexto una frase y habló de \"operetas\"",
+    "slug": "milei-redoblo-las-criticas-contra-la-uca-por-la-medicion-de-",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El Presidente se metió en la polémica por la medición de la universidad al tomar una frase recortada de Agustín Salvia en la que reconocía un error en la muestra. Sin embargo, en la entrevista el sociólogo también aclaró que la falla no alteró los resultados, algo que el libertario evitó mencionar.",
+    "link": "https://www.ambito.com/economia/milei-redoblo-las-criticas-contra-la-uca-la-medicion-pobreza-saco-contexto-una-frase-y-hablo-operetas-n6352823",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "milei"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Gurúes de la city empeoraron sus pronósticos de 2026: inflación del 31,1% y crecimiento de apenas 0,6%",
+    "slug": "gurues-de-la-city-empeoraron-sus-pronosticos-de-2026-inflaci",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El último Relevamiento de Expectativas de Mercado (REM) del Banco Central mostró un nuevo deterioro de las perspectivas económicas. Los analistas elevaron al 31,1% la inflación prevista para este año, redujeron al 0,6% la estimación de crecimiento y corrigieron al alza sus proyecciones para el dólar, que superaría los $2.",
+    "link": "https://www.ambito.com/economia/gurues-la-city-empeoraron-sus-pronosticos-2026-inflacion-del-311-y-crecimiento-apenas-06-n6352822",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "inflación"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Plazo fijo: cuánto rinde colocar $1.000.000 durante 30 días",
+    "slug": "plazo-fijo-cuanto-rinde-colocar-1000000-durante-30-dias",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Las diferencias entre los bancos pueden cambiar bastante la ganancia final. Comparar los intereses permite aprovechar mejor los ahorros.",
+    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-rinde-colocar-1000000-30-dias-n6352277",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El dólar global cayó tras el informe de empleo de Estados Unidos",
+    "slug": "el-dolar-global-cayo-tras-el-informe-de-empleo-de-estados-un",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "La divisa estadounidense sigue impulsada por la incertidumbre en torno a la IA y las perspectivas de una Reserva Federal más restrictiva.",
+    "link": "https://www.ambito.com/uruguay/el-dolar-global-cayo-el-informe-empleo-estados-unidos-n6352473",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "La OCDE recortó su pronóstico de crecimiento para Argentina: prevé una suba menor al 1% en 2026",
+    "slug": "la-ocde-recorto-su-pronostico-de-crecimiento-para-argentina-",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El organismo estima 0,8% de crecimiento para este año, disminuyendo del 1,8% que preveía en septiembre. Además, estipuló una inflación de 33% este año, la más alta entre los países que releva.",
+    "link": "https://www.ambito.com/economia/la-ocde-recorto-su-pronostico-crecimiento-argentina-preve-una-suba-menor-al-1-2026-n6352697",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar: los gurúes de la city elevaron sus estimaciones y ya lo ven por encima de los $2.000 en 2027",
+    "slug": "dolar-los-gurues-de-la-city-elevaron-sus-estimaciones-y-ya-l",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Tras la suba del 5% del dólar oficial en noviembre, los analistas del REM del Banco Central elevaron sus proyecciones cambiarias. Para el año electoral, anticipan que el tipo de cambio volverá a ganarle a la inflación.",
+    "link": "https://www.ambito.com/finanzas/dolar-los-gurues-la-city-elevaron-sus-estimaciones-y-ya-lo-ven-encima-los-2000-2027-n6352842",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "En qué invertir el aguinaldo: Cedears y bonos que recomienda la city para multiplicar el capital a largo plazo",
+    "slug": "en-que-invertir-el-aguinaldo-cedears-y-bonos-que-recomienda-",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Los expertos recomendaron invertir el aguinaldo en Cedears y bonos en pesos de largo plazo para construir patrimonio.",
+    "link": "https://www.ambito.com/finanzas/en-que-invertir-el-aguinaldo-cedears-y-bonos-que-recomienda-la-city-multiplicar-el-capital-largo-plazo-n6352736",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "bonos"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Wall Street recorta hasta un 26% los precios objetivo de los bancos argentinos: cuáles son sus apuestas para 2027",
+    "slug": "wall-street-recorta-hasta-un-26-los-precios-objetivo-de-los-",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El deterioro de la rentabilidad y el aumento del riesgo país presionan las valuaciones de las entidades financieras locales. Especialistas consultados por Ámbito analizan las condiciones necesarias para una recuperación bursátil y revelan qué acciones privilegian en sus carteras.",
+    "link": "https://www.ambito.com/finanzas/wall-street-recorta-un-26-los-precios-objetivo-los-bancos-argentinos-cuales-son-sus-apuestas-2027-n6352678",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Wall Street se hundió por la caída de las tecnológicas y los bonos subieron ante débiles datos de empleo",
+    "slug": "wall-street-se-hundio-por-la-caida-de-las-tecnologicas-y-los",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Los índices bursátiles de EEUU cayeron después de que un informe sobre el retraso de OpenAI respecto a sus metas internas generara dudas sobre la recuperación del sector de la inte",
+    "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-adelantan-un-fuerte-retroceso-el-nasdaq-declive-las-acciones-tecnologicas-n6352452",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "bonos"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este viernes 4 de diciembre",
+    "slug": "dolar-hoy-y-dolar-blue-hoy-minuto-a-minuto-a-cuanto-opera-es",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "onocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-viernes-4-diciembre-n6352443",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El BCRA compró casi u$s250 millones en la semana, el monto más importante desde octubre",
+    "slug": "el-bcra-compro-casi-us250-millones-en-la-semana-el-monto-mas",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Logró sumar u$s30 millones y encadenó tres jornadas consecutivas de intervención positiva, con un saldo de u$s129 millones en lo que va de diciembre. Las tenencias internacionales volvieron a superar los u$s49.",
+    "link": "https://www.ambito.com/finanzas/el-bcra-compro-casi-us250-millones-la-semana-el-monto-mas-importante-octubre-n6352799",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "bcra"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El dólar blue retrocedió en la primera semana de diciembre, tras un rally de $130 en noviembre",
+    "slug": "el-dolar-blue-retrocedio-en-la-primera-semana-de-diciembre-t",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El tipo de cambio informal perdió impulso y retrocedió $35 pesos en el comienzo del último mes del año. La brecha con el dólar oficial se achicó.",
+    "link": "https://www.ambito.com/finanzas/el-dolar-blue-cayo-la-primera-semana-diciembre-un-rally-130-noviembre-n6352800",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar blue hoy: a cuánto cerró este viernes 4 de diciembre",
+    "slug": "dolar-blue-hoy-a-cuanto-cerro-este-viernes-4-de-diciembre",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-viernes-4-diciembre-n6352749",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy viernes 4 de diciembre: cierran con vallas avenida Eduardo Molina, aquí las alternativas viales",
+    "slug": "en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-viernes-4-",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+    "link": "https://www.infobae.com/mexico/2026/12/04/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-viernes-4-de-diciembre/",
+    "source": "Infobae",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Martín Jaite y el futuro del Argentina Open: el posible cambio de sede, la nueva superficie y el sueño de llegar a ser un ATP 500",
+    "slug": "martin-jaite-y-el-futuro-del-argentina-open-el-posible-cambi",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El director del torneo analizó la transformación que podría experimentar el certamen porteño a partir de 2028, cuando se reconfigure el calendario del circuito. La continuidad en e",
+    "link": "https://www.infobae.com/deportes/2026/12/05/martin-jaite-y-el-futuro-del-argentina-open-el-posible-cambio-de-sede-la-nueva-superficie-y-el-sueno-de-llegar-a-ser-un-atp-500/",
+    "source": "Infobae",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Cuál será la inflación de diciembre y cómo cerrará 2026, según los analistas del REM",
+    "slug": "cual-sera-la-inflacion-de-diciembre-y-como-cerrara-2026-segu",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Las consultoras relevadas revisaron sus estimaciones levemente al alza para los últimos meses del año. Cómo empezará el IPC en 2027 (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/economia/471150-cual-sera-la-inflacion-de-diciembre-y-como-cerrara-2026-segun-los-analistas-del-rem",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "inflación"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El insólito producto que arrasa en Mercado Libre: no ropa ni celulares",
+    "slug": "el-insolito-producto-que-arrasa-en-mercado-libre-no-ropa-ni-",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Los reportes de la plataforma muestran fuerte contraste entre lo que más se compra por unidad y los artículos que lideran la facturación en pesos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/economia/471146-insolito-producto-que-arrasa-en-mercado-libre-no-es-ropa-ni-celulares",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar 2027: el mercado anticipa si habrá que prepararse para la \"trampa del verano\"",
+    "slug": "dolar-2027-el-mercado-anticipa-si-habra-que-prepararse-para-",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El Relevamiento de Expectativas de Mercado (REM) del Banco Central refleja la mayor tensión electoral. Qué puede pasar con el dólar hasta marzo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/finanzas/471139-el-bcra-difundio-nuevos-pronosticos-de-45-economistas-sobre-dolar",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El BCRA volvió a comprar dólares y ya suma casi u$s130 millones en lo que va del mes",
+    "slug": "el-bcra-volvio-a-comprar-dolares-y-ya-suma-casi-us130-millon",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El Banco Central encadenó así tres ruedas consecutivas con saldo positivo. En lo que va del año ya suma compras por u$s16.",
+    "link": "https://www.iprofesional.com/economia/471140-el-bcra-volvio-a-comprar-dolares-y-ya-suma-casi-130-millones-dolares-en-lo-que-va-del-mes",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar",
+      "bcra"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Wall Street operará 23 horas al día: qué cambia para inversores de acciones y Cedear",
+    "slug": "wall-street-operara-23-horas-al-dia-que-cambia-para-inversor",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El nuevo esquema de negociación casi continua cambiará la dinámica de los mercados internacionales. Cómo impactará en operaciones desde Argentina (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/finanzas/471127-wall-street-operara-23-horas-al-dia-que-cambia-para-inversores-de-acciones-y-cedear",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "BlackRock cambia su apuesta para 2027 y revela dónde ve oportunidades de inversión",
+    "slug": "blackrock-cambia-su-apuesta-para-2027-y-revela-donde-ve-opor",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "La mayor gestora de activos del mundo identificó los mercados y sectores con mayor potencial para los próximos 12 meses. Qué recomienda y qué evitar (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/finanzas/471160-blackrock-cambia-apuesta-para-2027-y-revela-donde-ve-oportunidades-de-inversion",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Plazo fijo: ranking de los bancos que más y menos pagan en diciembre",
+    "slug": "plazo-fijo-ranking-de-los-bancos-que-mas-y-menos-pagan-en-di",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Las tasas de interés de los depósitos a 30 días llegan al 24% anual en el comienzo del mes. Cuánto se puede ganar y qué entidades ofrecen más (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/finanzas/470686-plazo-fijo-ranking-de-los-bancos-que-mas-y-menos-pagan-en-diciembre",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Tenés u$s10.000 guardados: cuánto podés ganar sin venderlos y qué bancos pagan más",
+    "slug": "tenes-us10000-guardados-cuanto-podes-ganar-sin-venderlos-y-q",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Cuánto rinden los plazos fijos en dólares y qué alternativas existen para obtener ingresos sin desprenderse de la moneda estadounidense (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/finanzas/471077-plazo-fijo-en-dolares-2026-que-bancos-pagan-mas-tasa-y-cuanto-rinde",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "IA y computación cuántica: dos riesgos distintos para la criptografía",
+    "slug": "ia-y-computacion-cuantica-dos-riesgos-distintos-para-la-crip",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "CriptoTendencia El hallazgo de Anthropic no rompe la criptografía actual. Qué lo distingue del Q-Day y por qué el NIST pide acelerar la transición.",
+    "link": "https://criptotendencia.com/2026/12/05/ia-vs-computacion-cuantica-dos-amenazas-cifrado/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Saylor espera que Bitcoin retire firmas vulnerables sin reactivar monedas perdidas",
+    "slug": "saylor-espera-que-bitcoin-retire-firmas-vulnerables-sin-reac",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "CriptoTendencia Saylor espera que Bitcoin retire las firmas vulnerables y preserve el acceso de los dueños legítimos sin reactivar las monedas perdidas. La entrada Saylor espera que Bitcoin retire firmas vulnerables sin reactivar monedas perdidas se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/04/saylor-espera-que-bitcoin-retire-firmas-vulnerables-sin-reactivar-monedas-perdidas/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Q-Day: 5 puntos clave para entender qué es y por qué importa",
+    "slug": "q-day-5-puntos-clave-para-entender-que-es-y-por-que-importa",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "CriptoTendencia Descubre qué es el Q-Day, cuáles son los riesgos de la computación cuántica y cómo se prepara el mundo para proteger la seguridad digital. La entrada Q-Day: 5 puntos clave para entender qué es y por qué importa se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/04/q-day-5-puntos-clave-para-entender-que-es-y-por-que-importa/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Cloudflare adelanta a 2027 su transición poscuántica",
+    "slug": "cloudflare-adelanta-a-2027-su-transicion-poscuantica",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "CriptoTendencia Cloudflare adelanta a 2027 su transición poscuántica en tráfico y certificados web, mientras cada red cripto mantiene su propio calendario. La entrada Cloudflare adelanta a 2027 su transición poscuántica se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/04/cloudflare-adelanta-a-2027-su-transicion-poscuantica/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "IA en órbita, riesgos en juguetes y criptomonedas: las noticias clave de la semana",
+    "slug": "ia-en-orbita-riesgos-en-juguetes-y-criptomonedas-las-noticia",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "CriptoTendencia IA desde el espacio, Amazon retira juguetes inteligentes, nuevos desafíos de ciberseguridad y empresas que venden BTC para financiar innovación. La entrada IA en órbita, riesgos en juguetes y criptomonedas: las noticias clave de la semana se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/04/ia-en-orbita-riesgos-en-juguetes-y-criptomonedas-las-noticias-clave-de-la-semana-2/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Bitcoin podría blindar el 99,6% de su suministro frente a la amenaza cuántica en 16 días",
+    "slug": "bitcoin-podria-blindar-el-996-de-su-suministro-frente-a-la-a",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "No todos los BTC podrían ponerse a salvo: las monedas sin acceso a sus claves privadas quedarían fuera de la migración.",
+    "link": "https://www.criptonoticias.com/tecnologia/bitcoin-podria-blindar-99-6-su-suministro-frente/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "¿Encontró la IA una forma más rápida de vulnerar la criptografía de 256 bits?",
+    "slug": "encontro-la-ia-una-forma-mas-rapida-de-vulnerar-la-criptogra",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "El criptógrafo Alfred Menezes sospecha que la NSA podría conocer este método desde 2015, pero reconoce que se trata de una especulación.",
+    "link": "https://www.criptonoticias.com/tecnologia/encontro-ia-forma-mas-rapida-vulnerar-criptografia/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "¿Peligro real o miedo exagerado? Bitcoiners debaten sobre la amenaza cuántica",
+    "slug": "peligro-real-o-miedo-exagerado-bitcoiners-debaten-sobre-la-a",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "No hay consenso sobre la urgencia del problema, pero las propuestas para proteger las claves de Bitcoin ya están sobre la mesa.",
+    "link": "https://www.criptonoticias.com/comunidad/peligro-real-miedo-exagerado-bitcoiners-debaten-amenaza-cuantica/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Google retirará su confianza en ECDSA P-256: ¿qué implica para Bitcoin?",
+    "slug": "google-retirara-su-confianza-en-ecdsa-p-256-que-implica-para",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "La amenaza todavía no está demostrada, pero los avances atribuidos a la IA y las advertencias de expertos aceleran los preparativos.",
+    "link": "https://www.criptonoticias.com/tecnologia/google-retirara-su-confianza-ecdsa-implica-bitcoin/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Bitcoin pierde 60% desde su máximo histórico y cae por debajo de USD 48.000",
+    "slug": "bitcoin-pierde-60-desde-su-maximo-historico-y-cae-por-debajo",
+    "category": "cripto",
+    "date": "2026-12-04",
+    "summary": "Aunque no hay pruebas de ataques cuánticos contra Bitcoin, el mercado ya está reaccionando ante ese riesgo.",
+    "link": "https://www.criptonoticias.com/mercados/bitcoin-pierde-60-desde-su-maximo-historico-cae-precio/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Lo que se dice en las mesas: el desafiante dilema que enfrenta el BCRA en 2027",
     "slug": "lo-que-se-dice-en-las-mesas-el-desafiante-dilema-que-enfrent",
     "category": "economia",
@@ -262,22 +786,6 @@
     "related": []
   },
   {
-    "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este jueves 3 de diciembre",
-    "slug": "dolar-hoy-y-dolar-blue-hoy-minuto-a-minuto-a-cuanto-opera-es",
-    "category": "economia",
-    "date": "2026-12-03",
-    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-    "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-jueves-3-diciembre-n6352000",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
     "title": "Euro hoy y Euro blue hoy: a cuánto cotizó este jueves 3 de diciembre",
     "slug": "euro-hoy-y-euro-blue-hoy-a-cuanto-cotizo-este-jueves-3-de-di",
     "category": "economia",
@@ -400,21 +908,6 @@
       "economía",
       "argentina",
       "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Plazo fijo: ranking de los bancos que más y menos pagan en diciembre",
-    "slug": "plazo-fijo-ranking-de-los-bancos-que-mas-y-menos-pagan-en-di",
-    "category": "economia",
-    "date": "2026-12-03",
-    "summary": "Las tasas de interés de los depósitos a 30 días llegan al 24% anual en el comienzo del mes. Cuánto se puede ganar y qué entidades ofrecen más (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470686-plazo-fijo-ranking-de-los-bancos-que-mas-y-menos-pagan-en-diciembre",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
     ],
     "featured": false,
     "related": []
@@ -1048,495 +1541,6 @@
     "tags": [
       "cripto",
       "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "¿Puede la filosofía de Warren Buffett sobrevivir a la era de la Inteligencia Artificial?",
-    "slug": "puede-la-filosofia-de-warren-buffett-sobrevivir-a-la-era-de-",
-    "category": "cripto",
-    "date": "2026-12-02",
-    "summary": "CriptoTendencia El legado de Warren Buffett enfrenta una nueva era, donde la Inteligencia Artificial redefine las ventajas competitivas y la inversión. La entrada ¿Puede la filosofía de Warren Buffett sobrevivir a la era de la Inteligencia Artificial?",
-    "link": "https://criptotendencia.com/2026/12/02/puede-la-filosofia-de-warren-buffett-sobrevivir-a-la-era-de-la-inteligencia-artificial/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Reino Unido pide a los bancos planes para proteger su cifrado ante avances de la IA",
-    "slug": "reino-unido-pide-a-los-bancos-planes-para-proteger-su-cifrad",
-    "category": "cripto",
-    "date": "2026-12-02",
-    "summary": "CriptoTendencia El Banco de Inglaterra quiere acelerar la migración a la criptografía poscuántica y coordinar el cambio con los proveedores de la banca. La entrada Reino Unido pide a los bancos planes para proteger su cifrado ante avances de la IA se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/02/reino-unido-bancos-planes-cifrado-ia-criptografia/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Plazo fijo en dólares a 30 días: ¿conviene inmovilizar ahorros con las tasas actuales?",
-    "slug": "plazo-fijo-en-dolares-a-30-dias-conviene-inmovilizar-ahorros",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Los bancos ofrecen distintas ganancias para quienes buscan hacer rendir sus dólares. La diferencia entre las tasas y la disponibilidad del dinero son aspectos a considerar.",
-    "link": "https://www.ambito.com/economia/plazo-fijo-dolares-30-dias-conviene-inmovilizar-ahorros-las-tasas-actuales-n6351260",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La recaudación de noviembre registró una leve caída real, en medio de otro fuerte retroceso del IVA",
-    "slug": "la-recaudacion-de-noviembre-registro-una-leve-caida-real-en-",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Los ingresos tributarios reportados por ARCA alcanzaron en noviembre los $20,45 billones, con una suba nominal interanual del 31,4%, por debajo de la inflación estimada del 32,2% para el período. El resultado estuvo condicionado por una nueva y pronunciada caída real en la recaudación del IVA.",
-    "link": "https://www.ambito.com/la-recaudacion-noviembre-registro-una-leve-caida-real-medio-otro-fuerte-retroceso-del-iva-n6351438",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El Gobierno acordó con el BID un programa de u$s6.000 millones para inversiones y empleo en 2027",
-    "slug": "el-gobierno-acordo-con-el-bid-un-programa-de-us6000-millones",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "El esquema prevé u$s4. 000 millones para la Nación y las provincias y otros u$s2.",
-    "link": "https://www.ambito.com/el-gobierno-acordo-el-bid-un-programa-us6000-millones-inversiones-y-empleo-2027-n6351423",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La Unión Europea confirmó dos nuevas inversiones en Argentina y busca consolidarse en sectores estratégicos",
-    "slug": "la-union-europea-confirmo-dos-nuevas-inversiones-en-argentin",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "La primera será un préstamo para desarrollar un proyecto de cadenas de valor en el sector de materias primas, mientras que el segundo crédito estará destinado a un proyecto foresto",
-    "link": "https://www.ambito.com/economia/la-union-europea-confirmo-dos-nuevas-inversiones-la-argentina-n6351315",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El desafío de los vencimientos de deuda: cuántos dólares tendrá que conseguir el Gobierno mes a mes en 2027",
-    "slug": "el-desafio-de-los-vencimientos-de-deuda-cuantos-dolares-tend",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "El próximo año, Luis Caputo empezará a amortizar el acuerdo de Martín Guzmán con el FMI de 2022, quien a su vez había renegociado el convenio contraído por el propio Caputo durante",
-    "link": "https://www.ambito.com/economia/el-desafio-los-vencimientos-deuda-cuantos-dolares-tendra-que-conseguir-el-gobierno-mes-mes-2027-n6351216",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar",
-      "deuda"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La inflación en la zona euro cede a 3,7%, pero igual se espera una nueva suba de tasas",
-    "slug": "la-inflacion-en-la-zona-euro-cede-a-37-pero-igual-se-espera-",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "La inflación de la zona euro bajó a 3,7%, cerca del doble de la meta del BCE, y los mercados descuentan una sola suba más de tasas después de diciembre. En paralelo, el organismo renueva su cúpula: Lagarde deja la presidencia y Hernández de Cos asumirá en marzo.",
-    "link": "https://www.ambito.com/economia/la-inflacion-la-zona-euro-cede-37-pero-igual-se-espera-una-nueva-suba-tasas-n6351235",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina",
-      "inflación"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Referentes del mundo financiero y la política argentina despidieron a Warren Buffet",
-    "slug": "referentes-del-mundo-financiero-y-la-politica-argentina-desp",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "La muerte del legendario inversor estadounidense, a los 96 años, generó repercusiones entre empresarios, financistas y dirigentes argentinos e internacionales. Santiago Caputo, Gabriel Martino, Javier Timerman, Nacho Abuchdid y Tim Cook destacaron su trayectoria, su filosofía de inversión y su calidad humana.",
-    "link": "https://www.ambito.com/finanzas/warren-buffett-referentes-del-mundo-financiero-y-la-politica-argentina-lo-despidieron-las-redes-sociales-n6351492",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Mercado Libre obtuvo la licencia bancaria para operar como banco digital en la Argentina",
-    "slug": "mercado-libre-obtuvo-la-licencia-bancaria-para-operar-como-b",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "La aprobación permitirá sumar servicios como el pago de salarios y jubilaciones. La empresa aclaró que no habrá cambios inmediatos para los usuarios.",
-    "link": "https://www.ambito.com/finanzas/mercado-libre-obtuvo-la-licencia-bancaria-operar-como-banco-digital-la-argentina-n6351485",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El BCRA salió a evitar un nuevo apretón de liquidez y la city se pregunta qué pasará con las tasas en diciembre",
-    "slug": "el-bcra-salio-a-evitar-un-nuevo-apreton-de-liquidez-y-la-cit",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Con el motivo de evitar una disparada en las tasas cortas, el BCRA intervino para inyectar liquidez. Pese a ello, en las ruedas de pases siguió retirando pesos de circulación.",
-    "link": "https://www.ambito.com/finanzas/el-bcra-salio-evitar-un-nuevo-apreton-liquidez-y-la-city-se-pregunta-que-pasara-las-tasas-diciembre-n6351328",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "bcra"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Euro hoy y Euro blue hoy: a cuánto cotizó este martes 1 de diciembre",
-    "slug": "euro-hoy-y-euro-blue-hoy-a-cuanto-cotizo-este-martes-1-de-di",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Mirá a cuánto cotizan el euro oficial y el euro blue.",
-    "link": "https://www.ambito.com/finanzas/euro-hoy-y-euro-blue-hoy-cuanto-cotizo-este-martes-1-diciembre-n6351452",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Wall Street avanzó tras declaraciones del CEO de Nvidia sobre regulaciones que calmaron al mercado",
-    "slug": "wall-street-avanzo-tras-declaraciones-del-ceo-de-nvidia-sobr",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Los futuros de las acciones estadounidenses prolongaron su repunte por tercer día consecutivo, mientras que las acciones de Nvidia se dispararon después de que, presuntamente, Trum",
-    "link": "https://www.ambito.com/finanzas/wall-street-adelanta-una-nueva-jornada-al-alza-medio-rumores-una-participacion-eeuu-nvidia-n6351087",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Warren Buffett versus Wall Street: cuánto ganó con sus inversiones en casi 60 años",
-    "slug": "warren-buffett-versus-wall-street-cuanto-gano-con-sus-invers",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "El llamado Oráculo de Omaha convirtió a Berkshire Hathaway en uno de los mayores casos de creación de riqueza de la historia de los mercados (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470726-warren-buffett-versus-wall-street-cuanto-gano-con-sus-inversiones",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La soja fue clave para evitar una caída más grande de la recaudación impositiva",
-    "slug": "la-soja-fue-clave-para-evitar-una-caida-mas-grande-de-la-rec",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "La recaudación de impuestos cayó un 0,7% real en comparación interanual. Si no fuera por las exportaciones, la caída habría sido de 3,8% (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/economia/470724-la-soja-fue-clave-para-evitar-una-caida-mas-grande-de-la-recaudacion-impositiva",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Sueldos, jubilación y plazo fijo: qué cambia para usuarios de Mercado Pago que ya es banco",
-    "slug": "sueldos-jubilacion-y-plazo-fijo-que-cambia-para-usuarios-de-",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Con la autorización por parte del Banco Central, la billetera mejorará su oferta y permitirá cobrar sueldos y lanzar nuevos instrumentos financieros (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470717-que-cambiara-para-usuarios-de-mercado-pago-que-ya-es-banco",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Mercado Pago comenzará a operar como banco tras obtener la autorización del BCRA",
-    "slug": "mercado-pago-comenzara-a-operar-como-banco-tras-obtener-la-a",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "La empresa fundada por Marcos Galperin informó este martes que obtuvo la autorización del Banco Central para operar como entidad financiera (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/economia/470719-mercado-pago-comenzara-a-operar-como-banco-tras-obtener-la-autorizacion-del-bcra",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "bcra"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La Unión Europea busca acelerar inversiones en energía y minerales críticos de Argentina",
-    "slug": "la-union-europea-busca-acelerar-inversiones-en-energia-y-min",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Con el impulso del acuerdo UE-Mercosur y los beneficios del RIGI, Bruselas y el Gobierno buscan atraer capitales hacia Vaca Muerta, GNL, litio y cobre (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/energia/470701-la-union-europea-acelera-inversiones-en-energia-y-mineria-argentina",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Las acciones de YPF se disparan en Wall Street tras el histórico acuerdo Argentina LNG",
-    "slug": "las-acciones-de-ypf-se-disparan-en-wall-street-tras-el-histo",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Los ADR de la petrolera argentina trepan casi 8% en Wall Street, luego la firma del acuerdo con la italiana Eni y la firma emiratí XRG (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470673-acciones-de-ypf-se-dispararon-en-wall-street-tras-el-historico-acuerdo-argentina-lng",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Mercado Pago podría convertirse en el banco más grande con sus 25 millones de usuarios",
-    "slug": "mercado-pago-podria-convertirse-en-el-banco-mas-grande-con-s",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Si una parte sustancial migra desde el esquema de billetera virtual hacia cuentas bancarias, la compañía superaría a entidades tradicionales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470720-como-mercado-pago-puede-convertirse-el-banco-mas-grande-de-argentina",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Cuánto se gana con un plazo fijo tradicional en Banco Nación por $2 millones",
-    "slug": "cuanto-se-gana-con-un-plazo-fijo-tradicional-en-banco-nacion",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Ante la suba del dólar, los depósitos en pesos buscan, al menos, no perder contra la inflación. Cuánto se gana con $2 millones en un lapso de 30 días (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470644-cuanto-paga-un-plazo-fijo-banco-nacion-por-2-millones-de-pesos",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El BCRA arrancó diciembre sin compras, pero las reservas subieron casi u$s2.000 millones",
-    "slug": "el-bcra-arranco-diciembre-sin-compras-pero-las-reservas-subi",
-    "category": "economia",
-    "date": "2026-12-01",
-    "summary": "Un salto histórico en las reservas del Banco Central sorprendió al mercado, en una jornada marcada por tensión y movimiento cambiario (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470688-el-bcra-arranco-diciembre-sin-compras-pero-las-reservas-subieron-casi-2000-millones-dolares",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "reservas",
-      "bcra"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Bitso Business lanza pagos en euros con la stablecoin EURC para empresas de América Latina",
-    "slug": "bitso-business-lanza-pagos-en-euros-con-la-stablecoin-eurc-p",
-    "category": "cripto",
-    "date": "2026-12-01",
-    "summary": "CriptoTendencia Bitso Business permite a empresas latinoamericanas pagar en euros vía SEPA con EURC, una stablecoin bajo MiCA canjeable 1:1. La entrada Bitso Business lanza pagos en euros con la stablecoin EURC para empresas de América Latina se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/02/bitso-business-lanza-pagos-en-euros-con-la-stablecoin-eurc-para-empresas-de-america-latina/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Berkshire Hathaway: la huella de Warren Buffett en seis décadas de historia bursátil",
-    "slug": "berkshire-hathaway-la-huella-de-warren-buffett-en-seis-decad",
-    "category": "cripto",
-    "date": "2026-12-01",
-    "summary": "CriptoTendencia La evolución bursátil de Berkshire Hathaway refleja seis décadas de creación de riqueza y el extraordinario legado financiero de Warren Buffett. La entrada Berkshire Hathaway: la huella de Warren Buffett en seis décadas de historia bursátil se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/02/berkshire-hathaway-la-huella-de-warren-buffett-en-seis-decadas-de-historia-bursatil/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Empresas advierten que seguridad postcuántica no está resuelta tras estudio de Anthropic",
-    "slug": "empresas-advierten-que-seguridad-postcuantica-no-esta-resuel",
-    "category": "cripto",
-    "date": "2026-12-01",
-    "summary": "¿Y si los algoritmos diseñados para resistir a las computadoras cuánticas también tuvieran puntos débiles? Las empresas quieren comprobarlo.",
-    "link": "https://www.criptonoticias.com/tecnologia/empresas-advierten-seguridad-postcuantica-resuelta-anthropic/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Una falla en Electrum-LTC permite a atacantes desviar pagos de usuarios de Litecoin",
-    "slug": "una-falla-en-electrum-ltc-permite-a-atacantes-desviar-pagos-",
-    "category": "cripto",
-    "date": "2026-12-01",
-    "summary": "Una transacción pendiente puede esconder algo más que una demora: un movimiento fraudulento que espera que el usuario lo acelere.",
-    "link": "https://www.criptonoticias.com/seguridad-bitcoin/falla-electrum-ltc-permite-atacantes-desviar-pagos/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Muere Warren Buffett, el inversor que cuestionó el rumbo del dinero",
-    "slug": "muere-warren-buffett-el-inversor-que-cuestiono-el-rumbo-del-",
-    "category": "cripto",
-    "date": "2026-12-01",
-    "summary": "Su visión del dinero dejó una contradicción que sigue alimentando el debate económico.",
-    "link": "https://www.criptonoticias.com/comunidad/muere-warren-buffett-inversor-cuestiono-rumbo-dinero/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Noviembre rompe el récord de ciberataques contra la industria de las criptomonedas",
-    "slug": "noviembre-rompe-el-record-de-ciberataques-contra-la-industri",
-    "category": "cripto",
-    "date": "2026-12-01",
-    "summary": "La lista de incidentes incluye bancos, exchanges, wallets y protocolos que terminaron entre los principales objetivos de los atacantes.",
-    "link": "https://www.criptonoticias.com/seguridad-bitcoin/noviembre-rompe-record-ciberataques-industria-criptomonedas/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Alemania investiga si la IA logró vulnerar un cifrado clave para la seguridad digital",
-    "slug": "alemania-investiga-si-la-ia-logro-vulnerar-un-cifrado-clave-",
-    "category": "cripto",
-    "date": "2026-12-01",
-    "summary": "Una ruptura permitiría suplantar bancos, falsificar firmas y acceder a comunicaciones que hoy se consideran protegidas.",
-    "link": "https://www.criptonoticias.com/seguridad-bitcoin/alemania-investiga-si-ia-logro-vulnerar-cifrado-clave/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Economía en recesión: nuevas estimaciones privadas apuntan a una caída en octubre y un tibio crecimiento en 2026",
-    "slug": "economia-en-recesion-nuevas-estimaciones-privadas-apuntan-a-",
-    "category": "economia",
-    "date": "2026-11-30",
-    "summary": "Se siguen sumando las proyecciones de los analistas que calcularon un nuevo retroceso en la economía en el arranque del cuarto cuatrimestre.",
-    "link": "https://www.ambito.com/economia/recesion-nuevas-estimaciones-privadas-apuntan-una-caida-octubre-y-un-tibio-crecimiento-2026-n6350843",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El Banco de Japón se encamina a subir la tasa de interés a un nuevo máximo en más de 30 años",
-    "slug": "el-banco-de-japon-se-encamina-a-subir-la-tasa-de-interes-a-u",
-    "category": "economia",
-    "date": "2026-11-30",
-    "summary": "La inflación subyacente se acerca al 2% objetivo, por lo que la prioridad es su estabilidad. En ese marco, el banco central sigue vigilando los riesgos y adoptará medidas \"adecuadas\" de política monetaria.",
-    "link": "https://www.ambito.com/economia/el-banco-japon-se-encamina-subir-la-tasa-interes-un-nuevo-maximo-mas-30-anos-n6350827",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Salarios: uno a uno, los trabajadores que cobrarán aumentos y bonos de hasta $200.000 en diciembre",
-    "slug": "salarios-uno-a-uno-los-trabajadores-que-cobraran-aumentos-y-",
-    "category": "economia",
-    "date": "2026-11-30",
-    "summary": "Los incrementos salariales en la mayoría de los casos rondan entre el 1,5% y el 3,6%. A eso se sumarán montos fijos y el sueldo anual complementario.",
-    "link": "https://www.ambito.com/economia/salarios-uno-uno-los-trabajadores-que-cobraran-aumentos-y-bonos-200000-diciembre-n6350515",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina",
-      "bonos"
     ],
     "featured": false,
     "related": []
