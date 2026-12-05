@@ -1,5 +1,36 @@
 [
   {
+    "title": "Plazo fijo: cuánto se obtiene al colocar $500.000 en un plazo fijo",
+    "slug": "plazo-fijo-cuanto-se-obtiene-al-colocar-500000-en-un-plazo-f",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "Las entidades financieras ofrecen distintas tasas para depósitos tradicionales. Los intereses varían según la cantidad de días elegidos.",
+    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-se-obtiene-al-colocar-500000-un-plazo-fijo-n6352270",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Luis Caputo se despegó del endeudamiento durante el Gobierno de Mauricio Macri: \"Finanzas solo ejecuta la orden\"",
+    "slug": "luis-caputo-se-despego-del-endeudamiento-durante-el-gobierno",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "El funcionario sostuvo que la decisión de tomar deuda corresponde al Presidente y al titular de Economía, que definen el nivel de déficit fiscal.",
+    "link": "https://www.ambito.com/economia/luis-caputo-se-despego-del-endeudamiento-el-gobierno-mauricio-macri-finanzas-solo-ejecuta-la-orden-n6352976",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "deuda"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Domingo Cavallo reclamó el fin del cepo al dólar y explicó cómo reactivar la economía sin generar un \"efecto inflacionario\"",
     "slug": "domingo-cavallo-reclamo-el-fin-del-cepo-al-dolar-y-explico-c",
     "category": "economia",
@@ -111,16 +142,62 @@
     "related": []
   },
   {
-    "title": "Menos turnos, cambios en las fábricas y más importaciones: así es la metamorfosis de una industria clave que busca subsistir",
-    "slug": "menos-turnos-cambios-en-las-fabricas-y-mas-importaciones-asi",
+    "title": "Prisión preventiva para “El Pistache”, líder de La Unión Tepito: Fiscalía CDMX le imputa los delitos de narcomenudeo y cohecho",
+    "slug": "prision-preventiva-para-el-pistache-lider-de-la-union-tepito",
     "category": "economia",
     "date": "2026-12-05",
-    "summary": "Ante la apertura de la economía, los fabricantes argentinos de electrodomésticos redefinen sus estrategias. Qué deciden seguir produciendo a nivel local, qué traen del exterior, dó",
-    "link": "https://www.infobae.com/economia/2026/12/05/menos-turnos-cambios-en-las-fabricas-y-mas-importaciones-asi-es-la-metamorfosis-de-una-industria-clave-que-busca-subsistir/",
+    "summary": "David García Ramírez recuperó su libertad en julio y, cuatro meses después, un juez ordenó recluirlo de nueva cuenta tras calificar como legal su arresto",
+    "link": "https://www.infobae.com/mexico/2026/12/05/prision-preventiva-para-el-pistache-lider-de-la-union-tepito-fiscalia-cdmx-le-imputa-los-delitos-de-narcomenudeo-y-cohecho/",
     "source": "Infobae",
     "tags": [
       "economía",
       "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Exportaciones agroindustriales a la Unión Europea crecieron y superaron u$s4.850 millones",
+    "slug": "exportaciones-agroindustriales-a-la-union-europea-crecieron-",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "Entre enero y octubre de 2026 los envíos al bloque europeo alcanzaron 7 millones de toneladas y el 62% de los rubros mejoró su desempeño interanual (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/economia/471187-exportaciones-agroindustriales-a-la-union-europea-crecieron-y-superaron-us4-850-millones",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Ley de Competitividad Financiera: cómo funcionará la compra y venta de cupones de tarjetas",
+    "slug": "ley-de-competitividad-financiera-como-funcionara-la-compra-y",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "La Ley de Competitividad Financiera enviada al Congreso crea un título valor electrónico negociable bajo control de la CNV o el BCRA (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/economia/471188-ley-de-competitividad-financiera-como-funcionara-la-compra-y-venta-de-cupones-de-tarjetas",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "En un raro tuit, Caputo tomó distancia de la política de endeudamiento de Macri",
+    "slug": "en-un-raro-tuit-caputo-tomo-distancia-de-la-politica-de-ende",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "El ministro hizo referencia a una polémica entre el economista Domínguez y los periodistas, para recordar que no fue él quien decidió tomar deuda (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/economia/471164-en-un-raro-tuit-caputo-tomo-distancia-de-la-politica-de-endeudamiento-de-macri",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "deuda"
     ],
     "featured": false,
     "related": []
@@ -153,6 +230,21 @@
       "economía",
       "argentina",
       "inflación"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "USDT supera a ETH y queda segundo por capitalización, detrás de BTC",
+    "slug": "usdt-supera-a-eth-y-queda-segundo-por-capitalizacion-detras-",
+    "category": "cripto",
+    "date": "2026-12-05",
+    "summary": "CriptoTendencia El USDT de Tether pasó al segundo puesto por capitalización. La caída del ether explica el cruce, pese a que hay menos USDT en circulación.",
+    "link": "https://criptotendencia.com/2026/12/05/usdt-tether-supera-ethereum-capitalizacion-ether/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
     ],
     "featured": false,
     "related": []
@@ -220,13 +312,28 @@
     "related": []
   },
   {
-    "title": "Binance moverá fondos de sus billeteras frías ante el riesgo cuántico",
-    "slug": "binance-movera-fondos-de-sus-billeteras-frias-ante-el-riesgo",
+    "title": "Congelar a Satoshi: la guerra civil que Bitcoin todavía no necesita",
+    "slug": "congelar-a-satoshi-la-guerra-civil-que-bitcoin-todavia-no-ne",
     "category": "cripto",
     "date": "2026-12-05",
-    "summary": "CriptoTendencia Binance trasladará fondos entre sus billeteras frías y comprometió al menos $10 millones para investigación y pruebas poscuánticas. La entrada Binance moverá fondos de sus billeteras frías ante el riesgo cuántico se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/05/binance-movera-fondos-billeteras-frias-riesgo-cuantico/",
-    "source": "CriptoTendencia",
+    "summary": "Congelar hoy las monedas que no se mueven no protege a nadie de un robo, sino que lo comete por adelantado.",
+    "link": "https://www.criptonoticias.com/opinion/congelar-satoshi-guerra-civil-bitcoin/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Andreas Antonopoulos despierta ante el pánico en el mercado de Bitcoin",
+    "slug": "andreas-antonopoulos-despierta-ante-el-panico-en-el-mercado-",
+    "category": "cripto",
+    "date": "2026-12-05",
+    "summary": "El educador retirado del debate público explica por qué la amenaza cuántica no supone un peligro inmediato para Bitcoin.",
+    "link": "https://www.criptonoticias.com/comunidad/andreas-antonopoulos-despierta-ante-panico-mercado-bitcoin/",
+    "source": "CriptoNoticias",
     "tags": [
       "cripto",
       "bitcoin"
@@ -280,6 +387,36 @@
     "related": []
   },
   {
+    "title": "Menos turnos, cambios en las fábricas y más importaciones: así es la metamorfosis de una industria clave que busca subsistir",
+    "slug": "menos-turnos-cambios-en-las-fabricas-y-mas-importaciones-asi",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "Ante la apertura de la economía, los fabricantes argentinos de electrodomésticos redefinen sus estrategias. Qué deciden seguir produciendo a nivel local, qué traen del exterior, dó",
+    "link": "https://www.infobae.com/economia/2026/12/05/menos-turnos-cambios-en-las-fabricas-y-mas-importaciones-asi-es-la-metamorfosis-de-una-industria-clave-que-busca-subsistir/",
+    "source": "Infobae",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Binance moverá fondos de sus billeteras frías ante el riesgo cuántico",
+    "slug": "binance-movera-fondos-de-sus-billeteras-frias-ante-el-riesgo",
+    "category": "cripto",
+    "date": "2026-12-05",
+    "summary": "CriptoTendencia Binance trasladará fondos entre sus billeteras frías y comprometió al menos $10 millones para investigación y pruebas poscuánticas. La entrada Binance moverá fondos de sus billeteras frías ante el riesgo cuántico se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/05/binance-movera-fondos-billeteras-frias-riesgo-cuantico/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Desmienten que Satoshi Nakamoto haya movido sus bitcoins",
     "slug": "desmienten-que-satoshi-nakamoto-haya-movido-sus-bitcoins",
     "category": "cripto",
@@ -316,53 +453,6 @@
     "date": "2026-12-04",
     "summary": "La actividad fabril mostró una leve mejora en octubre respecto del relevamiento del tercer trimestre, pero se mantuvo por debajo de los niveles de un año atrás. La caída de la demanda interna, las dificultades para afrontar pagos y el aumento de la morosidad condicionan al sector, mientras que las expectativas para 2027 volvieron a deteriorarse.",
     "link": "https://www.ambito.com/economia/la-industria-sigue-repuntar-cae-la-demanda-interna-y-crecen-las-dificultades-financieras-las-empresas-n6352784",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Milei redobló las críticas contra la UCA por la medición de pobreza: sacó de contexto una frase y habló de \"operetas\"",
-    "slug": "milei-redoblo-las-criticas-contra-la-uca-por-la-medicion-de-",
-    "category": "economia",
-    "date": "2026-12-04",
-    "summary": "El Presidente se metió en la polémica por la medición de la universidad al tomar una frase recortada de Agustín Salvia en la que reconocía un error en la muestra. Sin embargo, en la entrevista el sociólogo también aclaró que la falla no alteró los resultados, algo que el libertario evitó mencionar.",
-    "link": "https://www.ambito.com/economia/milei-redoblo-las-criticas-contra-la-uca-la-medicion-pobreza-saco-contexto-una-frase-y-hablo-operetas-n6352823",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina",
-      "milei"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Gurúes de la city empeoraron sus pronósticos de 2026: inflación del 31,1% y crecimiento de apenas 0,6%",
-    "slug": "gurues-de-la-city-empeoraron-sus-pronosticos-de-2026-inflaci",
-    "category": "economia",
-    "date": "2026-12-04",
-    "summary": "El último Relevamiento de Expectativas de Mercado (REM) del Banco Central mostró un nuevo deterioro de las perspectivas económicas. Los analistas elevaron al 31,1% la inflación prevista para este año, redujeron al 0,6% la estimación de crecimiento y corrigieron al alza sus proyecciones para el dólar, que superaría los $2.",
-    "link": "https://www.ambito.com/economia/gurues-la-city-empeoraron-sus-pronosticos-2026-inflacion-del-311-y-crecimiento-apenas-06-n6352822",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina",
-      "inflación"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Plazo fijo: cuánto rinde colocar $1.000.000 durante 30 días",
-    "slug": "plazo-fijo-cuanto-rinde-colocar-1000000-durante-30-dias",
-    "category": "economia",
-    "date": "2026-12-04",
-    "summary": "Las diferencias entre los bancos pueden cambiar bastante la ganancia final. Comparar los intereses permite aprovechar mejor los ahorros.",
-    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-rinde-colocar-1000000-30-dias-n6352277",
     "source": "Ámbito",
     "tags": [
       "economía",
@@ -419,29 +509,13 @@
     "related": []
   },
   {
-    "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este viernes 4 de diciembre",
-    "slug": "dolar-hoy-y-dolar-blue-hoy-minuto-a-minuto-a-cuanto-opera-es",
-    "category": "economia",
-    "date": "2026-12-04",
-    "summary": "onocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-    "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-viernes-4-diciembre-n6352443",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
     "title": "Avanza la fusión entre VALO y PPI que cambiará el mapa financiero en la City",
     "slug": "avanza-la-fusion-entre-valo-y-ppi-que-cambiara-el-mapa-finan",
     "category": "economia",
     "date": "2026-12-04",
     "summary": "El acuerdo entre ambas firmas marca el nacimiento de un nuevo actor financiero, en un marco de compras y fusiones. Se concreta en 2027 (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
     "link": "https://www.iprofesional.com/finanzas/471163-avanza-la-fusion-entre-valo-y-ppi-que-revolucionara-el-mapa-financiero-en-la-city",
-    "source": "iProfesional",
+    "source": "iProfesional Finanzas",
     "tags": [
       "economía",
       "argentina"
@@ -488,6 +562,69 @@
     "summary": "El Relevamiento de Expectativas de Mercado (REM) del Banco Central refleja la mayor tensión electoral. Qué puede pasar con el dólar hasta marzo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
     "link": "https://www.iprofesional.com/finanzas/471139-el-bcra-difundio-nuevos-pronosticos-de-45-economistas-sobre-dolar",
     "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Milei redobló las críticas contra la UCA por la medición de pobreza: sacó de contexto una frase y habló de \"operetas\"",
+    "slug": "milei-redoblo-las-criticas-contra-la-uca-por-la-medicion-de-",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El Presidente se metió en la polémica por la medición de la universidad al tomar una frase recortada de Agustín Salvia en la que reconocía un error en la muestra. Sin embargo, en la entrevista el sociólogo también aclaró que la falla no alteró los resultados, algo que el libertario evitó mencionar.",
+    "link": "https://www.ambito.com/economia/milei-redoblo-las-criticas-contra-la-uca-la-medicion-pobreza-saco-contexto-una-frase-y-hablo-operetas-n6352823",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "milei"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Gurúes de la city empeoraron sus pronósticos de 2026: inflación del 31,1% y crecimiento de apenas 0,6%",
+    "slug": "gurues-de-la-city-empeoraron-sus-pronosticos-de-2026-inflaci",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "El último Relevamiento de Expectativas de Mercado (REM) del Banco Central mostró un nuevo deterioro de las perspectivas económicas. Los analistas elevaron al 31,1% la inflación prevista para este año, redujeron al 0,6% la estimación de crecimiento y corrigieron al alza sus proyecciones para el dólar, que superaría los $2.",
+    "link": "https://www.ambito.com/economia/gurues-la-city-empeoraron-sus-pronosticos-2026-inflacion-del-311-y-crecimiento-apenas-06-n6352822",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "inflación"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Plazo fijo: cuánto rinde colocar $1.000.000 durante 30 días",
+    "slug": "plazo-fijo-cuanto-rinde-colocar-1000000-durante-30-dias",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "Las diferencias entre los bancos pueden cambiar bastante la ganancia final. Comparar los intereses permite aprovechar mejor los ahorros.",
+    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-rinde-colocar-1000000-30-dias-n6352277",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este viernes 4 de diciembre",
+    "slug": "dolar-hoy-y-dolar-blue-hoy-minuto-a-minuto-a-cuanto-opera-es",
+    "category": "economia",
+    "date": "2026-12-04",
+    "summary": "onocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-viernes-4-diciembre-n6352443",
+    "source": "Ámbito Finanzas",
     "tags": [
       "economía",
       "argentina",
@@ -1403,142 +1540,6 @@
     "tags": [
       "economía",
       "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El \"círculo vicioso\" del que habla la City y que a Caputo le impide bajar el riesgo país",
-    "slug": "el-circulo-vicioso-del-que-habla-la-city-y-que-a-caputo-le-i",
-    "category": "economia",
-    "date": "2026-12-03",
-    "summary": "Con el nivel de exigencia sobre las arcas del Banco Central, las dudas sobre el acceso a divisas y la fragilidad financiera se intensifican (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470862-que-es-el-circulo-vicioso-que-impide-que-baje-el-riesgo-pais-en-argentina",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "riesgo país"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Los grandes errores de Warren Buffett: cuando el Oráculo de Omaha también se equivocó",
-    "slug": "los-grandes-errores-de-warren-buffett-cuando-el-oraculo-de-o",
-    "category": "cripto",
-    "date": "2026-12-03",
-    "summary": "CriptoTendencia Las inversiones fallidas y las oportunidades perdidas de Warren Buffett revelan las limitaciones y enseñanzas de su filosofía financiera. La entrada Los grandes errores de Warren Buffett: cuando el Oráculo de Omaha también se equivocó se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/03/los-grandes-errores-de-warren-buffett-cuando-el-oraculo-de-omaha-tambien-se-equivoco/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Elon Musk dice que Bitcoin está a salvo «por ahora»: ¿qué tendría que cambiar?",
-    "slug": "elon-musk-dice-que-bitcoin-esta-a-salvo-por-ahora-que-tendri",
-    "category": "cripto",
-    "date": "2026-12-03",
-    "summary": "CriptoTendencia Elon Musk dijo que los BTC están a salvo «por ahora». Dos propuestas explican cómo podría prepararse Bitcoin para el riesgo cuántico.",
-    "link": "https://criptotendencia.com/2026/12/03/elon-musk-dice-que-bitcoin-esta-a-salvo-por-ahora-que-tendria-que-cambiar/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Bitcoin cae por debajo de los $57.000 entre alertas poscuánticas y envíos a exchanges",
-    "slug": "bitcoin-cae-por-debajo-de-los-57000-entre-alertas-poscuantic",
-    "category": "cripto",
-    "date": "2026-12-03",
-    "summary": "CriptoTendencia Bitcoin cayó por debajo de los $57. 000 en una madrugada de alertas poscuánticas y grandes envíos a exchanges, sin un detonante confirmado.",
-    "link": "https://criptotendencia.com/2026/12/03/bitcoin-cae-por-debajo-de-los-57-000-entre-alertas-poscuanticas-y-envios-a-exchanges/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El Personaje de la Semana: las cuatro lecciones de Stephen Hawking",
-    "slug": "el-personaje-de-la-semana-las-cuatro-lecciones-de-stephen-ha",
-    "category": "cripto",
-    "date": "2026-12-03",
-    "summary": "CriptoTendencia Usar los límites como foco, desafiar el consenso con método y admitir el error: las cuatro lecciones que deja Stephen Hawking. La entrada El Personaje de la Semana: las cuatro lecciones de Stephen Hawking se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/03/el-personaje-de-la-semana-las-cuatro-lecciones-de-stephen-hawking/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Ocho tecnológicas piden acelerar la transición al cifrado poscuántico",
-    "slug": "ocho-tecnologicas-piden-acelerar-la-transicion-al-cifrado-po",
-    "category": "cripto",
-    "date": "2026-12-03",
-    "summary": "CriptoTendencia Ocho tecnológicas respaldan la migración al cifrado poscuántico, mientras EE. UU.",
-    "link": "https://criptotendencia.com/2026/12/03/ocho-tecnologicas-piden-acelerar-la-transicion-al-cifrado-poscuantico/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "«No ignoren esto»: CEO de Cloudflare alerta sobre la criptografía que usa Bitcoin",
-    "slug": "no-ignoren-esto-ceo-de-cloudflare-alerta-sobre-la-criptograf",
-    "category": "cripto",
-    "date": "2026-12-03",
-    "summary": "Los gigantes tecnológicos conocen descubrimientos que todavía no pueden revelar públicamente, pero que los llevan a exigir cambios urgentes.",
-    "link": "https://www.criptonoticias.com/seguridad-bitcoin/no-ignoren-ceo-cloudflare-alerta-criptografia-bitcoin/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Elon Musk: «Tu bitcoin está seguro (por ahora)»",
-    "slug": "elon-musk-tu-bitcoin-esta-seguro-por-ahora",
-    "category": "cripto",
-    "date": "2026-12-03",
-    "summary": "El empresario se pronunció tras la advertencia de las principales compañías tecnológicas del mundo sobre los riesgos criptográficos.",
-    "link": "https://www.criptonoticias.com/seguridad-bitcoin/elon-musk-bitcoin-seguro-ahora/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Bitcoin se desploma hacia su mínimo de 2026 tras advertencia de la NSA",
-    "slug": "bitcoin-se-desploma-hacia-su-minimo-de-2026-tras-advertencia",
-    "category": "cripto",
-    "date": "2026-12-03",
-    "summary": "Los riesgos criptográficos se suman a un escenario macroeconómico adverso y a la retirada del capital institucional.",
-    "link": "https://www.criptonoticias.com/mercados/bitcoin-desploma-minimo-2026-advertencia-nsa-criptografia-cuantica/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
     ],
     "featured": false,
     "related": []
