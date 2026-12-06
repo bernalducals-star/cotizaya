@@ -1,5 +1,20 @@
 [
   {
+    "title": "La industria textil cayó 18,6% en el año y las importaciones de indumentaria alcanzaron un récord histórico",
+    "slug": "la-industria-textil-cayo-186-en-el-ano-y-las-importaciones-d",
+    "category": "economia",
+    "date": "2026-12-06",
+    "summary": "La caída del consumo interno y la apertura comercial profundizaron el deterioro del sector, que opera con casi el 60% de su capacidad productiva ociosa.",
+    "link": "https://www.ambito.com/economia/la-industria-textil-cayo-186-el-ano-y-las-importaciones-indumentaria-alcanzaron-un-record-historico-n6353112",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "La economía argentina, a distintas velocidades: el sur lidera el crecimiento y registra el menor desempleo",
     "slug": "la-economia-argentina-a-distintas-velocidades-el-sur-lidera-",
     "category": "economia",
@@ -94,6 +109,53 @@
     "related": []
   },
   {
+    "title": "Caen los mercados: seis claves para proteger las inversiones y evitar errores en tiempos de volatilidad",
+    "slug": "caen-los-mercados-seis-claves-para-proteger-las-inversiones-",
+    "category": "economia",
+    "date": "2026-12-06",
+    "summary": "En medio de la creciente incertidumbre financiera global, los especialistas advierten sobre los riesgos de tomar decisiones impulsivas. Cuáles son los principales factores a tener en cuenta para administrar una cartera.",
+    "link": "https://www.ambito.com/finanzas/caen-los-mercados-seis-claves-proteger-las-inversiones-y-evitar-errores-tiempos-volatilidad-n6353107",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "A cuánto abre el dólar oficial tras el fin de semana largo luego de tocar un nuevo récord",
+    "slug": "a-cuanto-abre-el-dolar-oficial-tras-el-fin-de-semana-largo-l",
+    "category": "economia",
+    "date": "2026-12-06",
+    "summary": "Luego de marcar máximos en las primeras ruedas de diciembre, el billete minorista parte desde los $1. 645 en la reapertura del mercado cambiario (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/economia/471210-a-cuanto-abre-el-dolar-oficial-tras-el-fin-de-semana-largo-de-tocar-un-nuevo-record",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Banqueros y economistas prevén que el dólar aumentará más que los precios en 2027",
+    "slug": "banqueros-y-economistas-preven-que-el-dolar-aumentara-mas-qu",
+    "category": "economia",
+    "date": "2026-12-06",
+    "summary": "La última encuesta difundida por el BCRA pronostica que, aun con boom exportador, el tipo de cambio se moverá un 24,7% frente a una inflación de 23,5% (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/economia/471149-bancos-preven-que-el-dolar-subira-mas-que-los-precios-en-2027",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Juan Carlos de Pablo habló del dólar 2027 y lanzó una recomendación a los empresarios",
     "slug": "juan-carlos-de-pablo-hablo-del-dolar-2027-y-lanzo-una-recome",
     "category": "economia",
@@ -141,6 +203,36 @@
     "related": []
   },
   {
+    "title": "Ardoino cuestiona vender bitcoin por temor a la IA y Kiyosaki matiza su salida",
+    "slug": "ardoino-cuestiona-vender-bitcoin-por-temor-a-la-ia-y-kiyosak",
+    "category": "cripto",
+    "date": "2026-12-06",
+    "summary": "CriptoTendencia Kiyosaki dijo que volvería a comprar criptomonedas, sin dar fecha, y Raoul Pal defendió el trabajo de los desarrolladores en la transición. La entrada Ardoino cuestiona vender bitcoin por temor a la IA y Kiyosaki matiza su salida se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/06/ardoino-bitcoin-temor-ia-kiyosaki-matiza-venta/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Justicia de EE. UU. no ve pruebas penales contra Nvidia y su 10-Q sigue pendiente",
+    "slug": "justicia-de-ee-uu-no-ve-pruebas-penales-contra-nvidia-y-su-1",
+    "category": "cripto",
+    "date": "2026-12-06",
+    "summary": "CriptoTendencia Todd Blanche dijo que la pesquisa por el desvío de chips a China sigue abierta. Nvidia tiene hasta el miércoles para presentar su 10-Q.",
+    "link": "https://criptotendencia.com/2026/12/06/ee-uu-no-tiene-pruebas-penales-contra-nvidia-10-q-pendiente/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Cuánto costaría romper una clave de curva elíptica si se confirma el rumor",
     "slug": "cuanto-costaria-romper-una-clave-de-curva-eliptica-si-se-con",
     "category": "cripto",
@@ -178,6 +270,81 @@
     "summary": "CriptoTendencia La sencilla vida de Warren Buffett revela una extraordinaria paradoja entre su inmensa fortuna, sus hábitos cotidianos y su generosidad. La entrada Warren Buffett: el multimillonario que nunca necesitó vivir como uno se publicó primero en CriptoTendencia.",
     "link": "https://criptotendencia.com/2026/12/06/warren-buffett-el-multimillonario-que-nunca-necesito-vivir-como-uno/",
     "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "21 criptomonedas del top 100 registran mínimos históricos en una sola jornada",
+    "slug": "21-criptomonedas-del-top-100-registran-minimos-historicos-en",
+    "category": "cripto",
+    "date": "2026-12-06",
+    "summary": "El mercado bajista tiene un nuevo récord de duración y una cifra de pérdidas que supera la registrada en 2022.",
+    "link": "https://www.criptonoticias.com/mercados/21-criptomonedas-top-100-registran-minimos-historicos/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Bitcoin no cambió su criptografía: propuesta experimental se presentó como actualización",
+    "slug": "bitcoin-no-cambio-su-criptografia-propuesta-experimental-se-",
+    "category": "cripto",
+    "date": "2026-12-06",
+    "summary": "El nombre de una curva experimental se convirtió en anuncio de una actualización que Bitcoin todavía no ha aprobado.",
+    "link": "https://www.criptonoticias.com/tecnologia/bitcoin-no-cambio-criptografia-propuesta-experimental-activacion/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "La ola de propuestas cuánticas desata quejas por «spam de IA» en Bitcoin",
+    "slug": "la-ola-de-propuestas-cuanticas-desata-quejas-por-spam-de-ia-",
+    "category": "cripto",
+    "date": "2026-12-06",
+    "summary": "Las iniciativas para blindar a Bitcoin se multiplican, pero sus desarrolladores también empiezan a cuestionar qué llega a revisión.",
+    "link": "https://www.criptonoticias.com/tecnologia/ola-propuestas-cuanticas-desata-quejas-spam-ia-bitcoin/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El hashprice de Bitcoin cae por primera vez bajo USD 20 y marca un mínimo histórico",
+    "slug": "el-hashprice-de-bitcoin-cae-por-primera-vez-bajo-usd-20-y-ma",
+    "category": "cripto",
+    "date": "2026-12-06",
+    "summary": "El 90% de los modelos de equipos ASIC de Bitcoin no cubría la electricidad con el precio del 5 de diciembre.",
+    "link": "https://www.criptonoticias.com/mineria/hashprice-bitcoin-cae-primera-vez-bajo-usd-20-minimo-historico/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Si la IA facilita un ciberataque, ¿quién pagará los daños? Las empresas no lo saben",
+    "slug": "si-la-ia-facilita-un-ciberataque-quien-pagara-los-danos-las-",
+    "category": "cripto",
+    "date": "2026-12-06",
+    "summary": "Las empresas pueden reclamar al atacante, pero demostrar que el desarrollador de IA debe indemnizarlas es otro desafío.",
+    "link": "https://www.criptonoticias.com/tecnologia/ia-facilita-ciberataque-quien-pagara-danos-empresas-no-saben/",
+    "source": "CriptoNoticias",
     "tags": [
       "cripto",
       "bitcoin"
@@ -307,22 +474,6 @@
     "related": []
   },
   {
-    "title": "Luis Caputo se despegó del endeudamiento durante el Gobierno de Mauricio Macri: \"Finanzas solo ejecuta la orden\"",
-    "slug": "luis-caputo-se-despego-del-endeudamiento-durante-el-gobierno",
-    "category": "economia",
-    "date": "2026-12-05",
-    "summary": "El funcionario sostuvo que la decisión de tomar deuda corresponde al Presidente y al titular de Economía, que definen el nivel de déficit fiscal.",
-    "link": "https://www.ambito.com/economia/luis-caputo-se-despego-del-endeudamiento-el-gobierno-mauricio-macri-finanzas-solo-ejecuta-la-orden-n6352976",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina",
-      "deuda"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
     "title": "Dólar hoy: a cuánto cotiza este sábado 5 de diciembre",
     "slug": "dolar-hoy-a-cuanto-cotiza-este-sabado-5-de-diciembre",
     "category": "economia",
@@ -350,37 +501,6 @@
       "economía",
       "argentina",
       "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Banco Nación lanza nuevas financiaciones para la inversión en maquinaria agrícola y tasas bonificadas por fabricantes",
-    "slug": "banco-nacion-lanza-nuevas-financiaciones-para-la-inversion-e",
-    "category": "economia",
-    "date": "2026-12-05",
-    "summary": "La iniciativa contempla plazos de hasta 48 meses y permitirá adquirir maquinaria, equipos y bienes de capital. El fin es modernizar los procesos productivos y mejorar la competitividad de las empresas argentinas.",
-    "link": "https://www.ambito.com/finanzas/banco-nacion-lanza-nuevas-financiaciones-la-inversion-maquinaria-agricola-y-tasas-bonificadas-fabricantes-n6352913",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Liquidez y tasas bajo presión: la city advierte que la mayor prueba para el BCRA llegará en la segunda quincena de diciembre",
-    "slug": "liquidez-y-tasas-bajo-presion-la-city-advierte-que-la-mayor-",
-    "category": "economia",
-    "date": "2026-12-05",
-    "summary": "En medio de las presiones sobre el tipo de cambio y la creciente demanda de cobertura cambiaria, el BCRA administra un corredor de tasas para evitar sobresaltos. Sin embargo, el aumento estacional de la demanda de pesos en diciembre pondrá a prueba ese delicado equilibrio, especialmente durante la segunda quincena del mes.",
-    "link": "https://www.ambito.com/finanzas/liquidez-y-tasas-presion-la-city-advierte-que-la-mayor-prueba-el-bcra-llegara-la-segunda-quincena-diciembre-n6352726",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "bcra"
     ],
     "featured": false,
     "related": []
@@ -443,6 +563,53 @@
       "economía",
       "argentina",
       "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Luis Caputo se despegó del endeudamiento durante el Gobierno de Mauricio Macri: \"Finanzas solo ejecuta la orden\"",
+    "slug": "luis-caputo-se-despego-del-endeudamiento-durante-el-gobierno",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "El funcionario sostuvo que la decisión de tomar deuda corresponde al Presidente y al titular de Economía, que definen el nivel de déficit fiscal.",
+    "link": "https://www.ambito.com/economia/luis-caputo-se-despego-del-endeudamiento-el-gobierno-mauricio-macri-finanzas-solo-ejecuta-la-orden-n6352976",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "deuda"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Banco Nación lanza nuevas financiaciones para la inversión en maquinaria agrícola y tasas bonificadas por fabricantes",
+    "slug": "banco-nacion-lanza-nuevas-financiaciones-para-la-inversion-e",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "La iniciativa contempla plazos de hasta 48 meses y permitirá adquirir maquinaria, equipos y bienes de capital. El fin es modernizar los procesos productivos y mejorar la competitividad de las empresas argentinas.",
+    "link": "https://www.ambito.com/finanzas/banco-nacion-lanza-nuevas-financiaciones-la-inversion-maquinaria-agricola-y-tasas-bonificadas-fabricantes-n6352913",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Liquidez y tasas bajo presión: la city advierte que la mayor prueba para el BCRA llegará en la segunda quincena de diciembre",
+    "slug": "liquidez-y-tasas-bajo-presion-la-city-advierte-que-la-mayor-",
+    "category": "economia",
+    "date": "2026-12-05",
+    "summary": "En medio de las presiones sobre el tipo de cambio y la creciente demanda de cobertura cambiaria, el BCRA administra un corredor de tasas para evitar sobresaltos. Sin embargo, el aumento estacional de la demanda de pesos en diciembre pondrá a prueba ese delicado equilibrio, especialmente durante la segunda quincena del mes.",
+    "link": "https://www.ambito.com/finanzas/liquidez-y-tasas-presion-la-city-advierte-que-la-mayor-prueba-el-bcra-llegara-la-segunda-quincena-diciembre-n6352726",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "bcra"
     ],
     "featured": false,
     "related": []
@@ -1368,173 +1535,6 @@
     "tags": [
       "cripto",
       "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "California demanda a Kalshi por sus contratos deportivos",
-    "slug": "california-demanda-a-kalshi-por-sus-contratos-deportivos",
-    "category": "cripto",
-    "date": "2026-12-04",
-    "summary": "CriptoTendencia California pide frenar los contratos deportivos de Kalshi y reclama multas y restitución; la empresa defiende la jurisdicción federal. La entrada California demanda a Kalshi por sus contratos deportivos se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/04/california-demanda-a-kalshi-por-sus-contratos-deportivos/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El Personaje de la Semana: Stephen Hawking, el legado del hombre que vivió con tiempo prestado",
-    "slug": "el-personaje-de-la-semana-stephen-hawking-el-legado-del-homb",
-    "category": "cripto",
-    "date": "2026-12-04",
-    "summary": "CriptoTendencia Le dieron dos años de vida y vivió 55 más: hoy descansa entre Newton y Darwin. El legado de Stephen Hawking.",
-    "link": "https://criptotendencia.com/2026/12/04/el-personaje-de-la-semana-stephen-hawking-el-legado-del-hombre-que-vivio-con-tiempo-prestado/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Tether lanza VisionPsy2 y afirma que su modelo de 850M supera a rivales de Google",
-    "slug": "tether-lanza-visionpsy2-y-afirma-que-su-modelo-de-850m-super",
-    "category": "cripto",
-    "date": "2026-12-04",
-    "summary": "CriptoTendencia Tether presenta dos modelos de visión que procesan imágenes en el teléfono. En sus pruebas, VisionPsy2-850M superó a modelos de Google.",
-    "link": "https://criptotendencia.com/2026/12/04/tether-lanza-visionpsy2-y-afirma-que-su-modelo-de-850m-supera-a-rivales-de-google/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Bitcoin cayó a 50.000 dólares: ¿capitulación final o antesala de un nuevo desplome?",
-    "slug": "bitcoin-cayo-a-50000-dolares-capitulacion-final-o-antesala-d",
-    "category": "cripto",
-    "date": "2026-12-04",
-    "summary": "Mientras Metaplanet abre la puerta a vender parte de sus reservas de BTC, los analistas discrepan sobre la proximidad de un piso de mercado.",
-    "link": "https://www.criptonoticias.com/mercados/bitcoin-cae-50000-dolares-capitulacion-final-repunte/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La IA agrega una nueva amenaza al ciclo de cuatro años de bitcoin",
-    "slug": "la-ia-agrega-una-nueva-amenaza-al-ciclo-de-cuatro-anos-de-bi",
-    "category": "cripto",
-    "date": "2026-12-04",
-    "summary": "Los avances de IA no vulneraron Bitcoin, pero suman incertidumbre a un ciclo debilitado por la institucionalización y el menor impacto del halving.",
-    "link": "https://www.criptonoticias.com/opinion/ia-agrega-nueva-amenaza-ciclo-cuatro-anos-bitcoin/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Es hora de que Bitcoin demuestre de lo que está hecho",
-    "slug": "es-hora-de-que-bitcoin-demuestre-de-lo-que-esta-hecho",
-    "category": "cripto",
-    "date": "2026-12-04",
-    "summary": "La incertidumbre global, las amenazas cuánticas y la desconfianza de los mercados ponen a prueba la resiliencia de Bitcoin.",
-    "link": "https://www.criptonoticias.com/opinion/es-hora-bitcoin-demuestre-lo-esta-hecho/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Mercosur y UE ratificaron su alianza comercial, pero persisten los reclamos por barreras europeas",
-    "slug": "mercosur-y-ue-ratificaron-su-alianza-comercial-pero-persiste",
-    "category": "economia",
-    "date": "2026-12-03",
-    "summary": "El bloque sudamericano expresó su preocupación por medidas que afectan al acero y al agro. Ambas partes se comprometieron a respetar lo pactado.",
-    "link": "https://www.ambito.com/economia/mercosur-y-ue-ratificaron-su-alianza-comercial-pero-persisten-los-reclamos-barreras-europeas-n6352421",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Dólar bajo presión y poco margen para bajar las tasas: qué anticipan los bancos para 2027",
-    "slug": "dolar-bajo-presion-y-poco-margen-para-bajar-las-tasas-que-an",
-    "category": "economia",
-    "date": "2026-12-03",
-    "summary": "El sector financiero anticipa tensiones cambiarias de cara a las elecciones presidenciales, aunque confía en que el mayor ingreso de dólares por energía y minería contribuya a moderar la volatilidad. La incertidumbre electoral, la elevada presión impositiva y la morosidad limitan las perspectivas de una baja de las tasas de interés.",
-    "link": "https://www.ambito.com/economia/dolar-presion-y-poco-margen-bajar-las-tasas-que-anticipan-los-bancos-2027-n6352362",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Litio, energía e inteligencia artificial: Argentina y Corea del Sur buscan sellar una nueva alianza estratégica",
-    "slug": "litio-energia-e-inteligencia-artificial-argentina-y-corea-de",
-    "category": "economia",
-    "date": "2026-12-03",
-    "summary": "En la apertura del Foro de Comercio e Innovación Corea-ALC 2026, el titular del BID, Ilan Goldfajn, dijo que el organismo prevé destinar u$s18. 000 millones a la Argentina entre 2025 y 2027.",
-    "link": "https://www.ambito.com/economia/litio-energia-e-inteligencia-artificial-argentina-y-corea-del-sur-buscan-sellar-una-nueva-alianza-estrategica-n6352375",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandarán los proyectos",
-    "slug": "rigi-aseguran-que-las-pymes-argentinas-ya-producen-el-70-de-",
-    "category": "economia",
-    "date": "2026-12-03",
-    "summary": "El relevamiento fue realizado por ProPymes, el programa de desarrollo de proveedores del Grupo Techint. El estudio también señala que existen capacidades locales para desarrollar la oferta del 30% restante.",
-    "link": "https://www.ambito.com/economia/rigi-aseguran-que-las-pymes-argentinas-ya-producen-el-70-los-bienes-metalmecanicos-que-demandaran-los-proyectos-n6352240",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "CABA: aprueban una rebaja en ABL e Impuesto Inmobiliario y cambios en Ingresos Brutos para 2027",
-    "slug": "caba-aprueban-una-rebaja-en-abl-e-impuesto-inmobiliario-y-ca",
-    "category": "economia",
-    "date": "2026-12-03",
-    "summary": "La Legislatura porteña sancionó el Presupuesto 2027 y las leyes impositivas que tendrán impacto en las boletas de los servicios e impuestos locales. Uno por uno, todos los cambios.",
-    "link": "https://www.ambito.com/economia/caba-aprueban-una-rebaja-abl-e-impuesto-inmobiliario-y-cambios-ingresos-brutos-2027-n6352369",
-    "source": "Ámbito",
-    "tags": [
-      "economía",
-      "argentina"
     ],
     "featured": false,
     "related": []
