@@ -1,5 +1,489 @@
 [
   {
+    "title": "La canasta de crianza subió hasta 1,9% en noviembre, por encima de la inflación",
+    "slug": "la-canasta-de-crianza-subio-hasta-19-en-noviembre-por-encima",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "El componente de cuidado, que incluye el tiempo teórico requerido de cuidado, fue el que más aumentó, con una suba de 2,5%, según informó INDEC.",
+    "link": "https://www.ambito.com/economia/la-canasta-crianza-subio-19-noviembre-encima-la-inflacion-n6357111",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "inflación"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Cuenta remunerada o plazo fijo: qué conviene hacer con los pesos y cuál paga más",
+    "slug": "cuenta-remunerada-o-plazo-fijo-que-conviene-hacer-con-los-pe",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Con la posibilidad de generar intereses diarios desde el celular, cada vez más argentinos dejan sus ahorros en billeteras virtuales.",
+    "link": "https://www.ambito.com/economia/cuenta-remunerada-o-plazo-fijo-que-conviene-hacer-los-pesos-y-cual-paga-mas-n6356610",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "peso"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Salarios de bancarios: cuánto cobrarán en enero de 2027 tras el nuevo aumento",
+    "slug": "salarios-de-bancarios-cuanto-cobraran-en-enero-de-2027-tras-",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Los salarios del sector bancario continúan con el incremento que acompaña la inflación. Acumulan una importante mejora en lo que va de 2026 y de cara al año próximo.",
+    "link": "https://www.ambito.com/economia/salarios-bancarios-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6357047",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Luis Caputo informó que en noviembre hubo un superávit fiscal primario de $2 billones",
+    "slug": "luis-caputo-informo-que-en-noviembre-hubo-un-superavit-fisca",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "En los primeros 11 meses del año el Sector Público Nacional (SPN) acumula un superavit del 1,5% en línea con las metas acordadas con el FMI. En lo que va del año está sobrecumpliendo la meta anual con el FMI por unos $824.",
+    "link": "https://www.ambito.com/economia/luis-caputo-informo-que-noviembre-hubo-un-superavit-fiscal-primario-2-billones-n6357012",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "La inflación se desaceleró en todo el país: qué provincias quedaron por encima del IPC nacional",
+    "slug": "la-inflacion-se-desacelero-en-todo-el-pais-que-provincias-qu",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Detrás del bajo número hay diferencias fuertes entre rubros. Mientras los alimentos casi no se movieron, los servicios de la vivienda y la salud treparon con fuerza.",
+    "link": "https://www.ambito.com/economia/la-inflacion-se-desacelero-todo-el-pais-que-provincias-quedaron-encima-del-ipc-nacional-n6356998",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "inflación"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El dólar blue cayó por segunda rueda consecutiva y volvió a quedar debajo de los $1.700",
+    "slug": "el-dolar-blue-cayo-por-segunda-rueda-consecutiva-y-volvio-a-",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/el-dolar-blue-cayo-segunda-rueda-consecutiva-y-volvio-quedar-debajo-los-1700-n6357104",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este jueves 17 de diciembre",
+    "slug": "dolar-hoy-y-dolar-blue-hoy-minuto-a-minuto-a-cuanto-opera-es",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-jueves-17-diciembre-n6356804",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar hoy: a cuánto cerró este jueves 17 de diciembre",
+    "slug": "dolar-hoy-a-cuanto-cerro-este-jueves-17-de-diciembre",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-17-diciembre-n6357080",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar blue hoy: a cuánto cerró este jueves 17 de diciembre",
+    "slug": "dolar-blue-hoy-a-cuanto-cerro-este-jueves-17-de-diciembre",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-17-diciembre-n6357081",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El dólar mayorista avanzó sobre el cierre de la rueda y cortó con tres jornadas sin subas",
+    "slug": "el-dolar-mayorista-avanzo-sobre-el-cierre-de-la-rueda-y-cort",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "El tipo de cambio oficial repuntó en un escenario marcado por la renovación del swap con EEUU, la desaceleración de la inflación y el desembolso aprobado por el FMI.",
+    "link": "https://www.ambito.com/finanzas/dolar-el-mercado-cambiario-pone-prueba-la-calma-las-fuertes-compras-reservas-del-bcra-n6356811",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Bitcoin se dispara más de 7% y roza los u$s46.000 en una rueda positiva para los mercados globales",
+    "slug": "bitcoin-se-dispara-mas-de-7-y-roza-los-us46000-en-una-rueda-",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Las tasas, la regulación y la amenaza de la computación cuántica pesan sobre el sector. Zcash se despegó con una actualización contra la computación cuántica.",
+    "link": "https://www.ambito.com/finanzas/bitcoin-rebota-mas-4-y-llega-los-us45000-una-rueda-positiva-los-mercados-globales-n6356824",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "La inteligencia artificial impulsa la economía mundial, pero Fitch alerta por nuevos riesgos de inflación",
+    "slug": "la-inteligencia-artificial-impulsa-la-economia-mundial-pero-",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "La calificadora Fitch estima que el PBI mundial crecerá un 2,8% en 2026. Para 2027, elevó su pronóstico desde el 2,4% hasta el 2,6%.",
+    "link": "https://www.ambito.com/finanzas/la-inteligencia-artificial-impulsa-la-economia-mundial-pero-fitch-alerta-nuevos-riesgos-inflacion-n6356509",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "inflación"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "La Justicia de Argentina retira la tobillera electrónica a la expresidenta Fernández de Kirchner",
+    "slug": "la-justicia-de-argentina-retira-la-tobillera-electronica-a-l",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "",
+    "link": "https://www.infobae.com/america/agencias/2026/12/17/la-justicia-de-argentina-retira-la-tobillera-electronica-a-la-expresidenta-fernandez-de-kirchner/",
+    "source": "Infobae",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Acciones y bonos argentinos escalaron hasta 8% tras una lluvia de buenas noticias",
+    "slug": "acciones-y-bonos-argentinos-escalaron-hasta-8-tras-una-lluvi",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Subas generalizadas reflejan el optimismo de los inversores tras señales favorables de la Reserva Federal y la aceleración tecnológica global (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/finanzas/472547-acciones-y-bonos-argentinos-saltan-hasta-8-por-ciento-tras-lluvia-de-buenas-noticias",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "bonos"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Inflación mayorista: los precios no subieron en noviembre y Caputo destacó un dato clave",
+    "slug": "inflacion-mayorista-los-precios-no-subieron-en-noviembre-y-c",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Los precios mayoristas se mantuvieron estables en noviembre. Según el ministro de Economía, fue el resultado más bajo desde mayo 2025 (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/economia/472541-inflacion-mayorista-fue-del-0-por-ciento-y-caputo-destaco-un-dato-clave",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "inflación"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Experta en inversiones advierte que 2027 será \"movido\" para dólar y activos argentinos",
+    "slug": "experta-en-inversiones-advierte-que-2027-sera-movido-para-do",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Con el riesgo país cerca de 1. 000 puntos y sin LEFI, Jacqueline Maubré analiza por qué las elecciones de 2027 impactarán en el dólar y los activos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/finanzas/472259-riesgo-pais-record-historico-alerta-argentina-preocupa-mercados-diciembre-2026",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El CEDEAR inmobiliario que puede dispararse 15% en dólares y seduce a inversores",
+    "slug": "el-cedear-inmobiliario-que-puede-dispararse-15-en-dolares-y-",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Invertir desde Argentina en propiedades de Estados Unidos permite acceder a ingresos en dólares y diversificar con menor riesgo cambiario (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/finanzas/472424-cedear-inmobiliario-ganar-15-por-ciento-dolares-inversores-argentinos",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Láctea histórica recién reactivada volvió a paralizar su planta y debe millones en sueldos",
+    "slug": "lactea-historica-recien-reactivada-volvio-a-paralizar-su-pla",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Sudamericana de Lácteos frenó su fábrica en Santa Fe por falta de insumos. Empleados reclaman pagos y el dueño apunta al cierre de una cuenta bancaria (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/negocios/472477-lactea-historica-recien-reactivada-volvio-a-paralizar-su-planta",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El BCRA superó la meta máxima anual de compras y reservas anotaron récord en la era Milei",
+    "slug": "el-bcra-supero-la-meta-maxima-anual-de-compras-y-reservas-an",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "El Central ya superó los u$s17. 000 millones en compras, el escenario más optimista que se planteó para el año.",
+    "link": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "reservas",
+      "milei"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Caputo aclaró que el swap con EE.UU. se usará solo para intervenir en el dólar",
+    "slug": "caputo-aclaro-que-el-swap-con-eeuu-se-usara-solo-para-interv",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "El ministro de Economía respondió a consultas de periodistas y dijo también que negocia otro mecanismo para recomprar deuda. Milei respaldó el mensaje (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/finanzas/472533-caputo-aclaro-que-el-swap-con-eeuu-se-usara-solo-para-intervenir-en-el-dolar",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El dólar se mantiene estable, pero el mercado sigue atento a las reservas del BCRA",
+    "slug": "el-dolar-se-mantiene-estable-pero-el-mercado-sigue-atento-a-",
+    "category": "economia",
+    "date": "2026-12-17",
+    "summary": "Expectativa en el mercado por la estabilidad en la cotización informal y la expectativa de fuertes movimientos en los próximos días (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/finanzas/472525-el-dolar-se-mantiene-estable-pero-crece-la-atencion-sobre-las-reservas-y-la-deuda",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar",
+      "reservas"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Bitcoin hoy: BTC sube más del 4% y pone los $48.000 en el radar",
+    "slug": "bitcoin-hoy-btc-sube-mas-del-4-y-pone-los-48000-en-el-radar",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "CriptoTendencia Bitcoin extiende su recuperación tras rebotar desde la parte inferior del balance. Analizamos los niveles clave para la próxima sesión.",
+    "link": "https://criptotendencia.com/2026/12/17/bitcoin-hoy-btc-sube-mas-del-4-y-pone-los-48-000-en-el-radar-2/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "OpenAI busca un responsable de inversores minoristas ante una posible salida a bolsa",
+    "slug": "openai-busca-un-responsable-de-inversores-minoristas-ante-un",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "CriptoTendencia OpenAI ofrece hasta $325. 000 de salario base para crear un programa dirigido a inversores individuales, sin fijar una fecha de debut.",
+    "link": "https://criptotendencia.com/2026/12/17/openai-inversores-minoristas-vacante-salida-bolsa/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Flash 24/7 Wall Street: los chips encienden el mejor día del S&P 500 en semanas",
+    "slug": "flash-247-wall-street-los-chips-encienden-el-mejor-dia-del-s",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "CriptoTendencia Wall Street: Nasdaq +3,6%, S&P 500 +2,7% y Dow +1,8% impulsados por los semiconductores y Nvidia en la previa de Micron. La entrada Flash 24/7 Wall Street: los chips encienden el mejor día del S&P 500 en semanas se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/17/flash-24-7-wall-street-los-chips-encienden-el-mejor-dia-del-sp-500-en-semanas/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Stablecoins en el comercio exterior: América Latina se adelanta a las reglas",
+    "slug": "stablecoins-en-el-comercio-exterior-america-latina-se-adelan",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "CriptoTendencia Bolivia, Brasil, México y Argentina: así usan las empresas las stablecoins para importar y exportar mientras las reglas se definen. La entrada Stablecoins en el comercio exterior: América Latina se adelanta a las reglas se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/17/stablecoins-en-el-comercio-exterior-america-latina-se-adelanta-a-las-reglas/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Cinco claves del cierre del G20 de Miami",
+    "slug": "cinco-claves-del-cierre-del-g20-de-miami",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "CriptoTendencia Brasil no respaldó la Declaración de Doral y el G20 dejó sin reglas comunes la IA, mientras sigue pendiente la tregua entre EE. UU.",
+    "link": "https://criptotendencia.com/2026/12/17/g20-miami-cinco-claves-cierre-declaracion-de-doral/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Hackeo a la Agencia Tributaria de España expone datos de contribuyentes",
+    "slug": "hackeo-a-la-agencia-tributaria-de-espana-expone-datos-de-con",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "No hace falta conocer las contraseñas de una víctima para intentar engañarla: los datos de identificación pueden facilitar ataques personalizados.",
+    "link": "https://www.criptonoticias.com/seguridad-bitcoin/hackeo-agencia-tributaria-espana-expone-datos-contribuyentes/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia",
+    "slug": "el-dorado-y-tala-lanzan-prestamos-en-usdt-sin-colateral-en-b",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "La función se habilita de forma gradual y permite solicitar dinero desde el teléfono sin historial crediticio ni papeleo.",
+    "link": "https://www.criptonoticias.com/mercados/dorado-tala-prestamos-usdt-sin-colateral-bolivia/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "La defensa cuántica de Bitcoin reabre la guerra de bloques, y la pagarían sus nodos",
+    "slug": "la-defensa-cuantica-de-bitcoin-reabre-la-guerra-de-bloques-y",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "Agrandar los bloques para alojar las nuevas firmas obligaría a quien verifica la red a descargar y revisar mucho más.",
+    "link": "https://www.criptonoticias.com/tecnologia/cuantica-bitcoin-guerra-bloques-nodos/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Worldcoin dejó de escanear ojos en Argentina",
+    "slug": "worldcoin-dejo-de-escanear-ojos-en-argentina",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "El proyecto, que registró cerca de tres millones de personas en el país, se queda sin personal en territorio argentino.",
+    "link": "https://www.criptonoticias.com/tecnologia/worldcoin-dejo-escanear-ojos-argentina/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Sheinbaum destacó el cierre de 5 granjas clandestinas de minería de criptomonedas",
+    "slug": "sheinbaum-destaco-el-cierre-de-5-granjas-clandestinas-de-min",
+    "category": "cripto",
+    "date": "2026-12-17",
+    "summary": "La presidente de México atribuyó estas granjas a la delincuencia organizada y explicó que mantienen un monitoreo sobre el consumo eléctrico.",
+    "link": "https://www.criptonoticias.com/regulacion/sheinbaum-destaco-cierre-5-granjas-clandestinas-mineria-criptomonedas/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Los precios de los medicamentos duplicaron a la inflación en noviembre y los de venta libre saltaron 3,3%",
     "slug": "los-precios-de-los-medicamentos-duplicaron-a-la-inflacion-en",
     "category": "economia",
@@ -63,22 +547,6 @@
     "related": []
   },
   {
-    "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este jueves 17 de diciembre",
-    "slug": "dolar-hoy-y-dolar-blue-hoy-minuto-a-minuto-a-cuanto-opera-es",
-    "category": "economia",
-    "date": "2026-12-17",
-    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-    "link": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-jueves-17-diciembre-n6356804",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
     "title": "El dólar mayorista retrocede por tercera rueda al hilo tras las fuertes compras de reservas del BCRA",
     "slug": "el-dolar-mayorista-retrocede-por-tercera-rueda-al-hilo-tras-",
     "category": "economia",
@@ -107,22 +575,6 @@
       "economía",
       "argentina",
       "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La inteligencia artificial impulsa la economía mundial, pero Fitch alerta por nuevos riesgos de inflación",
-    "slug": "la-inteligencia-artificial-impulsa-la-economia-mundial-pero-",
-    "category": "economia",
-    "date": "2026-12-17",
-    "summary": "La calificadora Fitch estima que el PBI mundial crecerá un 2,8% en 2026. Para 2027, elevó su pronóstico desde el 2,4% hasta el 2,6%.",
-    "link": "https://www.ambito.com/finanzas/la-inteligencia-artificial-impulsa-la-economia-mundial-pero-fitch-alerta-nuevos-riesgos-inflacion-n6356509",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "inflación"
     ],
     "featured": false,
     "related": []
@@ -192,21 +644,6 @@
     "related": []
   },
   {
-    "title": "Láctea histórica recién reactivada volvió a paralizar su planta y debe millones en sueldos",
-    "slug": "lactea-historica-recien-reactivada-volvio-a-paralizar-su-pla",
-    "category": "economia",
-    "date": "2026-12-17",
-    "summary": "Sudamericana de Lácteos frenó su fábrica en Santa Fe por falta de insumos. Empleados reclaman pagos y el dueño apunta al cierre de una cuenta bancaria (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/negocios/472477-lactea-historica-recien-reactivada-volvio-a-paralizar-su-planta",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
     "title": "Empleo asalariado privado lleva 16 meses en baja y los salarios perdieron con la inflación",
     "slug": "empleo-asalariado-privado-lleva-16-meses-en-baja-y-los-salar",
     "category": "economia",
@@ -249,36 +686,6 @@
     "tags": [
       "economía",
       "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Stablecoins en el comercio exterior: América Latina se adelanta a las reglas",
-    "slug": "stablecoins-en-el-comercio-exterior-america-latina-se-adelan",
-    "category": "cripto",
-    "date": "2026-12-17",
-    "summary": "CriptoTendencia Bolivia, Brasil, México y Argentina: así usan las empresas las stablecoins para importar y exportar mientras las reglas se definen. La entrada Stablecoins en el comercio exterior: América Latina se adelanta a las reglas se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/17/stablecoins-en-el-comercio-exterior-america-latina-se-adelanta-a-las-reglas/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Cinco claves del cierre del G20 de Miami",
-    "slug": "cinco-claves-del-cierre-del-g20-de-miami",
-    "category": "cripto",
-    "date": "2026-12-17",
-    "summary": "CriptoTendencia Brasil no respaldó la Declaración de Doral y el G20 dejó sin reglas comunes la IA, mientras sigue pendiente la tregua entre EE. UU.",
-    "link": "https://criptotendencia.com/2026/12/17/g20-miami-cinco-claves-cierre-declaracion-de-doral/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
     ],
     "featured": false,
     "related": []
@@ -1141,410 +1548,6 @@
       "economía",
       "argentina",
       "inflación"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El FMI aprobó la tercera revisión del acuerdo con la Argentina y habilitó un desembolso de u$s900 millones",
-    "slug": "el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-la-argenti",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "El organismo destacó el sobrecumplimiento de la meta de reservas, la desaceleración de la inflación y los avances en las reformas estructurales. Otorgó un waiver por el incumplimiento de la pauta de superávit primario de junio y pidió acelerar el regreso a los mercados internacionales de deuda.",
-    "link": "https://www.ambito.com/el-fmi-aprobo-la-tercera-revision-del-acuerdo-la-argentina-y-desembolsara-us900-millones-n6356298",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Las tasas reales pasan a terreno positivo y la city debate qué hará el BCRA ante la escasez de pesos",
-    "slug": "las-tasas-reales-pasan-a-terreno-positivo-y-la-city-debate-q",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "Esta semana escalaron tanto las tasas de los plazos fijos mayoristas, como las cauciones y los adelantos para empresas. El BCRA y el Gobierno se encuentran ante una persistente disyuntiva: impulsar la reactivación del crédito o evitar nuevos episodios de tensión cambiaria.",
-    "link": "https://www.ambito.com/finanzas/las-tasas-reales-pasan-terreno-positivo-y-la-city-debate-que-hara-el-bcra-la-escasez-pesos-n6356112",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "peso",
-      "bcra"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El índice de estabilidad financiera mejoró un 1,9% en la última semana y acumuló un avance del 5,5% en 2026",
-    "slug": "el-indice-de-estabilidad-financiera-mejoro-un-19-en-la-ultim",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "La mejora se explicó por la reducción a la mitad del volumen operado en títulos dólar linked, junto con la relativa estabilidad cambiaria y el stock de reservas acumulado durante e",
-    "link": "https://www.ambito.com/finanzas/el-indice-estabilidad-financiera-mejoro-un-19-la-ultima-semana-y-acumulo-un-avance-del-55-2026-n6356171",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El dólar oficial ya tiene nuevo techo de la banda para enero de 2027: ¿hasta cuánto podrá subir?",
-    "slug": "el-dolar-oficial-ya-tiene-nuevo-techo-de-la-banda-para-enero",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "La desaceleración del IPC al 1,5% moderará el ritmo de actualización de las bandas cambiarias durante el primer mes del año electoral.",
-    "link": "https://www.ambito.com/finanzas/el-dolar-oficial-ya-tiene-nuevo-techo-la-banda-enero-2027-hasta-cuanto-podra-subir-n6356260",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Euro hoy y Euro blue hoy: a cuánto cotizó este martes 15 de diciembre",
-    "slug": "euro-hoy-y-euro-blue-hoy-a-cuanto-cotizo-este-martes-15-de-d",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "Mirá a cuánto cotizan el euro oficial y el euro blue.",
-    "link": "https://www.ambito.com/finanzas/euro-hoy-y-euro-blue-hoy-cuanto-cotizo-este-martes-15-diciembre-n6356274",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Los ADRs subieron hasta 8% de la mano de los bancos, mientras que el riesgo país cayó por primera vez en cinco ruedas",
-    "slug": "los-adrs-subieron-hasta-8-de-la-mano-de-los-bancos-mientras-",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "El indicador elaborado por JP Morgan cayó por debajo de los 950 puntos básicos tras la reunión que mantuvieron Luis Caputo y Scott Bessent en el marco del G20.",
-    "link": "https://www.ambito.com/finanzas/los-bonos-dolares-operan-mayoria-bajas-y-el-riesgo-pais-roza-los-1000-puntos-n6356008",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "riesgo país"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Estados Unidos anunció la renovación del swap con Argentina por u$s20.000 millones",
-    "slug": "estados-unidos-anuncio-la-renovacion-del-swap-con-argentina-",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "El secretario del Tesoro norteamericano Scott Bessent ratificó la renovación del swap y anticipó que el próximo año visitará el país (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/economia/472261-estados-unidos-anuncio-la-renovacion-del-swap-con-argentina-por-us20000-millones",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El FMI celebró baja de inflación, pero advirtió a Caputo que debe sumar más reservas",
-    "slug": "el-fmi-celebro-baja-de-inflacion-pero-advirtio-a-caputo-que-",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "El organismo aprobó la tercera revisión del programa económico argentino y destrabó el desembolso de u$s900 millones. Las variables que destacó (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/economia/472260-el-fmi-celebro-baja-de-inflacion-pero-advirtio-al-gobierno-que-debe-sumar-mas-reservas",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "inflación",
-      "reservas"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Revive el plazo fijo tradicional y ahora vuelve a rendir por encima de la inflación",
-    "slug": "revive-el-plazo-fijo-tradicional-y-ahora-vuelve-a-rendir-por",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "El escenario de tasas de hasta 24% de TNA y precios más bajos cambia la ecuación para quienes buscan proteger sus ahorros en pesos, según economistas (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/472252-plazo-fijo-gana-inflacion-economistas-alerta-clave-ahorristas-diciembre-2026",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "inflación"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Milei defendió su gestión ante inversores: \"Argentina va a destruir el riesgo país\"",
-    "slug": "milei-defendio-su-gestion-ante-inversores-argentina-va-a-des",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "Luego de su participación en el G20, el Presidente participó del Forum of the Americas del BID. Resaltó el dato de inflación y la baja de impuestos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/economia/472257-milei-defendio-su-gestion-ante-inversores-argentina-va-a-destruir-el-riesgo-pais",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "riesgo país",
-      "milei"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El inesperado aliado de Milei para bajar la inflación: por qué cayó el precio de la carne",
-    "slug": "el-inesperado-aliado-de-milei-para-bajar-la-inflacion-por-qu",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "La carne contiene la inflación en plena antesala de las fiestas. Menor consumo y cambios en la oferta ganadera, claves de un fenómeno poco habitual (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/economia/472253-asado-mas-barato-el-inesperado-aliado-de-milei-para-bajar-la-inflacion",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "inflación",
-      "milei"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Crisis en Efectivo Si: ¿caso aislado o refleja la situación de las compañías financieras?",
-    "slug": "crisis-en-efectivo-si-caso-aislado-o-refleja-la-situacion-de",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "El caso de Efectivo Sí refleja las dificultades de las financieras en un mercado golpeado por los incumplimientos de las familias. Datos preocupantes (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/finanzas/472238-crisis-efectivo-si-caso-aislado-o-refleja-la-situacion-de-las-companias-financieras",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Caputo celebra gracias a la deflación de la carne y a la vigencia de la \"vieja\" canasta",
-    "slug": "caputo-celebra-gracias-a-la-deflacion-de-la-carne-y-a-la-vig",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "Los bienes apenas se encarecieron 0,8% en noviembre, mientras los servicios subieron 2,8%. La alta ponderación de la carne bajó el promedio del IPC (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/economia/472236-caputo-festeja-gracias-a-la-caida-de-precios-de-la-carne-y-a-la-vieja-canasta",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El FMI aprobó la revisión del acuerdo con Argentina y girará u$s900 millones",
-    "slug": "el-fmi-aprobo-la-revision-del-acuerdo-con-argentina-y-girara",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "El Fondo Monetario aprobó la tercera revisión del acuerdo y destraba el desembolso. Los fondos ingresarán al Tesoro para afrontar vencimientos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/finanzas/472258-el-fmi-aprobo-la-revision-del-acuerdo-con-argentina-y-girara-us900-millones",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El BCRA realizó la compra más alta del mes y las reservas superaron los u$s50.000 millones",
-    "slug": "el-bcra-realizo-la-compra-mas-alta-del-mes-y-las-reservas-su",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "Tras varias jornadas sin operaciones, la entidad financiera aprovechó el repunte internacional y fortaleció su posición de activos externos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/472246-el-bcra-realizo-la-compra-mas-alta-del-mes-y-las-reservas-superaron-los-50000-millones-dolares",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "reservas",
-      "bcra"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "\"No logro entender\": Sturzenegger criticó a los bancos por las tasas de los créditos UVA",
-    "slug": "no-logro-entender-sturzenegger-critico-a-los-bancos-por-las-",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "Sturzenegger apunta a la brecha de condiciones entre clientes y el Estado para acceder a préstamos y plazos fijos indexados por inflación (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/472249-no-logro-entender-sturzenegger-critico-a-los-bancos-por-las-tasas-de-los-creditos-uva",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Instinct ya permite reservar hoteles de Booking.com y Expedia por chat",
-    "slug": "instinct-ya-permite-reservar-hoteles-de-bookingcom-y-expedia",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "CriptoTendencia Instinct abre un canal de reservas en EE. UU.",
-    "link": "https://criptotendencia.com/2026/12/16/instinct-booking-expedia-agentes-ia-reservas/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El bono de Japón a diez años toca su menor rendimiento en siete meses",
-    "slug": "el-bono-de-japon-a-diez-anos-toca-su-menor-rendimiento-en-si",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "CriptoTendencia Japón registró compras extranjeras netas de deuda a largo plazo por 17,3 billones de yenes en 2026, el mayor monto de la serie oficial. La entrada El bono de Japón a diez años toca su menor rendimiento en siete meses se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/16/bonos-japon-rendimiento-minimo-siete-meses-compras-extranjeras/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Geoffrey Hinton vuelve a Ai4 2027 como orador principal en Las Vegas",
-    "slug": "geoffrey-hinton-vuelve-a-ai4-2027-como-orador-principal-en-l",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "CriptoTendencia Ai4 2027 confirma a Geoffrey Hinton como orador principal: el Nobel vuelve a Las Vegas en agosto ante más de 20. 000 asistentes.",
-    "link": "https://criptotendencia.com/2026/12/16/geoffrey-hinton-vuelve-a-ai4-2027-como-orador-principal-en-las-vegas/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El Personaje de la Semana: Ole Kirk Christiansen y las grietas detrás del ladrillo LEGO",
-    "slug": "el-personaje-de-la-semana-ole-kirk-christiansen-y-las-grieta",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "CriptoTendencia Un ladrillo inspirado en un inventor inglés, batallas perdidas en tribunales y una casi quiebra: el lado oscuro de la historia de LEGO. La entrada El Personaje de la Semana: Ole Kirk Christiansen y las grietas detrás del ladrillo LEGO se publicó primero en CriptoTendencia.",
-    "link": "https://criptotendencia.com/2026/12/16/el-personaje-de-la-semana-ole-kirk-christiansen-y-las-grietas-detras-del-ladrillo-lego/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Circle pone fecha a su plan para proteger sus claves contra la computación cuántica",
-    "slug": "circle-pone-fecha-a-su-plan-para-proteger-sus-claves-contra-",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "El plan abarca mucho más que la stablecoin: también incluye EURC, una red propia y servicios de custodia y transferencias.",
-    "link": "https://www.criptonoticias.com/tecnologia/circle-pone-fecha-plan-proteger-claves-cuantica/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Bitcoin sufre una fuga de capital que no se veía desde 2022",
-    "slug": "bitcoin-sufre-una-fuga-de-capital-que-no-se-veia-desde-2022",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "Glassnode revela cómo reaccionaron los tenedores de bitcoin ante el desplome y por qué los inversionistas no protagonizaron la retirada.",
-    "link": "https://www.criptonoticias.com/mercados/bitcoin-sufre-fuga-capital-no-se-veia-glassnode/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Una IA ayuda a resolver un enigma de 35 años sobre tecnología que usa Bitcoin",
-    "slug": "una-ia-ayuda-a-resolver-un-enigma-de-35-anos-sobre-tecnologi",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "El trabajo explica por qué el azar puede ser mucho más que una herramienta matemática: también ayuda a proteger sistemas informáticos.",
-    "link": "https://www.criptonoticias.com/tecnologia/ia-ayuda-a-resolver-enigma-tecnologia-bitcoin/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El G20 deja fuera a bitcoin y las criptomonedas, aunque sus miembros las regulan",
-    "slug": "el-g20-deja-fuera-a-bitcoin-y-las-criptomonedas-aunque-sus-m",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "Bitcoin ya forma parte de las estrategias patrimoniales de varios Estados, pero sigue sin un lugar en la coordinación económica mundial.",
-    "link": "https://www.criptonoticias.com/comunidad/g20-deja-fuera-bitcoin-criptomonedas-miembros-regulacion/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Strategy reconoce que se excedió con la emisión de STRC",
-    "slug": "strategy-reconoce-que-se-excedio-con-la-emision-de-strc",
-    "category": "cripto",
-    "date": "2026-12-15",
-    "summary": "La empresa ahora necesita equilibrar tres frentes: comprar bitcoin, pagar dividendos y recomprar acciones preferentes.",
-    "link": "https://www.criptonoticias.com/mercados/strategy-reconoce-se-excedio-emision-strc/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Dólar blue hoy: a cuánto opera este martes 15 de diciembre",
-    "slug": "dolar-blue-hoy-a-cuanto-opera-este-martes-15-de-diciembre",
-    "category": "economia",
-    "date": "2026-12-15",
-    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
-    "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-15-diciembre-n6355906",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
     ],
     "featured": false,
     "related": []
