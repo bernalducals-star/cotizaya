@@ -242,7 +242,7 @@
   </header>
 
   <section class="hero">
-    <div class="hero-tag">Actualizado diariamente</div>
+    <div class="hero-tag">Referencia de cambio</div>
     <h1>PESO <span>URUGUAYO</span><br>A PESO ARG</h1>
     <p>Escribí el monto y el resultado aparece al instante</p>
   </section>
@@ -289,19 +289,19 @@
 
   <div class="info-wrap">
     <div class="info-card">
-      La cotización se calcula usando el tipo de cambio <strong>UYU/USD</strong> del mercado internacional cruzado con el dólar oficial argentino. El peso uruguayo cotiza alrededor de <strong>40–42 UYU por dólar</strong>, lo que lo hace una moneda relativamente estable en la región.
+      Referencia de venta de UYU en ARS según DolarAPI; la fecha mostrada corresponde al dato de la fuente.
     </div>
   </div>
 
   <section class="seo-section">
     <h2>¿Cuánto vale el peso uruguayo en Argentina?</h2>
-    <p>El peso uruguayo (UYU) es la moneda oficial de Uruguay y tiene una relación directa con el dólar estadounidense. Para calcular su equivalente en pesos argentinos, se toma el tipo de cambio UYU/USD del mercado internacional y se multiplica por la cotización del dólar oficial en Argentina.</p>
+    <p>Referencia de venta de UYU en ARS según DolarAPI; la fecha mostrada corresponde al dato de la fuente. No es una oferta de cambio garantizada.</p>
 
     <h2>Tabla de conversión: pesos uruguayos a pesos argentinos</h2>
-    <p>Estos son los montos más consultados de UYU a ARS, actualizados con la cotización del día:</p>
+    <p>Estos son los montos más consultados de UYU a ARS, calculados con el último dato válido:</p>
     <div class="rate-table-wrap">
       <table class="rate-table" id="rate-table">
-        <caption>Actualizado con la cotización oficial del día</caption>
+        <caption>Calculado con la referencia informada arriba</caption>
         <thead>
           <tr><th>Pesos uruguayos (UYU)</th><th>Pesos argentinos (ARS)</th></tr>
         </thead>
@@ -315,7 +315,7 @@
     <div>
       <div class="faq-item">
         <div class="faq-q">¿Cuánto son 100 pesos uruguayos en pesos argentinos?</div>
-        <div class="faq-a">El valor cambia día a día según la cotización oficial. Usá el conversor de arriba o la tabla para ver el monto actualizado al instante — 100 UYU equivalen a la cifra que ves reflejada en la fila correspondiente.</div>
+        <div class="faq-a">El valor cambia día a día según la cotización oficial. Usá el conversor de arriba o la tabla para calcular con la última referencia disponible — 100 UYU equivalen a la cifra que ves reflejada en la fila correspondiente.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Cuánto son 1000 pesos uruguayos en pesos argentinos?</div>
@@ -331,7 +331,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Con qué frecuencia se actualiza la cotización?</div>
-        <div class="faq-a">La cotización se actualiza diariamente usando datos del dólar oficial argentino y la paridad UYU/USD del mercado internacional.</div>
+        <div class="faq-a">Referencia de venta de UYU en ARS según DolarAPI; la fecha mostrada corresponde al dato de la fuente. Los datos pueden demorarse en fines de semana, feriados o interrupciones de las fuentes.</div>
       </div>
     </div>
   </section>
@@ -342,10 +342,7 @@
   </footer>
 
   <script>
-    // Fallback values
-    const UYU_USD_FALLBACK = 41.5;
-    let arsOficial = 0;
-    let currentRate = 0;
+    let currentRate = null;
     let direction = 'from-uyu';
 
     function fmt(n) { return '$' + Number(n).toLocaleString('es-AR', {minimumFractionDigits:0, maximumFractionDigits:2}); }
@@ -360,47 +357,28 @@
     function getRate() { return currentRate; }
 
     async function loadRates() {
-      let rate = null;
-      let timestamp = null;
-
-      // Intento 1: DolarAPI (datos en vivo)
+      currentRate = null;
+      const display = document.getElementById('rate-display');
+      const stamp = document.getElementById('rate-timestamp');
+      display.textContent = 'Consultando…';
+      stamp.textContent = '';
+      convert();
       try {
-        const r = await fetch('https://dolarapi.com/v1/cotizaciones/uyu');
-        if (r.ok) {
-          const data = await r.json();
-          if (data.venta && data.venta > 0) {
-            rate = data.venta;
-            timestamp = data.fechaActualizacion || null;
-          }
-        }
-      } catch(e) { /* silencioso, va al fallback */ }
-
-      // Intento 2: historial.json (fallback)
-      if (!rate) {
-        try {
-          const r = await fetch('/datos/historial.json');
-          const data = await r.json();
-          const latest = {};
-          for (const item of data) {
-            const src = (item.source||'').toLowerCase();
-            if (!latest[src] || item.date > latest[src].date) latest[src] = item;
-          }
-          arsOficial = latest['oficial']?.value_sell || 1462;
-          rate = arsOficial / UYU_USD_FALLBACK;
-          timestamp = latest['oficial']?.date || null;
-        } catch {
-          rate = 1462 / UYU_USD_FALLBACK;
-        }
-      }
-
-      currentRate = rate;
-      document.getElementById('rate-display').textContent = fmt(rate.toFixed(2));
-      if (timestamp) {
-        const tsEl = document.getElementById('rate-timestamp');
-        if (tsEl) tsEl.textContent = 'Actualizado: ' + new Date(timestamp).toLocaleString('es-AR');
+        const { getReferenceQuote } = await import('/js/cotizaciones-referencia.js?v=1');
+        const quote = await getReferenceQuote('UYU');
+        currentRate = quote.rate;
+        display.textContent = fmt(quote.rate);
+        stamp.textContent = quote.label;
+        buildRateTable(currentRate);
+      } catch (error) {
+        currentRate = null;
+        display.textContent = 'No disponible';
+        stamp.textContent = 'No pudimos obtener un dato válido. Volvé a cargar la página para reintentar.';
+        const tbody = document.getElementById('rate-table-body');
+        if (tbody) tbody.innerHTML = '<tr><td colspan="2">Cotización no disponible</td></tr>';
+        console.warn('Cotización UYU no disponible', error);
       }
       convert();
-      buildRateTable(rate);
     }
 
     function buildRateTable(rate) {
@@ -409,18 +387,24 @@
       if (!tbody) return;
       tbody.innerHTML = amounts.map(a => {
         const result = a * rate;
-        return '<tr><td class="rt-uyu">' + fmtNum(a) + ' UYU</td><td class="rt-ars">' + fmt(Math.round(result)) + '</td></tr>';
+        return '<tr><td class="rt-uyu">' + fmtNum(a) + ' UYU</td><td class="rt-ars">' + fmt(result) + '</td></tr>';
       }).join('');
     }
 
     function convert() {
       const raw = parseInput(document.getElementById('input-from').value);
-      const rate = getRate() || 1;
+      const rate = getRate();
+      if (!Number.isFinite(rate) || rate <= 0) {
+        const resultEl = document.getElementById('result-value');
+        resultEl.textContent = '—';
+        resultEl.classList.add('zero');
+        return;
+      }
       let result = direction === 'from-uyu' ? raw * rate : raw / rate;
       const el = document.getElementById('result-value');
       if (raw === 0) { el.textContent = '0'; el.classList.add('zero'); }
       else {
-        el.textContent = direction === 'from-uyu' ? fmt(Math.round(result)) : 'UYU ' + result.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+        el.textContent = direction === 'from-uyu' ? fmt(result) : 'UYU ' + result.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
         el.classList.remove('zero');
       }
     }

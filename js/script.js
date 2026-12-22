@@ -325,7 +325,12 @@ async function loadQuotes({ silent = false } = {}) {
 
   state.lastUpdateISO = nowISO();
   const lastUpdateEl = $("last-update");
-  if (lastUpdateEl) lastUpdateEl.textContent = new Date().toLocaleString("es-AR");
+  if (lastUpdateEl) {
+    // La hora del chequeo no representa la fecha de cotización de cada moneda.
+    if (lastUpdateEl.parentElement?.firstChild?.nodeType === Node.TEXT_NODE)
+      lastUpdateEl.parentElement.firstChild.nodeValue = "Última consulta: ";
+    lastUpdateEl.textContent = new Date().toLocaleString("es-AR", {timeZone:"America/Argentina/Buenos_Aires"});
+  }
 
   // Recalcular balances
   try { recalcBalancesUI(); } catch (e) { console.error("Balances: error recalculando", e); }
@@ -372,50 +377,30 @@ async function fetchFiatRatesWithFallback() {
   if (rEur.status === "fulfilled") out.eur = pickCompraVenta(rEur.value);
   if (rBrl.status === "fulfilled") out.brl = pickCompraVenta(rBrl.value);
 
-  // UYU, CLP, MXN: cruce via USD oficial (mismo método que los conversores)
-  const usdInArs = out.usd_oficial?.venta;
-  if (Number.isFinite(usdInArs) && usdInArs > 0) {
-    out.uyu_ars = usdInArs / 40;   // ~40 UYU por USD (verificado jun 2026)
-    out.clp_ars = usdInArs / 921;  // ~921 CLP por USD (verificado jun 2026)
-    out.mxn_ars = usdInArs / 18.5; // ~18.5 MXN por USD (verificado jun 2026)
+  // Misma fuente y cálculo que los conversores dedicados; no inventar datos.
+  out.referenceLabels = {};
+  try {
+    const { getReferenceQuote } = await import("./cotizaciones-referencia.js?v=1");
+    const references = await Promise.allSettled([
+      getReferenceQuote("UYU"),
+      getReferenceQuote("CLP"),
+      getReferenceQuote("MXN", {official: rOf.status === "fulfilled" ? rOf.value : null})
+    ]);
+    ["uyu", "clp", "mxn"].forEach((code, i) => {
+      const result = references[i];
+      if (result.status === "fulfilled") {
+        out[code + "_ars"] = result.value.rate;
+        out.referenceLabels[code] = result.value.label;
+      } else {
+        out[code + "_ars"] = null;
+        out.referenceLabels[code] = "Cotización no disponible";
+      }
+    });
+  } catch (e) {
+    console.warn("Referencias de monedas no disponibles", e);
   }
 
- /*
-  // MXN: cruce USD ARS / USD MXN
-  if (rUsdMxn.status === "fulfilled") {
-    const mx = rUsdMxn.value || {};
-    const usdInMxn = pickFixOrVenta(mx);
-    const usdInArs = out.usd_oficial?.venta;
-    if (Number.isFinite(usdInMxn) && usdInMxn > 0 && Number.isFinite(usdInArs) && usdInArs > 0) {
-      out.mxn_ars = usdInArs / usdInMxn; // 1 MXN en ARS
-    }
-  }
-*/
-
-/*
-  // PYG: cruce USD ARS / USD PYG (si existe py.dolarapi.com, si no, queda null)
-  if (rUsdPyg.status === "fulfilled") {
-    const py = rUsdPyg.value || {};
-    const usdInPyg = pickFixOrVenta(py); // cuantos PYG por 1 USD
-    const usdInArs = out.usd_oficial?.venta;
-    if (Number.isFinite(usdInPyg) && usdInPyg > 0 && Number.isFinite(usdInArs) && usdInArs > 0) {
-      out.pyg_ars = usdInArs / usdInPyg; // 1 PYG en ARS
-    }
-  }
-*/
-
-  // Fallback mínimo si algo vino null
-  const mock = getFiatRatesMock();
-  out.usd_oficial = out.usd_oficial || mock.usd_oficial;
-  out.usd_blue    = out.usd_blue    || mock.usd_blue;
-  out.usd_mep     = out.usd_mep     || mock.usd_mep;
-  out.eur         = out.eur         || mock.eur;
-  out.brl         = out.brl         || mock.brl;
-  out.uyu_ars     = (Number.isFinite(out.uyu_ars) && out.uyu_ars > 0) ? out.uyu_ars : mock.uyu_ars;
-  out.clp_ars     = (Number.isFinite(out.clp_ars) && out.clp_ars > 0) ? out.clp_ars : mock.clp_ars;
-  out.mxn_ars     = (Number.isFinite(out.mxn_ars) && out.mxn_ars > 0) ? out.mxn_ars : mock.mxn_ars;
-  // pyg_ars puede quedar null si no hay fuente, no rompe nada
-
+  // Si falta una fuente, se muestra '–'. No publicar valores de ejemplo.
   return out;
 }
 
@@ -426,21 +411,29 @@ function pickFixOrVenta(obj) {
   return Number.isFinite(venta) && venta > 0 ? venta : NaN;
 }
 
-function getFiatRatesMock() {
-  return {
-    usd_oficial: { compra: 900, venta: 940 },
-    usd_blue: { compra: 1200, venta: 1250 },
-    usd_mep: { compra: 1100, venta: 1120 },
-    eur: { compra: 950, venta: 1000 },
-    brl: { compra: 180, venta: 190 },
-    uyu_ars: 25,
-    clp_ars: 1,
-    mxn_ars: 55
+function pickCompraVenta(obj) {
+  const parse = (v) => {
+    if (typeof v === "string" && /^\d+(?:\.\d+)?$/.test(v.trim())) v = Number(v);
+    return typeof v === "number" && Number.isFinite(v) && v > 0 ? v : null;
   };
+  return { compra: parse(obj?.compra), venta: parse(obj?.venta) };
 }
 
-function pickCompraVenta(obj) {
-  return { compra: parseFloat(obj?.compra), venta: parseFloat(obj?.venta) };
+function paintReference(fiat, code) {
+  const el = $(code + "_ref");
+  if (!el) return;
+  const rate = fiat[code + "_ars"];
+  el.textContent = Number.isFinite(rate) && rate > 0 ? formatMoneyARS(rate) : "–";
+  const parent = el.closest("p");
+  if (!parent) return;
+  let note = $(code + "_ref_source");
+  if (!note) {
+    note = document.createElement("p");
+    note.className = "hint";
+    note.id = code + "_ref_source";
+    parent.insertAdjacentElement("afterend", note);
+  }
+  note.textContent = fiat.referenceLabels?.[code] || "Cotización no disponible";
 }
 
 function updateFiatUI(fiat, prevFiat) {
@@ -464,23 +457,7 @@ function updateFiatUI(fiat, prevFiat) {
   paintValueWithDelta("brl_compra", fiat.brl?.compra, p.brl?.compra, (n)=>formatMoneyARS(n));
   paintValueWithDelta("brl_venta",  fiat.brl?.venta,  p.brl?.venta,  (n)=>formatMoneyARS(n));
 
-  if (Number.isFinite(fiat.uyu_ars) && fiat.uyu_ars > 0) {
-    setText("uyu_ref", formatMoneyARS(fiat.uyu_ars));
-  } else {
-    setText("uyu_ref", "–");
-  }
-
-  if (Number.isFinite(fiat.clp_ars) && fiat.clp_ars > 0) {
-    setText("clp_ref", formatMoneyARS(fiat.clp_ars));
-  } else {
-    setText("clp_ref", "–");
-  }
-
-  if (Number.isFinite(fiat.mxn_ars) && fiat.mxn_ars > 0) {
-    setText("mxn_ref", formatMoneyARS(fiat.mxn_ars));
-  } else {
-    setText("mxn_ref", "–");
-  }
+  ["uyu", "clp", "mxn"].forEach(code => paintReference(fiat, code));
 
   // Si después agregás en HTML un span id="pyg_ref", esto lo mostrará
   if ($("pyg_ref")) {

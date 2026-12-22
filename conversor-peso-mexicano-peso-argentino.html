@@ -201,7 +201,7 @@
       <div class="flag-block" style="background:#f5f5f5"></div>
       <div class="flag-block" style="background:#ce1126"></div>
     </div>
-    <div class="hero-tag">● Actualizado diariamente</div>
+    <div class="hero-tag">Referencia de cambio</div>
     <h1>Peso <em>Mexicano</em><br>a Peso Argentino</h1>
     <p>Escribí el monto y el resultado aparece al instante</p>
   </section>
@@ -248,19 +248,19 @@
 
   <div class="info-wrap">
     <div class="info-card">
-      La cotización se calcula usando la paridad <strong>MXN/USD</strong> del mercado internacional (aprox. 17–18 MXN por dólar) cruzada con el dólar oficial argentino. El peso mexicano es una de las monedas más operadas de América Latina.
+      Referencia estimada calculada con DolarAPI (USD/ARS venta) y Frankfurter (MXN por USD). Se muestran ambas fechas de origen.
     </div>
   </div>
 
   <section class="seo-section">
     <h2>¿Cuánto vale el peso mexicano en Argentina?</h2>
-    <p>El peso mexicano (MXN) es una de las monedas más líquidas de América Latina. Para convertirlo a pesos argentinos, se usa la paridad MXN/USD del mercado cambiario internacional y se multiplica por el tipo de cambio oficial del dólar en Argentina.</p>
+    <p>Referencia estimada calculada con DolarAPI (USD/ARS venta) y Frankfurter (MXN por USD). Se muestran ambas fechas de origen. No es una oferta de cambio garantizada.</p>
 
     <h2>Tabla de conversión: pesos mexicanos a pesos argentinos</h2>
-    <p>Estos son los montos más consultados de MXN a ARS, actualizados con la cotización del día:</p>
+    <p>Estos son los montos más consultados de MXN a ARS, calculados con el último dato válido:</p>
     <div class="rate-table-wrap">
       <table class="rate-table" id="rate-table">
-        <caption>Actualizado con la cotización oficial del día</caption>
+        <caption>Calculado con la referencia informada arriba</caption>
         <thead>
           <tr><th>Pesos mexicanos (MXN)</th><th>Pesos argentinos (ARS)</th></tr>
         </thead>
@@ -274,7 +274,7 @@
     <div>
       <div class="faq-item">
         <div class="faq-q">¿Cuánto son 100 pesos mexicanos en pesos argentinos?</div>
-        <div class="faq-a">El valor varía día a día según la cotización oficial. Usá el conversor de arriba o la tabla para ver el monto actualizado al instante.</div>
+        <div class="faq-a">El valor varía día a día según la cotización oficial. Usá el conversor de arriba o la tabla para calcular con la última referencia disponible.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Cuánto son 1000 pesos mexicanos en pesos argentinos?</div>
@@ -290,7 +290,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Con qué frecuencia se actualiza?</div>
-        <div class="faq-a">La cotización se actualiza diariamente usando el dólar oficial argentino y la paridad MXN/USD del mercado internacional.</div>
+        <div class="faq-a">Referencia estimada calculada con DolarAPI (USD/ARS venta) y Frankfurter (MXN por USD). Se muestran ambas fechas de origen. Los datos pueden demorarse en fines de semana, feriados o interrupciones de las fuentes.</div>
       </div>
     </div>
   </section>
@@ -301,9 +301,7 @@
   </footer>
 
   <script>
-    const MXN_USD_FALLBACK = 17.5;
-    let arsOficial = 0;
-    let currentRate = 0;
+    let currentRate = null;
     let direction = 'from-mxn';
 
     function fmt(n) { return '$' + Number(n).toLocaleString('es-AR', {minimumFractionDigits:0,maximumFractionDigits:2}); }
@@ -317,23 +315,28 @@
     function getRate() { return currentRate; }
 
     async function loadRates() {
-      let rate = null, timestamp = null;
-      try {
-        const r = await fetch('https://dolarapi.com/v1/cotizaciones/mxn');
-        if (r.ok) { const data = await r.json(); if (data.venta > 0) { rate = data.venta; timestamp = data.fechaActualizacion; } }
-      } catch(e) {}
-      if (!rate) {
-        try {
-          const r = await fetch('/datos/historial.json'); const data = await r.json(); const latest = {};
-          for (const item of data) { const src=(item.source||'').toLowerCase(); if (!latest[src]||item.date>latest[src].date) latest[src]=item; }
-          arsOficial = latest['oficial']?.value_sell || 1462; rate = arsOficial / MXN_USD_FALLBACK; timestamp = latest['oficial']?.date;
-        } catch { rate = 1462 / MXN_USD_FALLBACK; }
-      }
-      currentRate = rate;
-      document.getElementById('rate-display').textContent = fmt(rate.toFixed(2));
-      if (timestamp) { const ts = document.getElementById('rate-timestamp'); if (ts) ts.textContent = 'Actualizado: ' + new Date(timestamp).toLocaleString('es-AR'); }
+      currentRate = null;
+      const display = document.getElementById('rate-display');
+      const stamp = document.getElementById('rate-timestamp');
+      display.textContent = 'Consultando…';
+      stamp.textContent = '';
       convert();
-      buildRateTable(rate);
+      try {
+        const { getReferenceQuote } = await import('/js/cotizaciones-referencia.js?v=1');
+        const quote = await getReferenceQuote('MXN');
+        currentRate = quote.rate;
+        display.textContent = fmt(quote.rate);
+        stamp.textContent = quote.label;
+        buildRateTable(currentRate);
+      } catch (error) {
+        currentRate = null;
+        display.textContent = 'No disponible';
+        stamp.textContent = 'No pudimos obtener un dato válido. Volvé a cargar la página para reintentar.';
+        const tbody = document.getElementById('rate-table-body');
+        if (tbody) tbody.innerHTML = '<tr><td colspan="2">Cotización no disponible</td></tr>';
+        console.warn('Cotización MXN no disponible', error);
+      }
+      convert();
     }
 
     function buildRateTable(rate) {
@@ -342,18 +345,24 @@
       if (!tbody) return;
       tbody.innerHTML = amounts.map(a => {
         const result = a * rate;
-        return '<tr><td class="rt-from">' + fmtNum(a) + ' MXN</td><td class="rt-ars">' + fmt(Math.round(result)) + '</td></tr>';
+        return '<tr><td class="rt-from">' + fmtNum(a) + ' MXN</td><td class="rt-ars">' + fmt(result) + '</td></tr>';
       }).join('');
     }
 
     function convert() {
       const raw = parseInput(document.getElementById('input-from').value);
-      const rate = getRate() || 1;
+      const rate = getRate();
+      if (!Number.isFinite(rate) || rate <= 0) {
+        const resultEl = document.getElementById('result-value');
+        resultEl.textContent = '—';
+        resultEl.classList.add('zero');
+        return;
+      }
       let result = direction==='from-mxn' ? raw*rate : raw/rate;
       const el = document.getElementById('result-value');
       if (raw===0) { el.textContent='0'; el.classList.add('zero'); }
       else {
-        el.textContent = direction==='from-mxn' ? fmt(Math.round(result)) : 'MXN '+result.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+        el.textContent = direction==='from-mxn' ? fmt(result) : 'MXN '+result.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
         el.classList.remove('zero');
       }
     }
