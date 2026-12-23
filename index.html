@@ -306,7 +306,7 @@
           Datos simples, sin humo, para que puedas decidir mejor qué hacer con tu dinero.
         </p>
         <p class="hero-update">
-          Última consulta: <span id="last-update">–</span>
+          Última consulta: <span id="last-update">–</span><br><small>Variación del dólar: frente al último cierre anterior disponible (hasta 4 días). Sin comparación, se muestra solo el precio.</small>
         </p>
       </div>
 
@@ -315,6 +315,7 @@
           <h2>Dólar Blue</h2>
           <p class="price">Compra: <span id="usd_blue_compra">–</span></p>
           <p class="price">Venta: <span id="usd_blue_venta">–</span></p>
+          <p class="hint" id="usd_blue_fecha_hero">Fecha de origen no disponible</p>
         </div>
 
         <div class="card hero-card">
@@ -364,18 +365,21 @@
           <h3>Dólar Oficial</h3>
           <p>Compra: <span id="usd_oficial_compra">–</span></p>
           <p>Venta: <span id="usd_oficial_venta">–</span></p>
+          <p class="hint" id="usd_oficial_fecha">Fecha de origen no disponible</p>
         </div>
 
         <div class="card">
           <h3>Dólar Blue</h3>
           <p>Compra: <span id="usd_blue_compra_card">–</span></p>
           <p>Venta: <span id="usd_blue_venta_card">–</span></p>
+          <p class="hint" id="usd_blue_fecha">Fecha de origen no disponible</p>
         </div>
 
         <div class="card">
           <h3>Dólar MEP</h3>
           <p>Compra: <span id="usd_mep_compra">–</span></p>
           <p>Venta: <span id="usd_mep_venta">–</span></p>
+          <p class="hint" id="usd_mep_fecha">Fecha de origen no disponible</p>
         </div>
       </div>
 
@@ -619,7 +623,7 @@
   </footer>
 
   <!-- Cache-buster para que no te tome el JS viejo en Netlify -->
- <script type="module" src="js/script.js?v=3"></script>
+ <script type="module" src="js/script.js?v=4"></script>
 <script>
   // En un vistazo — sincroniza desde IDs existentes
   function sincronizarVistazo() {
@@ -634,12 +638,10 @@
       const vz  = document.getElementById(vzId);
       if (!src || !vz) return;
       const observer = new MutationObserver(() => {
-        if (src.textContent && src.textContent !== '–') {
-          vz.textContent = src.textContent;
-        }
+        vz.textContent = src.textContent || "–";
       });
       observer.observe(src, { childList: true, subtree: true, characterData: true });
-      if (src.textContent && src.textContent !== '–') vz.textContent = src.textContent;
+      vz.textContent = src.textContent || "–";
     });
   }
   document.addEventListener('DOMContentLoaded', sincronizarVistazo);

@@ -33,7 +33,6 @@ const cache = {
 
 // Para variaciones % y flechas
 const prev = {
-  fiat: null,
   crypto: null
 };
 
@@ -272,37 +271,62 @@ function safeSetLocal(key, value) {
    Cotizaciones (Fiat + Cripto)
    ========================= */
 
-async function loadYesterdayRates() {
+// Fecha de mercado en Argentina, no fecha de la consulta.
+function marketDate(timestamp) {
+  const parsed = new Date(timestamp);
+  if (!timestamp || !Number.isFinite(parsed.getTime())) return null;
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Argentina/Buenos_Aires", year: "numeric", month: "2-digit", day: "2-digit"
+  }).formatToParts(parsed);
+  const field = key => parts.find(p => p.type === key)?.value;
+  return field("year") + "-" + field("month") + "-" + field("day");
+}
+
+let historicalCache = null;
+let historicalCacheAt = 0;
+async function loadHistoricalRates() {
+  // Una consulta por sesión cada 15 minutos, no descargar el archivo cada minuto.
+  if (historicalCache && Date.now() - historicalCacheAt < 15 * 60 * 1000) return historicalCache;
   try {
     const r = await fetch('/datos/historial.json', { cache: 'no-store' });
+    if (!r.ok) throw new Error("HTTP " + r.status);
     const data = await r.json();
-    const fechas = [...new Set(data.map(i => i.date))].sort();
-    if (fechas.length < 2) return null;
-    const ayer = fechas[fechas.length - 2];
-    const deAyer = data.filter(i => i.date === ayer);
-    const bySource = {};
-    for (const item of deAyer) bySource[(item.source || '').toLowerCase()] = item;
-    const usdOfAyer = bySource['oficial'];
-    const usdBlAyer = bySource['blue'];
-    return {
-      usd_oficial: usdOfAyer ? { compra: toNum(usdOfAyer.value_buy), venta: toNum(usdOfAyer.value_sell) } : null,
-      usd_blue:    usdBlAyer ? { compra: toNum(usdBlAyer.value_buy), venta: toNum(usdBlAyer.value_sell) } : null,
-      usd_mep: null, eur: null, brl: null, uyu_ars: null, clp_ars: null, mxn_ars: null
-    };
+    if (!Array.isArray(data)) throw new Error("Historial inválido");
+    historicalCache = data;
+    historicalCacheAt = Date.now();
+    return data;
   } catch (e) {
-    console.warn('loadYesterdayRates: error', e);
-    return null;
+    console.warn("No se pudo cotejar el histórico", e);
+    return [];
   }
+}
+function previousMarketRates(data, fiat) {
+  const result = {};
+  for (const [key, source] of [["usd_oficial", "Oficial"], ["usd_blue", "Blue"]]) {
+    const date = marketDate(fiat[key]?.fechaActualizacion);
+    if (!date) continue;
+    // Solo un cierre anterior real, no usar la última consulta o un registro lejano.
+    const candidate = data.filter(i => i.source === source && /^\d{4}-\d{2}-\d{2}$/.test(i.date) && i.date < date)
+      .sort((a,b) => b.date.localeCompare(a.date))[0];
+    if (!candidate) continue;
+    const days = (Date.parse(date) - Date.parse(candidate.date)) / 86400000;
+    if (days < 1 || days > 4) continue;
+    const compra = Number(candidate.value_buy), venta = Number(candidate.value_sell);
+    result[key] = {
+      compra: Number.isFinite(compra) && compra > 0 ? compra : null,
+      venta: Number.isFinite(venta) && venta > 0 ? venta : null,
+      date: candidate.date
+    };
+  }
+  return result;
 }
 
 async function loadQuotes({ silent = false } = {}) {
-  // Guardar prev para variaciones — si es primera carga, usar ayer del historial
-  const prevFiat = prev.fiat ? structuredClone(prev.fiat) : await loadYesterdayRates();
   const prevCrypto = prev.crypto ? structuredClone(prev.crypto) : null;
 
-  // Fiat (API real con fallback)
   const fiatData = await fetchFiatRatesWithFallback();
   state.fiat = { ...state.fiat, ...fiatData };
+  const prevFiat = previousMarketRates(await loadHistoricalRates(), state.fiat);
 
   // Cripto (CoinGecko)
   try {
@@ -314,7 +338,6 @@ async function loadQuotes({ silent = false } = {}) {
   }
 
   // Guardar prev nuevo
-  prev.fiat = structuredClone(state.fiat);
   prev.crypto = structuredClone(state.crypto);
 
   // UI Fiat + deltas
@@ -416,7 +439,7 @@ function pickCompraVenta(obj) {
     if (typeof v === "string" && /^\d+(?:\.\d+)?$/.test(v.trim())) v = Number(v);
     return typeof v === "number" && Number.isFinite(v) && v > 0 ? v : null;
   };
-  return { compra: parse(obj?.compra), venta: parse(obj?.venta) };
+  return { compra: parse(obj?.compra), venta: parse(obj?.venta), fechaActualizacion: obj?.fechaActualizacion ?? null };
 }
 
 function paintReference(fiat, code) {
@@ -438,6 +461,30 @@ function paintReference(fiat, code) {
 
 function updateFiatUI(fiat, prevFiat) {
   const p = prevFiat || {};
+  const humanDate = date => date ? date.split("-").reverse().join("/") : null;
+  for (const [key, ids] of [
+    ["usd_blue", ["usd_blue_fecha_hero", "usd_blue_fecha"]],
+    ["usd_oficial", ["usd_oficial_fecha"]],
+    ["usd_mep", ["usd_mep_fecha"]]
+  ]) {
+    const date = marketDate(fiat[key]?.fechaActualizacion);
+    const label = date ? "Dato del " + humanDate(date) +
+      (p[key]?.date ? " · vs. cierre " + humanDate(p[key].date) : " · Sin cierre comparable") : "Fecha de origen no disponible";
+    ids.forEach(id => setText(id, label));
+  }
+  // La fecha del cierre comparado queda visible incluso si no hay variación.
+  for (const [k, ids] of [
+    ["usd_oficial", ["usd_oficial_compra", "usd_oficial_venta"]],
+    ["usd_blue", ["usd_blue_compra", "usd_blue_venta", "usd_blue_compra_card", "usd_blue_venta_card"]]
+  ]) {
+    const date = marketDate(fiat[k]?.fechaActualizacion);
+    for (const id of ids) {
+      const el = $(id);
+      if (el) el.title = date
+        ? "Dato del " + date + (p[k]?.date ? " · Comparación con cierre del " + p[k].date : " · Sin cierre reciente comparable")
+        : "Fecha de origen no disponible";
+    }
+  }
 
   paintValueWithDelta("usd_oficial_compra", fiat.usd_oficial?.compra, p.usd_oficial?.compra, (n)=>formatNumber(n));
   paintValueWithDelta("usd_oficial_venta",  fiat.usd_oficial?.venta,  p.usd_oficial?.venta,  (n)=>formatNumber(n));
