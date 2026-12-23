@@ -1,0 +1,46 @@
+name: Actualizar histórico de cotizaciones
+
+on:
+  schedule:
+    # UTC: 00:40 y 07:20 de Argentina.
+    - cron: "40 3 * * *"
+    - cron: "20 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cotizaya-historial
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Validar fuente y añadir cierres
+        run: python3 scripts/actualizar-historial.py
+
+      - name: Guardar únicamente el histórico cuando haya novedades
+        run: |
+          git config user.name "cotizaya-bot"
+          git config user.email "bot@cotizaya.com"
+          git add -- datos/historial.json
+          if git diff --cached --quiet; then
+            echo "Sin cierres nuevos; no se genera commit."
+            exit 0
+          fi
+          git commit -m "chore: actualizar historial de cotizaciones"
+          # Si noticias actualizó main en paralelo, rebasar sin forzar.
+          for intento in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            git rebase origin/main
+          done
+          exit 1
