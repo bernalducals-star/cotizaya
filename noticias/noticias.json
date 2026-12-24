@@ -1,5 +1,67 @@
 [
   {
+    "title": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
+    "slug": "industria-solo-una-rama-logro-crecer-en-los-tres-anos-de-la-",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "Un informe privado marcó las distintas velocidades que muestran los distintos sectores de la economía y la necesidad de ampliar el crecimiento más allá de los rubros traccionados p",
+    "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "milei"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Plazo fijo en diciembre: qué banco paga hasta 24,15% TNA y cómo quedan los grandes",
+    "slug": "plazo-fijo-en-diciembre-que-banco-paga-hasta-2415-tna-y-como",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "Las tasas de interés presentan diferencias importantes entre las entidades financieras. Comparar las ofertas puede ayudar a conseguir una mayor ganancia con los ahorros.",
+    "link": "https://www.ambito.com/economia/plazo-fijo-diciembre-que-banco-paga-2415-tna-y-como-quedan-los-grandes-n6359171",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Devolución del 30% del dólar tarjeta: cómo deducirla del Impuesto a las Ganancias y pedirla a través de ARCA",
+    "slug": "devolucion-del-30-del-dolar-tarjeta-como-deducirla-del-impue",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "A partir del 1 enero el sistema de ARCA incorporará los recargos por consumos en dólares en el exterior para el período enero-noviembre de 2026.",
+    "link": "https://www.ambito.com/economia/devolucion-del-30-del-dolar-tarjeta-como-deducirla-del-impuesto-las-ganancias-y-pedirla-traves-arca-n6359555",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Salarios: Aceiteros acordó en paritaria un sueldo mínimo de $2,9 millones",
+    "slug": "salarios-aceiteros-acordo-en-paritaria-un-sueldo-minimo-de-2",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "El gremio selló las paritarias del 2027. El haber inicial (peón) será de $2.",
+    "link": "https://www.ambito.com/economia/salarios-aceiteros-acordo-paritaria-un-sueldo-minimo-29-millones-n6359522",
+    "source": "Ámbito",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "El BCRA dispuso asueto para bancos y entidades financieras el 31 de diciembre",
     "slug": "el-bcra-dispuso-asueto-para-bancos-y-entidades-financieras-e",
     "category": "economia",
@@ -11,6 +73,70 @@
       "economía",
       "argentina",
       "bcra"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones",
+    "slug": "dolar-pese-a-nulas-compras-del-bcra-el-oficial-alcanzo-los-1",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "Ocurrió en una jornada con horario reducido, tanto a nivel local como internacional, por la Nochebuena y la Navidad. El BCRA cortó una racha de siete ruedas con saldo a favor en el MLC.",
+    "link": "https://www.ambito.com/finanzas/dolar-pese-nulas-compras-del-bcra-el-oficial-alcanzo-los-1630-y-las-reservas-rozaron-los-us53000-millones-n6359585",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar",
+      "reservas"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar hoy: a cuánto cerró este jueves 24 de diciembre",
+    "slug": "dolar-hoy-a-cuanto-cerro-este-jueves-24-de-diciembre",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359569",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Dólar blue hoy: a cuánto cerró este jueves 24 de diciembre",
+    "slug": "dolar-blue-hoy-a-cuanto-cerro-este-jueves-24-de-diciembre",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "Conocé las cotizaciones dólar blue, el oficial, el MEP y el CCL.",
+    "link": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-jueves-24-diciembre-n6359570",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Habrá bancos el 24 de diciembre: ¿cómo será la operatoria de las entidades financieras?",
+    "slug": "habra-bancos-el-24-de-diciembre-como-sera-la-operatoria-de-l",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "El Decreto 1512/2026 excluyó a las entidades financieras del asueto por las Fiestas y los bancos comenzaron a confirmar la apertura de sucursales para la víspera de Navidad. Qué horarios regirán y qué reclamó el gremio que conduce Sergio Palazzo.",
+    "link": "https://www.ambito.com/finanzas/habra-bancos-el-24-diciembre-como-sera-la-operatoria-las-entidades-financieras-n6359097",
+    "source": "Ámbito Finanzas",
+    "tags": [
+      "economía",
+      "argentina"
     ],
     "featured": false,
     "related": []
@@ -63,13 +189,43 @@
     "related": []
   },
   {
-    "title": "Qué países lideraron las importaciones salvadoreñas de manzanas, peras y uvas frescas en 2026",
-    "slug": "que-paises-lideraron-las-importaciones-salvadorenas-de-manza",
+    "title": "Se podrá solicitar la devolución del 30% de impuestos por compras en el exterior",
+    "slug": "se-podra-solicitar-la-devolucion-del-30-de-impuestos-por-com",
     "category": "economia",
     "date": "2026-12-24",
-    "summary": "Datos oficiales muestran cambios comerciales previos a la temporada navideña, cuando los comercios preparan una oferta más amplia para familias locales, especialmente en mercados u",
-    "link": "https://www.infobae.com/el-salvador/2026/12/24/que-paises-lideraron-las-importaciones-salvadorenas-de-manzanas-peras-y-uvas-frescas-en-2026/",
-    "source": "Infobae",
+    "summary": "Ya se puede iniciar el pedido de reintegro en ARCA por el recargo del exterior pero hay requisitos y procedimientos distintos para cada caso (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/economia/473256-arca-se-podra-solicitar-la-devolucion-del-30-por-compras-en-el-exterior",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Alertan que medida de la Corte puede afectar la oferta de nuevos créditos hipotecarios UVA",
+    "slug": "alertan-que-medida-de-la-corte-puede-afectar-la-oferta-de-nu",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "La Corte dejó firmes casi 20 fallos que ordenan recalcular cuotas de créditos UVA. La decisión podría afectar a las entidades financieras (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/legales/473185-por-que-medida-de-la-corte-puede-afectar-al-mercado-de-creditos-hipotecarios-uva",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Por qué hay récord de RIGI pero Argentina acumula 6 trimestres de caída en la inversión",
+    "slug": "por-que-hay-record-de-rigi-pero-argentina-acumula-6-trimestr",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "El RIGI suma u$s200. 000 millones en proyectos pero la inversión general cae.",
+    "link": "https://www.iprofesional.com/negocios/473260-por-que-hay-record-de-rigi-pero-se-desploma-la-inversion-general",
+    "source": "iProfesional",
     "tags": [
       "economía",
       "argentina"
@@ -110,6 +266,55 @@
     "related": []
   },
   {
+    "title": "Las reservas del BCRA cerraron cerca de los u$s53.000 millones, nuevo récord desde 2019",
+    "slug": "las-reservas-del-bcra-cerraron-cerca-de-los-us53000-millones",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "La actividad en el mercado fue limitada por las fiestas. El dólar mayorista tuvo una leve suba y las reservas treparon más de u$s300 millones (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/finanzas/473324-las-reservas-del-bcra-cerraron-cerca-de-los-53000-millones-nuevo-record-desde-2019-dolares",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "reservas",
+      "bcra"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "ARCA: cómo deducir de Ganancias la devolución del 30% del dólar tarjeta",
+    "slug": "arca-como-deducir-de-ganancias-la-devolucion-del-30-del-dola",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "Cómo solicitar el recupero del 30% cargado en consumos fuera del país y las claves para saber si podés acceder al beneficio según tu situación fiscal (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/finanzas/473323-arca-como-deducir-de-ganancias-la-devolucion-del-30-del-dolar-tarjeta",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Depósitos privados en dólares superaron los u$s45.000 M y marcaron nuevo récord desde 2001",
+    "slug": "depositos-privados-en-dolares-superaron-los-us45000-m-y-marc",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "Los aguinaldos, mayor cobertura cambiaria y un efecto típico de fin de año impulsaron los depósitos en dólares en los últimos días (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/finanzas/473317-crecieron-los-depositos-privados-en-dolares-y-superaron-los-45000-millones-dolares",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Banco Provincia ofrece hasta 12 cuotas sin interés paraecitales y shows: dónde aprovecharlas",
     "slug": "banco-provincia-ofrece-hasta-12-cuotas-sin-interes-paraecita",
     "category": "economia",
@@ -140,16 +345,121 @@
     "related": []
   },
   {
-    "title": "Aguinaldo: cómo se financian las pymes para pagar los sueldos y qué tasas enfrentan",
-    "slug": "aguinaldo-como-se-financian-las-pymes-para-pagar-los-sueldos",
-    "category": "economia",
+    "title": "El petróleo se estabiliza y se encamina a cerrar 2026 con ganancias de al menos el 40%",
+    "slug": "el-petroleo-se-estabiliza-y-se-encamina-a-cerrar-2026-con-ga",
+    "category": "cripto",
     "date": "2026-12-24",
-    "summary": "La caída de las ventas y la falta de liquidez llevan a las PyMEs a buscar créditos y otras alternativas para reunir los fondos del aguinaldo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/472934-aguinaldo-como-se-financian-las-pymes-para-pagar-en-diciembre",
-    "source": "iProfesional Finanzas",
+    "summary": "CriptoTendencia El petróleo Brent termina la jornada en $90,80, mientras la recuperación de la oferta podría llevar su precio medio a $85 en 2027. La entrada El petróleo se estabiliza y se encamina a cerrar 2026 con ganancias de al menos el 40% se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/24/petroleo-brent-wti-estabiliza-ganancias-2026/",
+    "source": "CriptoTendencia",
     "tags": [
-      "economía",
-      "argentina"
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Estados Unidos y China extienden la tregua comercial hasta julio de 2027",
+    "slug": "estados-unidos-y-china-extienden-la-tregua-comercial-hasta-j",
+    "category": "cripto",
+    "date": "2026-12-24",
+    "summary": "CriptoTendencia La tregua comercial mantiene suspendidas ciertas alzas arancelarias, mientras Trump anuncia que firmará nuevas restricciones a los chips. La entrada Estados Unidos y China extienden la tregua comercial hasta julio de 2027 se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/24/estados-unidos-china-tregua-comercial-julio-2027-2/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "¡Feliz Navidad! Gracias por ser parte de CriptoTendencia",
+    "slug": "feliz-navidad-gracias-por-ser-parte-de-criptotendencia",
+    "category": "cripto",
+    "date": "2026-12-24",
+    "summary": "CriptoTendencia En esta Navidad, el equipo de CriptoTendencia agradece a sus lectores y les desea unas fiestas llenas de paz, alegría y esperanza. La entrada ¡Feliz Navidad!",
+    "link": "https://criptotendencia.com/2026/12/24/feliz-navidad-2026/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "¿Por qué los casinos online tienen tanto éxito? Las claves de una industria en expansión",
+    "slug": "por-que-los-casinos-online-tienen-tanto-exito-las-claves-de-",
+    "category": "cripto",
+    "date": "2026-12-24",
+    "summary": "CriptoTendencia La tecnología, los teléfonos inteligentes y los nuevos hábitos de consumo explican el éxito de los casinos online a escala mundial. La entrada ¿Por qué los casinos online tienen tanto éxito?",
+    "link": "https://criptotendencia.com/2026/12/24/por-que-los-casinos-online-tienen-tanto-exito-las-claves-de-una-industria-en-expansion/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Agentes de IA en 2027: de los asistentes a los trabajadores digitales",
+    "slug": "agentes-de-ia-en-2027-de-los-asistentes-a-los-trabajadores-d",
+    "category": "cripto",
+    "date": "2026-12-24",
+    "summary": "CriptoTendencia Forrester prevé que el 20% de los flujos de trabajo con agentes de IA vuelva a procesos basados en reglas para reducir costos. La entrada Agentes de IA en 2027: de los asistentes a los trabajadores digitales se publicó primero en CriptoTendencia.",
+    "link": "https://criptotendencia.com/2026/12/24/agentes-de-ia-en-2027-de-los-asistentes-a-los-trabajadores-digitales/",
+    "source": "CriptoTendencia",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Argentina incorporará criptomonedas y wallets a sus controles fiscales desde el 2027",
+    "slug": "argentina-incorporara-criptomonedas-y-wallets-a-sus-controle",
+    "category": "cripto",
+    "date": "2026-12-24",
+    "summary": "No se trata de que cada usuario declare sus criptomonedas, sino de que los intermediarios recopilen y compartan información financiera.",
+    "link": "https://www.criptonoticias.com/regulacion/argentina-incorporara-criptomonedas-wallets-controles-fiscales/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Guía: cómo preparar tu portafolio de criptomonedas para 2027",
+    "slug": "guia-como-preparar-tu-portafolio-de-criptomonedas-para-2027",
+    "category": "cripto",
+    "date": "2026-12-24",
+    "summary": "Autocustodia, diversificación y seguridad son aspectos que debes revisar para proteger tus criptomonedas y gestionar los riesgos en el nuevo año.",
+    "link": "https://www.criptonoticias.com/mercados/guia-como-preparar-tu-portafolio-criptomonedas-2027/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "EE. UU. finalmente concreta cómo se regularán las stablecoins bajo la ley Genius",
+    "slug": "ee-uu-finalmente-concreta-como-se-regularan-las-stablecoins-",
+    "category": "cripto",
+    "date": "2026-12-24",
+    "summary": "No todos los emisores tendrán que acudir al regulador federal: el nuevo marco abre una vía para operar bajo supervisión estatal.",
+    "link": "https://www.criptonoticias.com/regulacion/ee-uu-finalmente-concreta-como-se-regularan-stablecoins/",
+    "source": "CriptoNoticias",
+    "tags": [
+      "cripto",
+      "bitcoin"
     ],
     "featured": false,
     "related": []
@@ -186,27 +496,42 @@
     "related": []
   },
   {
+    "title": "Qué países lideraron las importaciones salvadoreñas de manzanas, peras y uvas frescas en 2026",
+    "slug": "que-paises-lideraron-las-importaciones-salvadorenas-de-manza",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "Datos oficiales muestran cambios comerciales previos a la temporada navideña, cuando los comercios preparan una oferta más amplia para familias locales, especialmente en mercados u",
+    "link": "https://www.infobae.com/el-salvador/2026/12/24/que-paises-lideraron-las-importaciones-salvadorenas-de-manzanas-peras-y-uvas-frescas-en-2026/",
+    "source": "Infobae",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Aguinaldo: cómo se financian las pymes para pagar los sueldos y qué tasas enfrentan",
+    "slug": "aguinaldo-como-se-financian-las-pymes-para-pagar-los-sueldos",
+    "category": "economia",
+    "date": "2026-12-24",
+    "summary": "La caída de las ventas y la falta de liquidez llevan a las PyMEs a buscar créditos y otras alternativas para reunir los fondos del aguinaldo (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/finanzas/472934-aguinaldo-como-se-financian-las-pymes-para-pagar-en-diciembre",
+    "source": "iProfesional Finanzas",
+    "tags": [
+      "economía",
+      "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
     "title": "Doce pasos de seguridad para proteger tu bitcoin y auditar en 2027",
     "slug": "doce-pasos-de-seguridad-para-proteger-tu-bitcoin-y-auditar-e",
     "category": "cripto",
     "date": "2026-12-24",
     "summary": "Organiza tu seguridad con este plan de doce controles prácticos que te ayudan a blindar tus accesos, respaldos y retiros.",
     "link": "https://www.criptonoticias.com/seguridad-bitcoin/doce-pasos-seguridad-proteger-tu-bitcoin-auditar-2027/",
-    "source": "CriptoNoticias",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Guía: cómo preparar tu portafolio de criptomonedas para 2027",
-    "slug": "guia-como-preparar-tu-portafolio-de-criptomonedas-para-2027",
-    "category": "cripto",
-    "date": "2026-12-24",
-    "summary": "Autocustodia, diversificación y seguridad son aspectos que debes revisar para proteger tus criptomonedas y gestionar los riesgos en el nuevo año.",
-    "link": "https://www.criptonoticias.com/mercados/guia-como-preparar-tu-portafolio-criptomonedas-2027/",
     "source": "CriptoNoticias",
     "tags": [
       "cripto",
@@ -256,6 +581,38 @@
     "tags": [
       "economía",
       "argentina"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Usar la tarjeta de Mercado Pago afuera sale muy caro: aplica un dólar de $1.800",
+    "slug": "usar-la-tarjeta-de-mercado-pago-afuera-sale-muy-caro-aplica-",
+    "category": "economia",
+    "date": "2026-12-23",
+    "summary": "El tipo de cambio que aplica la billetera digital para gastos internacionales es de $1. 795, muy por encima del oficial, el MEP y hasta del blue (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
+    "link": "https://www.iprofesional.com/finanzas/470660-si-usas-la-tarjeta-de-mercado-pago-afuera-te-aplican-un-dolar-de-1800-pesos",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "dólar"
+    ],
+    "featured": false,
+    "related": []
+  },
+  {
+    "title": "Qué dice la City sobre el muro de u$s120.000 M que Milei dice tener para frenar corrida",
+    "slug": "que-dice-la-city-sobre-el-muro-de-us120000-m-que-milei-dice-",
+    "category": "economia",
+    "date": "2026-12-23",
+    "summary": "Analistas financieros y operadores discuten el alcance real del anunciado refuerzo, mientras aumentan expectativas ante un ciclo electoral incierto (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
+    "link": "https://www.iprofesional.com/finanzas/473227-el-veredicto-de-la-city-sobre-el-muro-de-dolares-de-milei-para-frenar-corrida",
+    "source": "iProfesional",
+    "tags": [
+      "economía",
+      "argentina",
+      "milei"
     ],
     "featured": false,
     "related": []
@@ -333,53 +690,6 @@
       "economía",
       "argentina",
       "inflación"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Por qué hay récord de RIGI pero Argentina acumula 6 trimestres de caída en la inversión",
-    "slug": "por-que-hay-record-de-rigi-pero-argentina-acumula-6-trimestr",
-    "category": "economia",
-    "date": "2026-12-23",
-    "summary": "El RIGI suma u$s200. 000 millones en proyectos pero la inversión general cae.",
-    "link": "https://www.iprofesional.com/negocios/473260-por-que-hay-record-de-rigi-pero-se-desploma-la-inversion-general",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Usar la tarjeta de Mercado Pago afuera sale muy caro: aplica un dólar de $1.800",
-    "slug": "usar-la-tarjeta-de-mercado-pago-afuera-sale-muy-caro-aplica-",
-    "category": "economia",
-    "date": "2026-12-23",
-    "summary": "El tipo de cambio que aplica la billetera digital para gastos internacionales es de $1. 795, muy por encima del oficial, el MEP y hasta del blue (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/finanzas/470660-si-usas-la-tarjeta-de-mercado-pago-afuera-te-aplican-un-dolar-de-1800-pesos",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Qué dice la City sobre el muro de u$s120.000 M que Milei dice tener para frenar corrida",
-    "slug": "que-dice-la-city-sobre-el-muro-de-us120000-m-que-milei-dice-",
-    "category": "economia",
-    "date": "2026-12-23",
-    "summary": "Analistas financieros y operadores discuten el alcance real del anunciado refuerzo, mientras aumentan expectativas ante un ciclo electoral incierto (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/473227-el-veredicto-de-la-city-sobre-el-muro-de-dolares-de-milei-para-frenar-corrida",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "milei"
     ],
     "featured": false,
     "related": []
@@ -1232,318 +1542,6 @@
       "argentina",
       "dólar",
       "riesgo país"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Euro hoy y Euro blue hoy: a cuánto cotizó este martes 22 de diciembre",
-    "slug": "euro-hoy-y-euro-blue-hoy-a-cuanto-cotizo-este-martes-22-de-d",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "Mirá a cuánto cotizan el euro oficial y el euro blue.",
-    "link": "https://www.ambito.com/finanzas/euro-hoy-y-euro-blue-hoy-cuanto-cotizo-este-martes-22-diciembre-n6358813",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Financiamiento pyme: las tasas quebraron una racha de cuatro meses de subas y volvieron al 27% anual",
-    "slug": "financiamiento-pyme-las-tasas-quebraron-una-racha-de-cuatro-",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "El Índice de Financiamiento PyME (IFP) cerró noviembre con una baja de 0,10 puntos porcentuales frente a octubre. La corrección respondió principalmente al retroceso de los instrumentos avalados, en un mes donde las colocaciones primarias sumaron $535.",
-    "link": "https://www.ambito.com/finanzas/financiamiento-pyme-las-tasas-quebraron-una-racha-cuatro-meses-subas-y-volvieron-al-27-anual-n6358767",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El dólar oficial cortó una racha de 3 subas al hilo, en una rueda de debilidad para las monedas regionales",
-    "slug": "el-dolar-oficial-corto-una-racha-de-3-subas-al-hilo-en-una-r",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "El tipo de cambio operó con menor volumen en vísperas de las fiestas. Los inversores siguieron de cerca la acumulación de reservas del Banco Central y los anuncios de financiamiento para afrontar los vencimientos de enero.",
-    "link": "https://www.ambito.com/finanzas/el-dolar-oficial-vuelve-la-mira-la-city-luego-tres-subas-consecutivas-y-la-antesala-los-pagos-deuda-n6358438",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El BCRA desaceleró la compra de dólares y las reservas bajaron por primera vez en 12 jornadas",
-    "slug": "el-bcra-desacelero-la-compra-de-dolares-y-las-reservas-bajar",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "La autoridad monetaria adquirió u$s17 millones pese a que el volumen operado en el mercado cambiario creció un 45%. La caída internacional del oro habría incidido negativamente en la valuación de sus activos.",
-    "link": "https://www.ambito.com/finanzas/el-bcra-desacelero-la-compra-dolares-y-las-reservas-bajaron-primera-vez-12-jornadas-n6358783",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar",
-      "reservas"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El dólar blue cerró arriba de los $1.700 por segunda rueda al hilo y la brecha con el minorista llegó a $50",
-    "slug": "el-dolar-blue-cerro-arriba-de-los-1700-por-segunda-rueda-al-",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "La divisa informal terminó sin cambios este martes, aunque durante la jornada llegó a negociarse a $1. 710.",
-    "link": "https://www.ambito.com/finanzas/el-dolar-blue-cerro-arriba-los-1700-segunda-rueda-al-hilo-y-la-brecha-el-minorista-llego-50-n6358763",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar",
-      "brecha"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Mercados durante las fiestas: cómo será la operatoria en la Bolsa local y en Wall Street este fin de año",
-    "slug": "mercados-durante-las-fiestas-como-sera-la-operatoria-en-la-b",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "El tramo final de diciembre tendrá varios días con restricciones en las operaciones diarias. Enterate cómo funcionarán los bancos y los mercados en Navidad y en Fin de Año.",
-    "link": "https://www.ambito.com/finanzas/mercados-las-fiestas-como-sera-la-operatoria-la-bolsa-local-y-wall-street-este-fin-ano-n6358620",
-    "source": "Ámbito Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Antes de cerrar 2026, Cenegas adjudica contrato por 498 millones de pesos para la inspección de gasoductos",
-    "slug": "antes-de-cerrar-2026-cenegas-adjudica-contrato-por-498-millo",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "La institución a cargo de Cuitláhuac García desechó siete propuestas y optó por empresas como H. Rosen de México",
-    "link": "https://www.infobae.com/mexico/2026/12/22/antes-de-cerrar-2026-cenegas-adjudica-contrato-por-498-millones-de-pesos-para-la-inspeccion-de-gasoductos/",
-    "source": "Infobae",
-    "tags": [
-      "economía",
-      "argentina",
-      "peso"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "El Índice de Confianza del Consumidor subió casi 5% en diciembre y Milei lo celebró",
-    "slug": "el-indice-de-confianza-del-consumidor-subio-casi-5-en-diciem",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "La medición de la UTDT mostró una recuperación sostenida en el optimismo, con fuertes diferencias entre sectores de ingresos y perspectivas (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/economia/473084-el-indice-de-confianza-del-consumidor-subio-casi-5-en-diciembre-y-milei-lo-celebro",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "milei"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Las claves del Súper RIGI, que busca captar inversiones de más de u$s1.000 millones",
-    "slug": "las-claves-del-super-rigi-que-busca-captar-inversiones-de-ma",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "El Gobierno logró sancionar el régimen que busca incentivar grandes inversiones, luego de los cambios que se introdujeron en el Senado (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/economia/473079-las-claves-del-super-rigi-que-busca-captar-inversiones-de-mas-de-us1-000-millones",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Energía ya genera 1 de cada 5 dólares exportados y explica más de la mitad del superávit",
-    "slug": "energia-ya-genera-1-de-cada-5-dolares-exportados-y-explica-m",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "El saldo energético explicó casi 55% del superávit de noviembre y 45% del total anual. Viene un cierre histórico en 2026 por sobre u$s14.",
-    "link": "https://www.iprofesional.com/energia/473030-los-numeros-que-confirman-la-lluvia-de-dolares-que-viene-de-vaca-muerta",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "dólar"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La UIA alertó a Caputo por el costo fiscal de la caída de la actividad industrial",
-    "slug": "la-uia-alerto-a-caputo-por-el-costo-fiscal-de-la-caida-de-la",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "Empresarios presentan un fuerte cálculo sobre pérdidas fiscales por la recesión y reclaman medidas para evitar nuevos recortes estatales (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/economia/473065-la-uia-alerto-que-la-crisis-industrial-amenaza-el-superavit-fiscal-de-milei",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Exportaciones de carne: Argentina superó los u$s4.700 millones y va por otro récord",
-    "slug": "exportaciones-de-carne-argentina-supero-los-us4700-millones-",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "La exportación de carne facturó US$ 4. 768 millones hasta noviembre, impulsada por mejores precios y el avance de las ventas a Estados Unidos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/economia/473047-argentina-exportaciones-de-carne-superaron-los-us4700-millones",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "CABA: los trabajadores independientes fueron los más afectados por la inflación del 33,1%",
-    "slug": "caba-los-trabajadores-independientes-fueron-los-mas-afectado",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "Los independientes fueron los más afectados por el atraso salarial. Además, los hogares del Norte porteño tienen ingresos que duplican a los del Sur (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/economia/473042-caba-cuanto-aumentaron-los-ingresos-de-los-trabajadores-independientes",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "inflación"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Cadena nacional de Milei: ratificará dureza fiscal y que no habrá plan platita libertario",
-    "slug": "cadena-nacional-de-milei-ratificara-dureza-fiscal-y-que-no-h",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "Tanto Milei como el ministro Caputo aprovechan la circunstancia favorable para contestar las críticas internas que pedían laxitud fiscal y bajar tasas (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/economia/472923-cuales-seran-los-ejes-del-discurso-de-milei-por-cadena-nacional",
-    "source": "iProfesional",
-    "tags": [
-      "economía",
-      "argentina",
-      "milei"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Se dispararon los cheques rechazados y más de 50.000 empresas tienen deudas en mora",
-    "slug": "se-dispararon-los-cheques-rechazados-y-mas-de-50000-empresas",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "El repunte de cheques sin fondos impulsa la morosidad y expone cómo la fragilidad financiera genera trabas en el circuito productivo nacional (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/473028-cheques-rechazados-subieron-87-y-hay-mas-de-50000-empresas-en-mora",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "deuda"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "JP Morgan calcula que las acciones argentinas pueden subir hasta 100% si Milei es reelecto",
-    "slug": "jp-morgan-calcula-que-las-acciones-argentinas-pueden-subir-h",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "JP Morgan proyecta subas de hasta 150% para los bancos y destaca a Galicia y Vista, aunque advierte sobre los riesgos de un cambio de rumbo económico (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/473023-jp-morgan-ve-subas-de-hasta-100-en-acciones-si-milei-es-reelecto",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina",
-      "milei"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Cómo balancear la cartera antes del 31 de diciembre y qué inversiones mirar en 2027",
-    "slug": "como-balancear-la-cartera-antes-del-31-de-diciembre-y-que-in",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "Más allá de la fotografía patrimonial que exige Bienes Personales, la decisión pasa por combinar rendimiento, liquidez y cobertura cambiaria (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r]. q=i[r].",
-    "link": "https://www.iprofesional.com/finanzas/473019-como-balancear-la-cartera-antes-del-31-de-diciembre-y-que-inversiones-mirar-en-2027",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Préstamos para jubilados de hasta $70 millones: cuánto se paga y qué bancos los ofrecen",
-    "slug": "prestamos-para-jubilados-de-hasta-70-millones-cuanto-se-paga",
-    "category": "economia",
-    "date": "2026-12-22",
-    "summary": "Banco Nación, Banco Provincia y BBVA tienen líneas para jubilados con montos de hasta $50 millones o más. Los plazos, tasas y requisitos (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].",
-    "link": "https://www.iprofesional.com/finanzas/472823-prestamos-para-jubilados-banco-nacion-provincia-y-bbva-ofrecen-hasta-70-millones",
-    "source": "iProfesional Finanzas",
-    "tags": [
-      "economía",
-      "argentina"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "Bitcoin hoy: BTC sube más del 5% y se aproxima a los $48.000",
-    "slug": "bitcoin-hoy-btc-sube-mas-del-5-y-se-aproxima-a-los-48000",
-    "category": "cripto",
-    "date": "2026-12-22",
-    "summary": "CriptoTendencia Bitcoin recupera las pérdidas del lunes y vuelve a ganar terreno. Analizamos los niveles clave y posibles escenarios para mañana.",
-    "link": "https://criptotendencia.com/2026/12/22/bitcoin-hoy-btc-sube-mas-del-5-y-se-aproxima-a-los-48-000-2/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
-    ],
-    "featured": false,
-    "related": []
-  },
-  {
-    "title": "La confianza del consumidor en EE. UU. registra su mayor caída mensual desde 2020",
-    "slug": "la-confianza-del-consumidor-en-ee-uu-registra-su-mayor-caida",
-    "category": "cripto",
-    "date": "2026-12-22",
-    "summary": "CriptoTendencia La confianza del consumidor pierde 10,2 puntos en diciembre ante la preocupación por el empleo, mientras el gasto navideño aún resiste. La entrada La confianza del consumidor en EE.",
-    "link": "https://criptotendencia.com/2026/12/22/confianza-consumidor-eeuu-mayor-caida-desde-2020-diciembre-2026/",
-    "source": "CriptoTendencia",
-    "tags": [
-      "cripto",
-      "bitcoin"
     ],
     "featured": false,
     "related": []
