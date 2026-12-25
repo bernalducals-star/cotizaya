@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="cz-page">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -133,6 +133,7 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
+<link rel="stylesheet" href="/cotizaya-design.css?v=1">
 </head>
 <body>
 
@@ -306,10 +307,10 @@
   (function(){
     const t=document.getElementById('theme-toggle'),i=document.getElementById('theme-icon');
     if(!t||!i)return;
-    const g=()=>localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+    const g=()=>localStorage.getItem('cotizaya_theme_v1')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
     const a=v=>{if(v==="dark")document.body.classList.add('dark');else document.body.classList.remove('dark');i.textContent=v==="dark"?'☀️':'🌙';};
     a(g());
-    t.addEventListener('click',()=>{const n=document.body.classList.contains('dark')?'light':'dark';localStorage.setItem('theme',n);a(n);});
+    t.addEventListener('click',()=>{const n=document.body.classList.contains('dark')?'light':'dark';localStorage.setItem('cotizaya_theme_v1',n);a(n);});
   })();
 
   // Mobile menu

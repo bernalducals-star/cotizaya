@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="cz-page">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -17,7 +17,7 @@
   <!-- Anti-flash: aplicar tema antes de renderizar -->
   <script>
     (function() {
-      var t = localStorage.getItem('theme') || 'light';
+      var t = localStorage.getItem('cotizaya_theme_v1') || 'light';
       document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
@@ -670,6 +670,7 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
+<link rel="stylesheet" href="/cotizaya-design.css?v=1">
 </head>
 <body>
 
@@ -681,8 +682,8 @@
     <a href="/" class="logo">Cotiza<span>Ya</span></a>
     <nav class="header-nav">
       <a href="/">Inicio</a>
-      <a href="/noticia.html">Noticias</a>
-      <a href="/index.html#cotizaciones">Cotizaciones</a>
+      <a href="/noticias/">Noticias</a>
+      <a href="/#dolar">Cotizaciones</a>
       <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">🌞</button>
     </nav>
   </header>
@@ -779,7 +780,7 @@
     <footer class="article-footer">
       <hr class="article-footer-divider" />
       <div class="footer-tags" id="art-tags"></div>
-      <a href="/noticia.html" class="back-link">← Ver más artículos</a>
+      <a href="/noticias/" class="back-link">← Ver más artículos</a>
     </footer>
 
   </div>
@@ -788,7 +789,7 @@
   <footer class="site-footer">
     <p>
       © 2026 <a href="/">CotizaYa</a> · Cotizaciones en tiempo real para Argentina ·
-      <a href="/privacidad.html">Privacidad</a> · <a href="/terminos.html">Términos</a>
+      <a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a>
     </p>
     <p style="margin-top:6px;">Información con fines informativos. No constituye asesoramiento financiero.</p>
   </footer>
@@ -796,7 +797,7 @@
   <script>
     // ── THEME TOGGLE ──
     (function() {
-      const saved = localStorage.getItem('theme') || 'light';
+      const saved = localStorage.getItem('cotizaya_theme_v1') || 'light';
       document.documentElement.setAttribute('data-theme', saved);
       const btn = document.getElementById('theme-toggle');
       if (btn) btn.textContent = saved === 'dark' ? '🌙' : '🌞';
@@ -806,7 +807,7 @@
       const current = document.documentElement.getAttribute('data-theme');
       const next = current === 'dark' ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
+      localStorage.setItem('cotizaya_theme_v1', next);
       this.textContent = next === 'dark' ? '🌙' : '🌞';
     });
 
