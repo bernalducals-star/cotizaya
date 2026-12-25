@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es-AR">
+<html lang="es-AR" class="cz-page">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -33,18 +33,20 @@ table{border-collapse:collapse;width:100%;font:15px/1.5 system-ui,sans-serif;min
 th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-weight:600}
 </style>
+<link rel="stylesheet" href="/cotizaya-design.css?v=1">
+<script src="/cotizaya-theme.js?v=1"></script>
 </head>
 <body>
 <main>
-<a class="volver" href="/">Volver a CotizaYa</a>
+<div class="cz-subnav"><a class="volver" href="/">Volver a CotizaYa</a><button id="theme-toggle" type="button" aria-label="Cambiar tema"><span id="theme-icon"></span></button></div>
 
 <h1>Transparencia y metodología</h1>
-<p class="fecha">Última revisión: 3 de diciembre de 2026</p>
+<p class="fecha">Última revisión: 25 de diciembre de 2026</p>
 
 <p>CotizaYa muestra cotizaciones del dólar y otras monedas en Argentina, con conversores, historial y noticias económicas. Esta página explica, sin vueltas, de dónde sale cada cosa, qué parte se redacta con inteligencia artificial (IA) y qué límites tiene el sitio hoy.</p>
 
 <div class="nota">
-<p><strong>En resumen:</strong> los valores numéricos vienen de fuentes externas y no los inventa la IA. La IA se usa para redactar textos (resúmenes, notas y explicaciones). Hoy no todos esos textos pasan por revisión humana.</p>
+<p><strong>En resumen:</strong> los valores numéricos vienen de fuentes externas y no los inventa la IA. La IA se usa como asistencia para redactar notas, explicaciones y otros textos editoriales. El cierre histórico se calcula directamente con código. Hoy no todos esos textos pasan por revisión humana.</p>
 </div>
 
 <h2>De dónde salen los datos</h2>
@@ -57,9 +59,11 @@ th{font-weight:600}
 <h2>Qué calcula el sistema</h2>
 <p>Las diferencias entre cotizaciones (por ejemplo, la brecha entre el dólar blue y el oficial), las variaciones y las conversiones se calculan con código a partir de los datos anteriores. No las estima ni las escribe la IA.</p>
 
+<h2>Cómo se calcula el cierre histórico</h2>
+<p><strong>Cierres históricos:</strong> el último cierre disponible de blue y oficial se calcula con los valores de venta de ambas referencias para una misma fecha anterior al día en curso en Argentina. No utiliza IA. La brecha se expresa en pesos y como porcentaje del oficial. MEP y euro se consultan por separado.</p>
 <h2>Qué se redacta con IA</h2>
 <ul>
-<li><strong>Resumen del día:</strong> un texto breve que se genera automáticamente con un modelo de IA (Claude Haiku, de Anthropic) a partir de los valores del día.</li>
+
 <li><strong>Notas y explicaciones económicas:</strong> artículos sobre temas como el dólar, el monotributo o las percepciones, redactados con asistencia de IA.</li>
 <li><strong>Páginas históricas:</strong> incluyen párrafos contextuales generados con ayuda de scripts e IA, junto con los valores de cada fecha.</li>
 </ul>
@@ -69,8 +73,8 @@ th{font-weight:600}
 <ul>
 <li>No todos los textos generados con IA son revisados por una persona antes de publicarse.</li>
 <li>Las fuentes externas pueden fallar o demorarse. Si una cotización no se actualiza, puede verse un valor anterior.</li>
-<li>El resumen del día describe lo que muestran los datos; no pretende explicar sus causas.</li>
-<li>Estamos armando un historial propio que conserve los resúmenes de cada día. Todavía está en construcción.</li>
+<li>El último cierre disponible describe lo que muestran los datos; no pretende explicar sus causas.</li>
+<li>El histórico de cotizaciones conserva los valores de cada fecha disponible; puede demorar en incorporar un cierre reciente.</li>
 </ul>
 
 <h2>Qué información no es</h2>

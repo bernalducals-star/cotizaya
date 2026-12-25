@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="cz-page">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -29,6 +29,7 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
+<link rel="stylesheet" href="/cotizaya-design.css?v=1">
 </head>
 <body>
   <div style="background:#006400;color:white;text-align:center;padding:12px;font-size:15px;position:sticky;top:0;z-index:9999;">⚽ <strong>Radar Mundial</strong> — Pronósticos y datos gratis antes de cada partido. <a href="https://whatsapp.com/channel/0029VbCjv5I7oQhbdOpcfz2K?utm_source=cotizaya&utm_medium=banner&utm_campaign=radar-mundial" style="color:#FFD700;font-weight:bold;">→ Unirme gratis</a></div>
@@ -126,7 +127,7 @@
 
   <script>
   document.getElementById('year').textContent=new Date().getFullYear();
-  (function(){const t=document.getElementById('theme-toggle'),i=document.getElementById('theme-icon');if(!t||!i)return;const g=()=>localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const a=v=>{if(v==='dark')document.body.classList.add('dark');else document.body.classList.remove('dark');i.textContent=v==='dark'?'☀️':'🌙';};a(g());t.addEventListener('click',()=>{const n=document.body.classList.contains('dark')?'light':'dark';localStorage.setItem('theme',n);a(n);});})();
+  (function(){const t=document.getElementById('theme-toggle'),i=document.getElementById('theme-icon');if(!t||!i)return;const g=()=>localStorage.getItem('cotizaya_theme_v1')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const a=v=>{if(v==='dark')document.body.classList.add('dark');else document.body.classList.remove('dark');i.textContent=v==='dark'?'☀️':'🌙';};a(g());t.addEventListener('click',()=>{const n=document.body.classList.contains('dark')?'light':'dark';localStorage.setItem('cotizaya_theme_v1',n);a(n);});})();
   (function(){const m=document.getElementById('menu-toggle'),n=document.getElementById('main-nav'),o=document.getElementById('nav-overlay');if(!m||!n||!o)return;const cl=()=>{n.classList.remove('open');o.classList.remove('open');m.classList.remove('open');m.setAttribute('aria-expanded','false');document.body.style.overflow='';};const op=()=>{n.classList.add('open');o.classList.add('open');m.classList.add('open');m.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';};m.addEventListener('click',()=>n.classList.contains('open')?cl():op());o.addEventListener('click',cl);n.querySelectorAll('a').forEach(l=>l.addEventListener('click',cl));addEventListener('resize',()=>{if(innerWidth>768)cl();});})();
   const fmt=(n)=>n!=null?'$\u00A0'+Number(n).toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2}):'–';
   let cclVenta=null,convMode=true;
