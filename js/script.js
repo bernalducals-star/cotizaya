@@ -321,12 +321,64 @@ function previousMarketRates(data, fiat) {
   return result;
 }
 
+
+// Último par validado del histórico, nunca un cierre del día en curso.
+function latestCompletedClose(data, now = new Date()) {
+  const today = marketDate(now);
+  if (!today || !Array.isArray(data)) return null;
+  const byDate = new Map();
+  for (const row of data) {
+    if (!row || typeof row.date !== "string" ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(row.date) || row.date >= today ||
+        !["Blue", "Oficial"].includes(row.source)) continue;
+    const parsed = new Date(row.date + "T00:00:00Z");
+    if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== row.date) continue;
+    const v = row.value_sell;
+    if (typeof v !== "number" || !Number.isFinite(v) || v <= 0) continue;
+    const pair = byDate.get(row.date) || {};
+    // Si una fuente tiene dos valores diferentes, no se elige arbitrariamente.
+    if (Object.hasOwn(pair, row.source) && pair[row.source] !== v) pair[row.source] = null;
+    else pair[row.source] = v;
+    byDate.set(row.date, pair);
+  }
+  for (const date of [...byDate.keys()].sort().reverse()) {
+    const pair = byDate.get(date);
+    if (!(pair.Blue > 0 && pair.Oficial > 0)) continue;
+    const gap = pair.Blue - pair.Oficial, pct = gap / pair.Oficial * 100;
+    if (!Number.isFinite(pct)) continue;
+    return { date, blue: pair.Blue, official: pair.Oficial, gap, pct };
+  }
+  return null;
+}
+
+function renderHistoricalClose(data, now = new Date()) {
+  const el = $("market-summary"), dateEl = $("resumen-fecha");
+  if (!el || !el.hasAttribute("data-close-summary")) return;
+  const close = latestCompletedClose(data, now);
+  if (!close) {
+    el.textContent = "No hay un cierre completo disponible en el histórico.";
+    if (dateEl) dateEl.textContent = "";
+    return;
+  }
+  const money = n => n.toLocaleString("es-AR", {style:"currency", currency:"ARS", minimumFractionDigits:2});
+  const percent = n => n.toLocaleString("es-AR", {minimumFractionDigits:2, maximumFractionDigits:2}) + " %";
+  const gap = Math.abs(close.gap), pct = Math.abs(close.pct);
+  const relation = close.gap === 0 ? "Ambas cotizaciones fueron iguales."
+    : "El blue se ubicó " + money(gap) + " (" + percent(pct) + ") " +
+      (close.gap > 0 ? "por encima" : "por debajo") + " del oficial.";
+  el.textContent = "Dólar blue: " + money(close.blue) + ". Dólar oficial: " +
+    money(close.official) + ". Valores de venta por dólar. " + relation;
+  if (dateEl) dateEl.textContent = "Fecha del histórico: " + close.date.split("-").reverse().join("/");
+}
+
 async function loadQuotes({ silent = false } = {}) {
   const prevCrypto = prev.crypto ? structuredClone(prev.crypto) : null;
 
+  const historyPromise = loadHistoricalRates();
+  historyPromise.then(history => renderHistoricalClose(history)).catch(e => console.warn("Cierre histórico no disponible", e));
   const fiatData = await fetchFiatRatesWithFallback();
   state.fiat = { ...state.fiat, ...fiatData };
-  const prevFiat = previousMarketRates(await loadHistoricalRates(), state.fiat);
+  const prevFiat = previousMarketRates(await historyPromise, state.fiat);
 
   // Cripto (CoinGecko)
   try {

@@ -489,15 +489,15 @@ body.cz-home.dark {
     <!-- RESUMEN DE MERCADO -->
     <section id="resumen-mercado" class="section">
       <div class="section-header">
-        <h2>Resumen del día</h2>
-        <p class="section-subtitle">Resumen diario generado con inteligencia artificial a partir de los datos del día.</p>
+        <h2>Último cierre disponible</h2>
+        <p class="section-subtitle">Comparación del dólar blue y oficial con la última fecha completa del histórico.</p>
       </div>
       <div class="resumen-diario-card">
         <div class="resumen-diario-overlay">
-          <div class="resumen-diario-badge">📊 Cierre del mercado</div>
-          <p id="market-summary" class="resumen-diario-texto">Cargando resumen del mercado…</p>
+          <div class="resumen-diario-badge">📊 Histórico de cotizaciones</div>
+          <p id="market-summary" data-close-summary class="resumen-diario-texto">Consultando el último cierre disponible…</p>
           <span class="resumen-diario-fecha" id="resumen-fecha"></span>
-          <p class="resumen-ia-note">Resumen elaborado con asistencia de inteligencia artificial a partir de datos de mercado. El contenido puede no haber sido revisado por una persona antes de su publicación. <a href="/metodologia">Conocé nuestras fuentes y metodología</a>.</p>
+          <p class="resumen-ia-note">Cálculo automático basado en el histórico de CotizaYa (Bluelytics). Las cotizaciones de MEP y euro se muestran por separado, con sus propias fechas. <a href="/metodologia">Conocé nuestras fuentes y metodología</a>.</p>
         </div>
       </div>
     </section>
@@ -724,7 +724,7 @@ body.cz-home.dark {
   </footer>
 
   <!-- Cache-buster para que no te tome el JS viejo en Netlify -->
- <script type="module" src="js/script.js?v=4"></script>
+ <script type="module" src="js/script.js?v=5-preview"></script>
 <script>
   // En un vistazo — sincroniza desde IDs existentes
   function sincronizarVistazo() {
@@ -747,25 +747,7 @@ body.cz-home.dark {
   }
   document.addEventListener('DOMContentLoaded', sincronizarVistazo);
 
-  (async function cargarResumenDiario() {
-    try {
-      const res = await fetch('/resumen-diario.json?t=' + Date.now());
-      if (!res.ok) throw new Error('No se pudo cargar el resumen');
-      const texto = await res.text();
 
-      if (texto && texto.trim().length > 0) {
-        document.getElementById('market-summary').textContent = texto.trim();
-      }
-
-          const fechaEl = document.getElementById('resumen-fecha');
-      if (fechaEl) {
-        const hoy = new Date().toLocaleDateString('es-AR', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
-        fechaEl.textContent = '';
-      }
-    } catch (e) {
-      document.getElementById('market-summary').textContent = 'El resumen estará disponible al cierre del mercado.';
-    }
-  })();
 </script>
 
 <div class="qr-widget" id="qr-widget">
