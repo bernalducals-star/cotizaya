@@ -2,6 +2,7 @@ import fetch from "node-fetch";
 import RSSParser from "rss-parser";
 import fs from "fs";
 import path from "path";
+import { pathToFileURL } from "url";
 
 const parser = new RSSParser();
 
@@ -44,10 +45,10 @@ function todayAR() {
 function toDate(dateStr) {
   try {
     const d = new Date(dateStr);
-    if (isNaN(d.getTime())) return todayAR();
+    if (isNaN(d.getTime())) return "";
     return d.toLocaleDateString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" });
   } catch {
-    return todayAR();
+    return "";
   }
 }
 
@@ -56,17 +57,30 @@ function sanitizeXml(xml) {
   return xml.replace(/&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)/g, "&amp;");
 }
 
+// Los extractos son opcionales: ante código o contenido dudoso, mostrar el titular y su fuente.
+const CODE = /(?:<script\b|<iframe\b|\bjavascript:|GoogleAnalyticsObject|GoogleTagManager|\bgtag\s*\(|\bdataLayer\b|\bfunction\s*\(|\bfbq\s*\(|\bdocument\.|\bwindow\.|\(i\[r\]|\bvar\s+\w+\s*=|\bconst\s+\w+\s*=)/i;
+function plainText(text) {
+  return String(text || "").replace(/&(?:amp|lt|gt|quot|apos|nbsp|#\d+|#x[0-9a-f]+);/gi, entity => {
+    const key = entity.slice(1,-1).toLowerCase();
+    const named = {amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" "};
+    if (key in named) return named[key];
+    const n = key.startsWith("#x") ? parseInt(key.slice(2),16) : Number(key.slice(1));
+    return Number.isInteger(n) && n>=32 && n<=0x10ffff && !(n>=0xd800 && n<=0xdfff) ? String.fromCodePoint(n) : " ";
+  });
+}
 function toSummary(text) {
-  if (!text) return "";
-  let clean = text.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
-  // Quita el relleno que agregan algunos medios: "La nota X se publicó primero en Y" / "The post X appeared first on Y"
-  clean = clean
+  if (!text || CODE.test(String(text)) || CODE.test(plainText(text))) return "";
+  let clean = plainText(text).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()
     .replace(/\s*La nota .*? se publicó primero en .*$/i, "")
-    .replace(/\s*The post .*? appeared first on .*$/i, "")
-    .trim();
-  const sentences = clean.match(/[^.!?]+[.!?]+/g) || [];
-  if (sentences.length >= 2) return (sentences[0].trim() + " " + sentences[1].trim());
-  return clean.slice(0, 180).trim();
+    .replace(/\s*The post .*? appeared first on .*$/i, "").trim();
+  if (CODE.test(clean) || /[<>]/.test(clean)) return "";
+  if (clean.length <= 160) return clean;
+  const short = clean.slice(0,160).replace(/\s+\S*$/, "");
+  return short ? short + "…" : "";
+}
+function validLink(link) {
+  try { const u = new URL(link); return u.protocol === "https:" && !u.username && !u.password; }
+  catch { return false; }
 }
 
 function inferTags(title, category) {
@@ -93,31 +107,31 @@ function isEnglish(text) {
   return englishCount >= 3; // Si tiene 3+ palabras inglesas comunes, es inglés
 }
 
-function isRelevant(title, category) {
-  // Filtrar noticias en inglés
-  if (isEnglish(title)) return false;
-
-  if (category === "cripto") return true;
+function isRelevant(title, category, source = "", link = "") {
+  if (!title || isEnglish(title) || CODE.test(title)) return false;
   const t = title.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  // No basta que el título diga Argentina o que el feed se llame economía/cripto.
+  const offTopic = /\b(casinos?|apuestas? deportivas?|futbol|basket|tenis|formula 1|peliculas?|series? de television|incendios?|inundaciones?|evacuad[oa]s?|nacimientos de barro|seguridad alimentaria|personaje de la semana|feliz navidad|vuelos para las fiestas)\b/;
+  if (offTopic.test(t)) return false;
+  const crypto = /\b(bitcoin|btc|ethereum|eth|usdt|usdc|criptomonedas?|criptoactivos?|criptos?|cripto|stablecoins?|wallets?|autocustodia|blockchain|tokeniz\w*|hashrate|tether|coinbase)\b/;
+  if (category === "cripto") return crypto.test(t);
+  const finance = /\b(dolar(?:es)?|euros?|inflacion|economi\w*|finanz\w*|financier\w*|banc\w*|pesos?|mercados?|bolsa|reservas|bcra|deuda|bonos|acciones|fmi|cepo|export\w*|import\w*|salarios?|sueldos?|jubilaci\w*|impuestos?|ganancias|iva|tipo de cambio|brecha|plazo fijo|inversi\w*|ahorros?|credit\w*|tasas?|paritaria\w*|arca|rigi|riesgo pais|aguinaldo|pymes|tarjetas? de credito|actividad economica|industria|consumo|soja|divisas|corrida|capitales|retenciones|devaluaci\w*|precio\w*)\b/;
+  if (source === "Infobae") {
+    // Su RSS es general e internacional, no un feed de economía argentina.
+    try { if (!/^\/economia(?:\/|$)/.test(new URL(link).pathname)) return false; }
+    catch { return false; }
+  }
+  return finance.test(t) || crypto.test(t);
+}
 
-  const exclude = [
-    "spacex", "colombia", "venezuela", "chile", "mexico", "brasil",
-    "uribe", "petro", "maduro", "trump", "biden", "eeuu", "china",
-    "rusia", "ucrania", "gaza", "israel", "carrefour", "supermercado",
-    "descuento", "promo", "lanzamiento", "pelicula", "serie", "deporte",
-    "futbol", "basket", "tenis", "formula 1"
-  ];
-  if (exclude.some(k => t.includes(k))) return false;
-
-  const keywords = [
-    "dolar", "euro", "inflacion", "economia", "financiero", "financiera",
-    "banco", "peso", "mercado", "bolsa", "reservas", "bcra", "deuda",
-    "bonos", "acciones", "milei", "caputo", "imf", "fmi", "cepo",
-    "exportacion", "importacion", "salario", "sueldo", "jubilacion",
-    "impuesto", "ganancias", "iva", "tipo de cambio", "brecha",
-    "plazo fijo", "inversion", "ahorro", "credito", "tasa", "argentina"
-  ];
-  return keywords.some(k => t.includes(k));
+function cleanItem(item) {
+  if (!item || typeof item !== "object" || !validLink(item.link)) return null;
+  const title = plainText(item.title).replace(/\s+/g," ").trim();
+  if (!title || /[<>]/.test(title) || !/^[a-z0-9-]+$/.test(item.slug || "") ||
+      !/^\d{4}-\d{2}-\d{2}$/.test(item.date || "") || item.date > todayAR() ||
+      !["economia","cripto"].includes(item.category) ||
+      !isRelevant(title,item.category,item.source,item.link)) return null;
+  return {...item,title,summary:toSummary(item.summary)};
 }
 
 async function fetchFeed(feed) {
@@ -132,7 +146,7 @@ async function fetchFeed(feed) {
     const parsed = await parser.parseString(xml);
 
     const items = (parsed.items || []).slice(0, ITEMS_PER_FEED).map(item => {
-      const title = item.title?.trim() || "";
+      const title = plainText(item.title).trim();
       const slug = slugify(title);
       const category = feed.category;
 
@@ -148,7 +162,7 @@ async function fetchFeed(feed) {
         featured: false,
         related: [],
       };
-    }).filter(it => it.title && it.slug && isRelevant(it.title, it.category));
+    }).map(cleanItem).filter(Boolean);
 
     return feed.category === "cripto" ? items.slice(0, CRIPTO_MAX_PER_FEED) : items;
 
@@ -161,7 +175,7 @@ async function fetchFeed(feed) {
 async function main() {
   console.log("CotizaYa: generando noticias.json…");
 
-  const results = await Promise.allSettled(FEEDS.map(fetchFeed));
+  const results = process.argv.includes("--clean-only") ? [] : await Promise.allSettled(FEEDS.map(fetchFeed));
 
   const all = results
     .filter(r => r.status === "fulfilled")
@@ -180,12 +194,6 @@ async function main() {
   if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
   const outPath = path.join(outDir, "noticias.json");
 
-  // Si no hay noticias nuevas, preservar el archivo existente
-  if (fresh.length === 0) {
-    console.log("⚠️  Sin artículos nuevos — noticias.json sin cambios.");
-    return;
-  }
-
   // Leer noticias existentes para mergear
   let existing = [];
   if (fs.existsSync(outPath)) {
@@ -197,25 +205,22 @@ async function main() {
     }
   }
 
-  // Slugs para deduplicar y para contar cuántas son realmente nuevas
-  const existingSlugs = new Set(existing.map(n => n.slug));
+  const validExisting = existing.map(cleanItem).filter(Boolean);
+  if (!fresh.length && !validExisting.length) {
+    console.log("Sin noticias verificables; no se reemplaza el archivo existente.");
+    return;
+  }
+  const existingSlugs = new Set(validExisting.map(n => n.slug));
   const freshSlugs = new Set(fresh.map(n => n.slug));
-  const reallyNew = fresh.filter(n => !existingSlugs.has(n.slug));
-
-  // Mezcla y ordena por fecha (el orden previo se mantiene entre notas del mismo día)
-  const merged = [
-    ...fresh,
-    ...existing.filter(n => !freshSlugs.has(n.slug))
-  ]
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
-    .slice(0, MAX_ITEMS);
-
-  fs.writeFileSync(outPath, JSON.stringify(merged, null, 2), "utf-8");
-  console.log(`✅ ${merged.length} noticias guardadas (${reallyNew.length} realmente nuevas, ${fresh.length - reallyNew.length} ya existían y se actualizaron)`);
-  reallyNew.forEach(n => console.log(`   • [${n.category}] ${n.title}`));
+  const merged = [...fresh,...validExisting.filter(n => !freshSlugs.has(n.slug))]
+    .filter((n,i,a) => a.findIndex(x => x.slug === n.slug) === i)
+    .sort((a,b) => b.date.localeCompare(a.date))
+    .slice(0,MAX_ITEMS);
+  fs.writeFileSync(outPath,JSON.stringify(merged,null,2),"utf-8");
+  console.log(`${merged.length} titulares válidos; ${existing.length-validExisting.length} retirados del listado; ${fresh.filter(n=>!existingSlugs.has(n.slug)).length} nuevos.`);
 }
 
-main().catch(e => {
-  console.error("Error fatal:", e);
-  process.exit(1);
-});
+export { cleanItem, isRelevant, toSummary, validLink };
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+  main().catch(e => { console.error("Error fatal:",e); process.exit(1); });
+}

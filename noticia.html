@@ -255,17 +255,27 @@
       return params.get('slug');
     }
 
+    function escapeHTML(value) {
+      return String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    function safeSourceURL(value) {
+      try {
+        const url = new URL(value);
+        return url.protocol === 'https:' && !url.username && !url.password ? url.href : '';
+      } catch { return ''; }
+    }
+
     // Renderizar noticia
     async function loadNoticia() {
       const slug = getSlugFromURL();
       const container = document.getElementById('noticia-content');
 
-      if (!slug) {
+      if (!slug || !/^[a-z0-9-]+$/.test(slug)) {
         container.innerHTML = `
           <div class="noticia-error">
             <h2>Noticia no encontrada</h2>
             <p>No se especificó ningún artículo.</p>
-            <a href="/#noticias" style="color: var(--accent)">← Volver a noticias</a>
+            <a href="/noticias/" style="color: var(--accent)">← Volver a noticias</a>
           </div>`;
         return;
       }
@@ -275,10 +285,12 @@
         let noticia = null;
         let noticias = [];
         try {
-          const res = await fetch('/noticias/noticias.json');
+          const res = await fetch('/noticias/noticias.json', {cache:'no-store'});
           if (res.ok) {
-            noticias = await res.json();
+            const rows = await res.json();
+            if (Array.isArray(rows)) noticias = rows.filter(n=>n && typeof n.title==='string');
             noticia = noticias.find(n => n.slug === slug);
+            if (noticia) noticia = {...noticia, originalLink: noticia.link || noticia.originalLink};
           }
         } catch(e) {}
 
@@ -308,7 +320,7 @@
             <div class="noticia-error">
               <h2>Noticia no encontrada</h2>
               <p>Es posible que esta noticia ya no esté disponible.</p>
-              <a href="/#noticias" style="color: var(--accent)">← Volver a noticias</a>
+              <a href="/noticias/" style="color: var(--accent)">← Volver a noticias</a>
             </div>`;
           return;
         }
@@ -323,34 +335,35 @@
         const iconos = { economia: '📈', cripto: '₿' };
         const icono = iconos[noticia.category] || '📰';
 
+        const sourceURL = safeSourceURL(noticia.originalLink);
         const fechaStr = noticia.date
           ? new Date(noticia.date + 'T12:00:00').toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' })
           : '';
 
         container.innerHTML = `
-          <a href="/#noticias" class="noticia-back">← Volver a noticias</a>
+          <a href="/noticias/" class="noticia-back">← Volver a noticias</a>
 
-          <span class="noticia-categoria">${noticia.category}</span>
+          <span class="noticia-categoria">${escapeHTML(noticia.category)}</span>
 
-          <h1 class="noticia-titulo">${noticia.title}</h1>
+          <h1 class="noticia-titulo">${escapeHTML(noticia.title)}</h1>
 
           <div class="noticia-meta">
-            ${fechaStr ? `<span>📅 ${fechaStr}</span>` : ''}
-            <span>📰 ${noticia.source}</span>
+            ${fechaStr ? `<span>📅 ${escapeHTML(fechaStr)}</span>` : ''}
+            <span>📰 ${escapeHTML(noticia.source)}</span>
           </div>
 
           <div class="noticia-imagen-placeholder">${icono}</div>
 
-          <div class="noticia-resumen">${noticia.summary || ''}</div>
+          <div class="noticia-resumen">${escapeHTML(noticia.summary || 'Consultá el artículo en el medio original.')}</div>
 
-          ${noticia.tags && noticia.tags.length ? `
+          ${Array.isArray(noticia.tags) && noticia.tags.length ? `
           <div class="noticia-tags">
-            ${noticia.tags.map(t => `<span class="noticia-tag">#${t}</span>`).join('')}
+            ${noticia.tags.map(t => `<span class="noticia-tag">#${escapeHTML(t)}</span>`).join('')}
           </div>` : ''}
 
           <div class="noticia-fuente-box">
-            <p>Fuente: <strong>${noticia.source}</strong></p>
-            ${noticia.originalLink ? `<a href="${noticia.originalLink}" target="_blank" rel="noopener">Leer nota completa →</a>` : ''}
+            <p>Fuente: <strong>${escapeHTML(noticia.source)}</strong></p>
+            ${sourceURL ? `<a href="${escapeHTML(sourceURL)}" target="_blank" rel="noopener noreferrer">Leer en el medio original →</a>` : ''}
           </div>
 
           ${relacionadas.length ? `
@@ -358,9 +371,9 @@
             <h3>Más noticias relacionadas</h3>
             <div class="relacionadas-grid">
               ${relacionadas.map(r => `
-                <a href="/noticia.html?slug=${r.slug}" class="relacionada-card">
-                  <div class="r-source">${r.source}</div>
-                  <div class="r-title">${r.title}</div>
+                <a href="/noticia.html?slug=${encodeURIComponent(r.slug)}" class="relacionada-card">
+                  <div class="r-source">${escapeHTML(r.source)}</div>
+                  <div class="r-title">${escapeHTML(r.title)}</div>
                 </a>
               `).join('')}
             </div>
@@ -371,7 +384,7 @@
         container.innerHTML = `
           <div class="noticia-error">
             <h2>Error al cargar la noticia</h2>
-            <a href="/#noticias" style="color: var(--accent)">← Volver a noticias</a>
+            <a href="/noticias/" style="color: var(--accent)">← Volver a noticias</a>
           </div>`;
       }
     }
