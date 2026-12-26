@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-25",
+    "source": "Oficial",
+    "value_sell": 1655.0,
+    "value_buy": 1605.0
+  },
+  {
+    "date": "2026-12-25",
+    "source": "Blue",
+    "value_sell": 1705.0,
+    "value_buy": 1685.0
+  },
+  {
     "date": "2026-12-24",
     "source": "Oficial",
     "value_sell": 1655.0,
