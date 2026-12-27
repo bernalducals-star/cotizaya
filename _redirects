@@ -2,3 +2,4 @@ http://cotizaya.ar/* https://cotizaya.ar/:splat 301
 http://www.cotizaya.ar/* https://cotizaya.ar/:splat 301
 
 /noticia.html /noticia 301
+/articulos/que-es-el-dolar-blue.html /que-es-el-dolar-blue 301

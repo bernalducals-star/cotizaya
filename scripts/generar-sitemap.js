@@ -5,7 +5,13 @@ const BASE_URL = "https://cotizaya.ar";
 
 const staticUrls = [
   { loc: "/", changefreq: "hourly", priority: "1.0" },
-  { loc: "/noticia.html", changefreq: "daily", priority: "0.8" },
+  { loc: "/noticias/", changefreq: "daily", priority: "0.7" },
+  { loc: "/aprender/", changefreq: "monthly", priority: "0.7" },
+  { loc: "/que-es-el-dolar-blue", changefreq: "monthly", priority: "0.7" },
+  { loc: "/que-es-el-dolar-mep", changefreq: "monthly", priority: "0.7" },
+  { loc: "/que-es-el-dolar-ccl", changefreq: "monthly", priority: "0.7" },
+  { loc: "/que-es-el-dolar-tarjeta", changefreq: "monthly", priority: "0.7" },
+  { loc: "/que-es-la-brecha-cambiaria", changefreq: "monthly", priority: "0.7" },
   { loc: "/contact.html", changefreq: "monthly", priority: "0.5" },
   { loc: "/privacy.html", changefreq: "monthly", priority: "0.3" },
 ];

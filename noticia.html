@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,follow" />
   <title>Noticia - CotizaYa</title>
   <meta name="description" content="Noticia económica de CotizaYa" />
   <link rel="stylesheet" href="/styles.css" />
@@ -181,7 +182,6 @@
     }
     .radar-banner a:hover { text-decoration: underline; }
   </style>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9801320510437563" crossorigin="anonymous"></script>
   <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "x59cz2mynz");</script>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CHC3TPXEEW"></script>
@@ -268,6 +268,8 @@
     // Renderizar noticia
     async function loadNoticia() {
       const slug = getSlugFromURL();
+      const guias = {"dolar-blue-que-es": "/que-es-el-dolar-blue", "que-es-el-dolar-mep-como-comprarlo-en-argentina": "/que-es-el-dolar-mep", "que-es-el-dolar-ccl-contado-con-liquidacion": "/que-es-el-dolar-ccl", "que-es-el-dolar-tarjeta-en-argentina": "/que-es-el-dolar-tarjeta", "que-es-la-brecha-cambiaria-en-argentina": "/que-es-la-brecha-cambiaria", "que-es-el-dolar-blue": "/que-es-el-dolar-blue", "que-es-el-dolar-mep": "/que-es-el-dolar-mep", "que-es-el-dolar-ccl": "/que-es-el-dolar-ccl", "que-es-el-dolar-tarjeta": "/que-es-el-dolar-tarjeta", "que-es-la-brecha-cambiaria": "/que-es-la-brecha-cambiaria", "dolar-oficial-vs-blue": "/que-es-la-brecha-cambiaria"};
+      if (Object.prototype.hasOwnProperty.call(guias, slug)) { window.location.replace(guias[slug]); return; }
       const container = document.getElementById('noticia-content');
 
       if (!slug || !/^[a-z0-9-]+$/.test(slug)) {
@@ -329,7 +331,7 @@
         document.querySelector('meta[name="description"]').setAttribute('content', noticia.summary || '');
 
         const relacionadas = noticias
-          .filter(n => n.category === noticia.category && n.slug !== noticia.slug)
+          .filter(n => n.category === noticia.category && n.slug !== noticia.slug && safeSourceURL(n.link))
           .slice(0, 4);
 
         const iconos = { economia: '📈', cripto: '₿' };
@@ -371,7 +373,7 @@
             <h3>Más noticias relacionadas</h3>
             <div class="relacionadas-grid">
               ${relacionadas.map(r => `
-                <a href="/noticia.html?slug=${encodeURIComponent(r.slug)}" class="relacionada-card">
+                <a href="${escapeHTML(safeSourceURL(r.link))}" target="_blank" rel="noopener noreferrer" class="relacionada-card">
                   <div class="r-source">${escapeHTML(r.source)}</div>
                   <div class="r-title">${escapeHTML(r.title)}</div>
                 </a>

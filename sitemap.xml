@@ -6,11 +6,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://cotizaya.ar/noticia.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://cotizaya.ar/contact.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -22868,7 +22863,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cotizaya.ar/articulos/que-es-el-dolar-blue.html</loc>
+    <loc>https://cotizaya.ar/que-es-el-dolar-blue</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -22908,25 +22903,39 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cotizaya.ar/noticia?slug=como-comprar-usdt-argentina</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cotizaya.ar/noticia?slug=dolar-ahorro-argentina</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cotizaya.ar/noticia?slug=devolucion-percepciones-arca</loc>
-    <lastmod>2026-07-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://cotizaya.ar/dolar-ccl</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cotizaya.ar/noticias/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cotizaya.ar/aprender/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cotizaya.ar/que-es-el-dolar-mep</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cotizaya.ar/que-es-el-dolar-ccl</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cotizaya.ar/que-es-el-dolar-tarjeta</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cotizaya.ar/que-es-la-brecha-cambiaria</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

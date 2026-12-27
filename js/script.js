@@ -943,9 +943,9 @@ async function loadNews() {
     listEl.innerHTML = items
       .slice(0, CONFIG.DEFAULT_NEWS_LIMIT)
       .map((it) => `
-        <a class="news-item" href="${it.slug ? `/noticia.html?slug=${it.slug}` : escapeAttr(it.link)}" target="${it.slug || it.link.startsWith('/') ? '_self' : '_blank'}" rel="noopener noreferrer">
+        <a class="news-item" href="${escapeHtml(it.link)}" target="_blank" rel="noopener noreferrer">
           <div class="news-title">${escapeHtml(it.title)}</div>
-          <div class="news-meta">${escapeHtml(it.source)} • ${escapeHtml(it.date)}</div>
+          <div class="news-meta">${escapeHtml(it.source)} • ${escapeHtml(it.date)} · Leer en la fuente ↗</div>
         </a>
       `)
       .join("");
@@ -956,25 +956,28 @@ async function loadNews() {
   }
 }
 
+function safeNewsSource(link) {
+  try {
+    const url = new URL(String(link || ""));
+    return url.protocol === "https:" && !url.username && !url.password ? url.href : "";
+  } catch { return ""; }
+}
+
 async function fetchLocalNewsIndex() {
   try {
     const res = await fetch("/noticias/noticias.json", { cache: "no-store" });
     if (!res.ok) return [];
-
     const data = await res.json();
-
     return (Array.isArray(data) ? data : [])
-      .map(n => {
-       const link = n.slug ? `/noticia.html?slug=${n.slug}` : (n.link || n.url || "");
-        return {
-          title: n.title || "",
-          link,
-          source: n.source || "CotizaYa",
-          date: n.date || "Reciente",
-          ts: Date.now()
-        };
-      })
-      .filter(it => it.title && it.link);
+      .filter(n => n && typeof n.title === "string" && n.title.trim())
+      .map(n => ({
+        title: n.title.trim(),
+        link: safeNewsSource(n.link || n.url),
+        source: n.source || "Medio externo",
+        date: n.date || "",
+        ts: Date.parse(n.date) || 0
+      }))
+      .filter(it => it.link);
   } catch (e) {
     console.warn("No se pudo cargar noticias.json", e);
     return [];
@@ -982,49 +985,9 @@ async function fetchLocalNewsIndex() {
 }
 
 async function fetchNewsItemsCached(limit) {
-  const now = Date.now();
-
-  // 1) Local primero SIEMPRE
+  // No mezclar con la caché anterior: guardaba enlaces a fichas de contenido breve.
   const localItems = await fetchLocalNewsIndex();
-
-  // 2) Cache memoria
-  if (cache.news.data && now - cache.news.ts < CONFIG.NEWS_CACHE_MS) {
-    return dedupAndSort(localItems.concat(cache.news.data)).slice(0, limit);
-  }
-
-  // 3) Cache session
-  try {
-    const raw = sessionStorage.getItem("cotizaya_news_cache");
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      if (parsed?.ts && Array.isArray(parsed?.data) && now - parsed.ts < CONFIG.NEWS_CACHE_MS) {
-        cache.news = parsed;
-        return dedupAndSort(localItems.concat(parsed.data)).slice(0, limit);
-      }
-    }
-  } catch (_) {}
-
-  // 4) RSS opcional: si falla, no rompe
-   const feeds = [];
-
-  let all = [...localItems];
-
-  for (const feed of feeds) {
-    try {
-      const xmlText = await fetchRSSWithFallback(feed.url);
-      const items = parseFeed(xmlText, feed.name);
-      all = all.concat(items);
-    } catch (e) {
-      console.warn("Noticias: feed falló", feed.name, e);
-    }
-  }
-
-  const final = dedupAndSort(all);
-
-  cache.news = { ts: now, data: final };
-  try { sessionStorage.setItem("cotizaya_news_cache", JSON.stringify(cache.news)); } catch (_) {}
-
-  return final.slice(0, limit);
+  return dedupAndSort(localItems).slice(0, limit);
 }
 
 function dedupAndSort(items) {
