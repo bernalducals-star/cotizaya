@@ -83,9 +83,8 @@ Ejemplos:
 - https://cotizaya.ar/historico/2020-03-20/ (inicio de la pandemia)
 
 ### Artículos SEO
-- https://cotizaya.ar/noticia?slug=que-es-el-dolar-blue
-- https://cotizaya.ar/noticia?slug=dolar-oficial-vs-blue
-- https://cotizaya.ar/noticia?slug=inflacion-vs-dolar-argentina
+- https://cotizaya.ar/que-es-el-dolar-blue
+- https://cotizaya.ar/que-es-la-brecha-cambiaria
 
 ### Noticias financieras
 URL: https://cotizaya.ar/noticia  

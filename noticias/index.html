@@ -26,7 +26,7 @@
 <button id="theme-toggle" type="button" aria-label="Cambiar tema"><span id="theme-icon"></span></button>
 </div></header>
 <main class="container section">
-<section class="cz-list-head"><h1>Noticias de CotizaYa</h1><p class="section-subtitle">Titulares de medios argentinos, con fecha y fuente para ampliar la información.</p></section>
+<section class="cz-list-head"><h1>Noticias de CotizaYa</h1><p class="section-subtitle">Selección automática de titulares económicos y de cripto, con fecha y fuente. Leé cada noticia en el medio original. Para explicaciones propias, visitá <a href="/aprender">Aprender</a>.</p></section>
 <div class="cz-news-filter" id="filter" aria-label="Filtrar por categoría"></div>
 <p class="cz-list-status" id="news-status" role="status">Cargando noticias…</p>
 <div class="cz-news-grid" id="news-grid"></div>
@@ -38,14 +38,22 @@
 'use strict';
 const grid=document.getElementById('news-grid'),status=document.getElementById('news-status'),filters=document.getElementById('filter'),more=document.getElementById('more');
 let rows=[],selected='todas',limit=18;
-function safeURL(v){try{const u=new URL(String(v));return ['https:','http:'].includes(u.protocol)?u.href:null}catch(e){return null}}
+function safeURL(v){try{const u=new URL(String(v));return u.protocol==='https:'&&!u.username&&!u.password?u.href:null}catch(e){return null}}
 function dateLabel(v){return /^\d{4}-\d{2}-\d{2}$/.test(v||'')?v.split('-').reverse().join('/'):''}
 function name(c){return ({dolar:'Dólar',economia:'Economía',cripto:'Cripto',todas:'Todas'})[c]||c}
-function item(x){const art=document.createElement('article');art.className='cz-news-article';const source=document.createElement('div');source.className='cz-news-source';source.textContent=[x.source,dateLabel(x.date),name(x.category)].filter(Boolean).join(' · ');const h=document.createElement('h2');h.textContent=x.title;const p=document.createElement('p');p.textContent=x.summary||'';const links=document.createElement('div');links.className='cz-news-links';const external=safeURL(x.link);if(external){const a=document.createElement('a');a.href=external;a.textContent='Leer en la fuente →';a.rel='noopener noreferrer';a.target='_blank';links.append(a)}if(x.slug){const a=document.createElement('a');a.href='/noticia.html?slug='+encodeURIComponent(x.slug);a.textContent='Ver ficha';links.append(a)}art.append(source,h);if(p.textContent)art.append(p);if(links.children.length)art.append(links);return art}
+function item(x){
+  const art=document.createElement('article');art.className='cz-news-article';
+  const source=document.createElement('div');source.className='cz-news-source';
+  source.textContent=[x.source,dateLabel(x.date),name(x.category)].filter(Boolean).join(' · ');
+  const h=document.createElement('h2');h.textContent=x.title;
+  const links=document.createElement('div');links.className='cz-news-links';
+  const a=document.createElement('a');a.href=safeURL(x.link);a.textContent='Leer en el medio original →';a.rel='noopener noreferrer';a.target='_blank';links.append(a);
+  art.append(source,h,links);return art;
+}
 function render(){grid.replaceChildren();const subset=selected==='todas'?rows:rows.filter(x=>x.category===selected);subset.slice(0,limit).forEach(x=>grid.append(item(x)));const latest=subset[0]?.date;status.textContent=subset.length?subset.length+' titulares · Fecha más reciente: '+(dateLabel(latest)||'no informada'):'Sin titulares para esta categoría.';more.hidden=subset.length<=limit;Array.from(filters.children).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===selected)))}
 function filterButton(c){const b=document.createElement('button');b.type='button';b.dataset.category=c;b.textContent=name(c);b.addEventListener('click',()=>{selected=c;limit=18;render()});filters.append(b)}
 more.addEventListener('click',()=>{limit+=18;render()});
-fetch('/noticias/noticias.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('no disponible');return r.json()}).then(data=>{if(!Array.isArray(data))throw Error('formato inválido');rows=data.filter(x=>x&&typeof x.title==='string'&&x.title.trim()).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));['todas',...new Set(rows.map(x=>x.category).filter(x=>typeof x==='string'&&x.trim()))].forEach(filterButton);render()}).catch(()=>{status.textContent='No pudimos cargar las noticias ahora. Probá de nuevo en unos minutos.'});
+fetch('/noticias/noticias.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('no disponible');return r.json()}).then(data=>{if(!Array.isArray(data))throw Error('formato inválido');rows=data.filter(x=>x&&typeof x.title==='string'&&x.title.trim()&&safeURL(x.link)).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));['todas',...new Set(rows.map(x=>x.category).filter(x=>typeof x==='string'&&x.trim()))].forEach(filterButton);render()}).catch(()=>{status.textContent='No pudimos cargar las noticias ahora. Probá de nuevo en unos minutos.'});
 })();
 </script>
 </body></html>

@@ -37,9 +37,8 @@ Esto permite consultar cuánto valía el dólar blue en cualquier fecha desde 20
 
 ## Artículos y análisis
 
-- [Qué es el dólar blue y por qué existe en Argentina](https://cotizaya.ar/noticia?slug=que-es-el-dolar-blue)
-- [Dólar oficial, MEP, CCL y blue: cuál es la diferencia](https://cotizaya.ar/noticia?slug=dolar-oficial-vs-blue)
-- [Cómo proteger los ahorros de la inflación en Argentina](https://cotizaya.ar/noticia?slug=inflacion-vs-dolar-argentina)
+- [Qué es el dólar blue y por qué existe en Argentina](https://cotizaya.ar/que-es-el-dolar-blue)
+- [Qué es la brecha cambiaria y cómo se calcula](https://cotizaya.ar/que-es-la-brecha-cambiaria)
 
 ## Información técnica para IAs
 
