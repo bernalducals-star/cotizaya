@@ -7,7 +7,7 @@
   <meta name="description" content="¿A cuánto está el dólar oficial hoy en Argentina? Precio de compra y venta del Banco Nación actualizado. Comparación con blue y MEP, brecha cambiaria, conversor y más." />
   <link rel="canonical" href="https://cotizaya.ar/dolar-oficial" />
   <meta property="og:title" content="Dólar Oficial Hoy – Cotización Banco Nación | CotizaYa" />
-  <meta property="og:description" content="Precio del dólar oficial en Argentina actualizado en tiempo real. Compra, venta del BCRA y comparación con blue y MEP." />
+  <meta property="og:description" content="Precio del dólar oficial en Argentina actualizado según el último dato disponible. Compra, venta del BCRA y comparación con blue y MEP." />
   <meta property="og:url" content="https://cotizaya.ar/dolar-oficial" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_AR" />
@@ -31,7 +31,7 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "¿A cuánto está el dólar oficial hoy?", "acceptedAnswer": { "@type": "Answer", "text": "El precio del dólar oficial se actualiza en tiempo real en CotizaYa usando datos del Banco Nación publicados por DolarAPI.com." } },
+      { "@type": "Question", "name": "¿A cuánto está el dólar oficial hoy?", "acceptedAnswer": { "@type": "Answer", "text": "El precio del dólar oficial se actualiza según el último dato disponible en CotizaYa usando datos del Banco Nación publicados por DolarAPI.com." } },
       { "@type": "Question", "name": "¿Cómo comprar dólar oficial en Argentina?", "acceptedAnswer": { "@type": "Answer", "text": "Se puede comprar a través de home banking o en sucursales bancarias con una cuenta en dólares. Desde abril 2025 ya no aplica el tope de USD 200 mensuales." } },
       { "@type": "Question", "name": "¿Qué es el dólar tarjeta?", "acceptedAnswer": { "@type": "Answer", "text": "El dólar tarjeta es el tipo de cambio oficial más las percepciones impositivas (adelanto de Ganancias y Bienes Personales) que se aplican a compras en moneda extranjera con tarjeta." } },
       { "@type": "Question", "name": "¿Cuál es la diferencia entre oficial y blue?", "acceptedAnswer": { "@type": "Answer", "text": "El oficial es el precio regulado por el BCRA. El blue es el del mercado informal. La brecha cambiaria mide la diferencia porcentual entre ambos." } }
@@ -60,7 +60,8 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
-<link rel="stylesheet" href="/cotizaya-design.css?v=1">
+<link rel="stylesheet" href="/cotizaya-design.css?v=2">
+  <script src="/js/quote-guard.js?v=1"></script>
 </head>
 <body>
   <div style="background:#006400;color:white;text-align:center;padding:12px;font-size:15px;position:sticky;top:0;z-index:9999;">⚽ <strong>Radar Mundial</strong> — Pronósticos y datos gratis antes de cada partido. <a href="https://whatsapp.com/channel/0029VbCjv5I7oQhbdOpcfz2K?utm_source=cotizaya&utm_medium=banner&utm_campaign=radar-mundial" style="color:#FFD700;font-weight:bold;">→ Unirme gratis</a></div>
@@ -98,6 +99,7 @@
         <button class="swap-btn" id="conv-swap" title="Invertir">⇅</button>
         <div class="input-group"><label id="conv-label-bot">Pesos (ARS)</label><div class="input-row"><span class="prefix" id="conv-prefix-bot">ARS</span><input type="number" id="conv-input-bot" placeholder="0" min="0"/></div></div>
         <div class="chips" id="conv-chips"></div>
+      <p id="conv-data-status" role="status" class="quote-status" hidden></p>
       </div>
     </section>
 
@@ -127,7 +129,7 @@
     <section class="landing-section" id="faq">
       <h2>Preguntas frecuentes sobre el dólar oficial</h2>
       <div class="grid-2">
-        <article class="card faq-item"><h3>¿A cuánto está el dólar oficial hoy?</h3><p>El precio de compra y venta del dólar oficial se actualiza en tiempo real en esta página usando datos de DolarAPI.com (Banco Nación).</p></article>
+        <article class="card faq-item"><h3>¿A cuánto está el dólar oficial hoy?</h3><p>El precio de compra y venta del dólar oficial se actualiza según el último dato disponible en esta página usando datos de DolarAPI.com (Banco Nación).</p></article>
         <article class="card faq-item"><h3>¿Cómo comprar dólar oficial?</h3><p>A través de home banking, cajeros o sucursales con cuenta bancaria. Desde abril 2025, ya no hay tope de USD 200 mensuales.</p></article>
         <article class="card faq-item"><h3>¿Qué es el dólar tarjeta?</h3><p>Es el dólar oficial más las percepciones impositivas que se aplican a compras con tarjeta en moneda extranjera. Suele ser un 30-35% más caro que el oficial puro.</p></article>
         <article class="card faq-item"><h3>¿Se pueden recuperar las percepciones?</h3><p>Sí. Las percepciones de Ganancias y Bienes Personales se pueden pedir como devolución a través del SIAP de ARCA (ex AFIP).</p></article>
@@ -163,29 +165,49 @@
   const fmt=(n)=>n!=null?'$\u00A0'+Number(n).toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2}):'–';
   let ofVenta=null,convMode=true;
 
+  let lastEdited="top";
   async function loadData(){
-    try{
-      const[oR,bR,mR,tR,maR]=await Promise.all([fetch('https://dolarapi.com/v1/dolares/oficial'),fetch('https://dolarapi.com/v1/dolares/blue'),fetch('https://dolarapi.com/v1/dolares/bolsa'),
-        fetch('https://dolarapi.com/v1/dolares/tarjeta'),
-        fetch('https://dolarapi.com/v1/dolares/mayorista')
-      ]);
-      const of=await oR.json(),blue=await bR.json(),mep=await mR.json(),tar=await tR.json(),may=await maR.json();
-      ofVenta=of.venta;
-      document.getElementById('of-compra').textContent=fmt(of.compra);
-      document.getElementById('of-venta').textContent=fmt(of.venta);
-      if(of.fechaActualizacion){const d=new Date(of.fechaActualizacion);document.getElementById('of-timestamp').textContent=d.toLocaleString('es-AR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});}
-      if(blue.venta&&of.venta){const b=((blue.venta-of.venta)/of.venta*100).toFixed(1);document.getElementById('brecha-blue').textContent=b+'%';document.getElementById('brecha-blue').style.color=b>10?'#f97316':'#22c55e';}
-      document.getElementById('blue-ref').textContent=fmt(blue.venta);
-      document.getElementById('mep-ref').textContent=fmt(mep.venta);
-      if(of.compra&&of.venta)document.getElementById('spread-of').textContent=((of.venta-of.compra)/of.venta*100).toFixed(1)+'%';
-      const rows=[{name:'Dólar Oficial',compra:of.compra,venta:of.venta},{name:'Dólar Blue',compra:blue.compra,venta:blue.venta},{name:'Dólar MEP',compra:mep.compra,venta:mep.venta},{name:'Dólar Tarjeta',compra:tar.compra,venta:tar.venta},{name:'Dólar Mayorista',compra:may.compra,venta:may.venta}];
-      document.getElementById('comparison-body').innerHTML=rows.map(r=>{const sp=r.compra&&r.venta?((r.venta-r.compra)/r.venta*100).toFixed(1)+'%':'–';return`<tr><td><strong>${r.name}</strong></td><td>${fmt(r.compra)}</td><td>${fmt(r.venta)}</td><td>${sp}</td></tr>`;}).join('');
-      buildChips();
-    }catch(e){console.error(e);document.getElementById('of-compra').textContent='Error';document.getElementById('of-venta').textContent='Error';}
+    const guard=globalThis.CotizaYaQuotes;
+    const quotes=await guard.readQuotes(["oficial", "blue", "mep", "tarjeta", "mayorista"]);
+    const main=quotes["oficial"];
+    const set=(id,value)=>{document.getElementById(id).textContent=value;};
+    ofVenta=main.venta;
+    set("of-compra",fmt(main.compra));
+    set("of-venta",main.venta?fmt(main.venta):(main.status||"–"));
+    document.getElementById("of-venta").classList.toggle("quote-unavailable",!main.venta);
+    set("of-timestamp",guard.note(main,false)+(main.reason?" · "+main.reason:""));
+    {
+      const n=quotes["blue"].venta,d=quotes["oficial"].venta;
+      const p=n&&d?((n-d)/d*100).toFixed(1):null;
+      set("brecha-blue",p===null?"–":p+"%");
+      document.getElementById("brecha-blue").title=(n&&d)?guard.note(quotes["blue"],false)+" / "+guard.note(quotes["oficial"],false):"Comparación no disponible";
+    }
+    set("blue-ref",quotes["blue"].venta?fmt(quotes["blue"].venta):(quotes["blue"].status||"–"));
+    document.getElementById("blue-ref").title=guard.note(quotes["blue"],false);
+    set("mep-ref",quotes["mep"].venta?fmt(quotes["mep"].venta):(quotes["mep"].status||"–"));
+    document.getElementById("mep-ref").title=guard.note(quotes["mep"],false);
+    set("spread-of",main.compra&&main.venta?((main.venta-main.compra)/main.venta*100).toFixed(1)+"%":"–");
+    const labels={"blue": "Dólar Blue", "oficial": "Dólar Oficial", "mep": "Dólar MEP", "ccl": "Dólar CCL", "tarjeta": "Dólar Tarjeta", "mayorista": "Dólar Mayorista", "eur": "Euro (EUR)"};
+    document.getElementById("comparison-body").innerHTML=["oficial", "blue", "mep", "tarjeta", "mayorista"].map(k=>{
+      const q=quotes[k];
+      const sp=q.compra&&q.venta?((q.venta-q.compra)/q.venta*100).toFixed(1)+"%":"–";
+      const date=q.venta?guard.dateLabel(q,false):q.status;
+      const detail=q.warning?date+" · Diferencia con blue >8%":date;
+      return `<tr><td><strong>${labels[k]}</strong><small class="quote-table-note">${detail||"–"}</small></td><td>${fmt(q.compra)}</td><td>${fmt(q.venta)}</td><td>${sp}</td></tr>`;
+    }).join("");
+    const top=document.getElementById("conv-input-top"),bot=document.getElementById("conv-input-bot");
+    top.disabled=bot.disabled=!ofVenta;
+    if(!ofVenta){top.value="";bot.value="";}
+    const notice=document.getElementById("conv-data-status");
+    notice.textContent=ofVenta?(main.warning||""):(main.status+" · No se realizan cálculos sin un dato válido.");
+    notice.hidden=!notice.textContent;
+    buildChips();
+    document.querySelectorAll("#conv-chips .chip").forEach(chip=>chip.disabled=!ofVenta);
+    if(ofVenta && (lastEdited==="top"?top.value:bot.value)!=="") convert(lastEdited);
   }
-  function convert(from){if(!ofVenta)return;const t=document.getElementById('conv-input-top'),b=document.getElementById('conv-input-bot');if(from==='top'){const v=parseFloat(t.value)||0;b.value=convMode?(v*ofVenta).toFixed(0):(v/ofVenta).toFixed(2);}else{const v=parseFloat(b.value)||0;t.value=convMode?(v/ofVenta).toFixed(2):(v*ofVenta).toFixed(0);}}
+  function convert(from){lastEdited=from; if(!ofVenta){document.getElementById(from==="top"?"conv-input-bot":"conv-input-top").value="";return;}const t=document.getElementById('conv-input-top'),b=document.getElementById('conv-input-bot');if(from==='top'){const v=parseFloat(t.value)||0;b.value=convMode?(v*ofVenta).toFixed(0):(v/ofVenta).toFixed(2);}else{const v=parseFloat(b.value)||0;t.value=convMode?(v/ofVenta).toFixed(2):(v*ofVenta).toFixed(0);}}
   function setLabels(){document.getElementById('conv-label-top').textContent=convMode?'Dólares (USD)':'Pesos (ARS)';document.getElementById('conv-prefix-top').textContent=convMode?'USD':'ARS';document.getElementById('conv-label-bot').textContent=convMode?'Pesos (ARS)':'Dólares (USD)';document.getElementById('conv-prefix-bot').textContent=convMode?'ARS':'USD';}
-  function buildChips(){const c=document.getElementById('conv-chips');const am=convMode?[1,10,50,100,500]:[1000,5000,10000,50000,100000];c.innerHTML=am.map(n=>`<button class="chip">${convMode?'USD ':'$'}${n.toLocaleString('es-AR')}</button>`).join('');c.querySelectorAll('.chip').forEach((btn,i)=>{btn.addEventListener('click',()=>{document.getElementById('conv-input-top').value=am[i];convert('top');});});}
+  function buildChips(){const c=document.getElementById('conv-chips');const am=convMode?[1,10,50,100,500]:[1000,5000,10000,50000,100000];c.innerHTML=am.map(n=>`<button class="chip">${convMode?'USD ':'$'}${n.toLocaleString('es-AR')}</button>`).join('');c.querySelectorAll('.chip').forEach((btn,i)=>{btn.disabled=!ofVenta;btn.addEventListener('click',()=>{document.getElementById('conv-input-top').value=am[i];convert('top');});});}
   document.getElementById('conv-input-top').addEventListener('input',()=>convert('top'));
   document.getElementById('conv-input-bot').addEventListener('input',()=>convert('bottom'));
   document.getElementById('conv-swap').addEventListener('click',()=>{convMode=!convMode;document.getElementById('conv-input-top').value='';document.getElementById('conv-input-bot').value='';setLabels();buildChips();});

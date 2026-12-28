@@ -1,4 +1,6 @@
 import { getNewsMock } from "../data/news.service.js";
+import "./quote-guard.js?v=1";
+const quoteGuard = globalThis.CotizaYaQuotes;
 
 /* =========================
    CotizaYa - script.js (estable + sin romper UI)
@@ -173,6 +175,7 @@ function paintValueWithDelta(targetId, newValue, oldValue, formatter) {
 
   if (!Number.isFinite(newValue)) {
     el.textContent = "–";
+    el.style.opacity = "1";
     return;
   }
 
@@ -190,7 +193,7 @@ function paintValueWithDelta(targetId, newValue, oldValue, formatter) {
     } else {
       const arrow = p > 0 ? "▲" : p < 0 ? "▼" : "•";
       const pAbs = Math.abs(p);
-      const pTxt = `${arrow} ${pAbs.toFixed(2)}%`;
+      const pTxt = `${arrow} ${pAbs.toFixed(2)}%`;
       el.textContent = `${base} ${pTxt}`;
       if (p > 0) el.classList.add("price-up");
       if (p < 0) el.classList.add("price-down");
@@ -394,6 +397,8 @@ async function loadQuotes({ silent = false } = {}) {
 
   // UI Fiat + deltas
   updateFiatUI(state.fiat, prevFiat);
+  if ($("converter-currency")?.value === "usd_mep" && !state.fiat.usd_mep?.venta)
+    setText("converter-result", "Resultado: dato en revisión. No se realiza el cálculo.");
 
   // UI Cripto + deltas (solo BTC destacado)
   updateCryptoUI(state.crypto, prevCrypto);
@@ -446,11 +451,12 @@ async function fetchFiatRatesWithFallback() {
 
  const [rOf, rBl, rMep, rEur, rBrl] = results;
 
-  if (rOf.status === "fulfilled") out.usd_oficial = pickCompraVenta(rOf.value);
-  if (rBl.status === "fulfilled") out.usd_blue = pickCompraVenta(rBl.value);
-  if (rMep.status === "fulfilled") out.usd_mep = pickCompraVenta(rMep.value);
-  if (rEur.status === "fulfilled") out.eur = pickCompraVenta(rEur.value);
-  if (rBrl.status === "fulfilled") out.brl = pickCompraVenta(rBrl.value);
+  const value = result => result.status === "fulfilled" ? result.value : null;
+  out.usd_oficial = quoteGuard.validate(value(rOf), "oficial");
+  out.usd_blue = quoteGuard.validate(value(rBl), "blue");
+  out.usd_mep = quoteGuard.validate(value(rMep), "mep", out.usd_blue);
+  out.eur = quoteGuard.validate(value(rEur), "eur");
+  out.brl = quoteGuard.validate(value(rBrl), "brl");
 
   // Misma fuente y cálculo que los conversores dedicados; no inventar datos.
   out.referenceLabels = {};
@@ -517,11 +523,16 @@ function updateFiatUI(fiat, prevFiat) {
   for (const [key, ids] of [
     ["usd_blue", ["usd_blue_fecha_hero", "usd_blue_fecha"]],
     ["usd_oficial", ["usd_oficial_fecha"]],
-    ["usd_mep", ["usd_mep_fecha"]]
+    ["usd_mep", ["usd_mep_fecha"]],
+    ["eur", ["eur_oficial_fecha"]]
   ]) {
     const date = marketDate(fiat[key]?.fechaActualizacion);
-    const label = date ? "Dato del " + humanDate(date) +
-      (p[key]?.date ? " · vs. cierre " + humanDate(p[key].date) : " · Sin cierre comparable") : "Fecha de origen no disponible";
+    const q = fiat[key];
+    const label = q?.status
+      ? q.status + (q.reason ? " · " + q.reason : "")
+      : date ? "Dato del " + humanDate(date) +
+        (key === "eur" ? "" : p[key]?.date ? " · vs. cierre " + humanDate(p[key].date) : " · Sin cierre comparable") +
+        (q?.warning ? " · " + q.warning : "") : "Fecha de origen no disponible";
     ids.forEach(id => setText(id, label));
   }
   // La fecha del cierre comparado queda visible incluso si no hay variación.
@@ -549,6 +560,7 @@ function updateFiatUI(fiat, prevFiat) {
 
   paintValueWithDelta("usd_mep_compra", fiat.usd_mep?.compra, p.usd_mep?.compra, (n)=>formatNumber(n));
   paintValueWithDelta("usd_mep_venta",  fiat.usd_mep?.venta,  p.usd_mep?.venta,  (n)=>formatNumber(n));
+  if (!fiat.usd_mep?.venta) setText("usd_mep_venta", "Dato en revisión");
 
   paintValueWithDelta("eur_oficial_compra", fiat.eur?.compra, p.eur?.compra, (n)=>formatNumber(n));
   paintValueWithDelta("eur_oficial_venta",  fiat.eur?.venta,  p.eur?.venta,  (n)=>formatNumber(n));
@@ -628,6 +640,7 @@ function updateComparativeTable(fiat) {
       const venta = r.data?.venta;
       const spread = (Number.isFinite(compra) && Number.isFinite(venta)) ? venta - compra : null;
       const cells = existingRows[i].querySelectorAll("td");
+      if (cells[0]) cells[0].textContent = r.name + (r.key === "mep" && r.data?.status ? " · " + r.data.status : r.data?.warning ? " · Diferencia con blue >8%" : "");
       if (cells[1]) cells[1].textContent = Number.isFinite(compra) ? "$" + formatNumber(compra) : "–";
       if (cells[2]) cells[2].textContent = Number.isFinite(venta) ? "$" + formatNumber(venta) : "–";
       if (cells[3]) cells[3].textContent = Number.isFinite(spread) ? "$" + formatNumber(spread) : "–";
@@ -639,7 +652,7 @@ function updateComparativeTable(fiat) {
       const venta = r.data?.venta;
       const spread = (Number.isFinite(compra) && Number.isFinite(venta)) ? venta - compra : null;
       return `<tr data-row="${r.key}">
-        <td>${r.name}</td>
+        <td>${r.name}${r.key === "mep" && r.data?.status ? " · " + r.data.status : r.data?.warning ? " · Diferencia con blue >8%" : ""}</td>
         <td>${Number.isFinite(compra) ? "$" + formatNumber(compra) : "–"}</td>
         <td>${Number.isFinite(venta) ? "$" + formatNumber(venta) : "–"}</td>
         <td>${Number.isFinite(spread) ? "$" + formatNumber(spread) : "–"}</td>
@@ -762,7 +775,7 @@ amountInput.addEventListener("blur", () => {
     const { rate, label } = getRateForConverter(currency);
 
     if (!Number.isFinite(rate) || rate <= 0) {
-      resultEl.textContent = "Resultado: todavía no se cargaron cotizaciones para esa moneda.";
+      resultEl.textContent = currency === "usd_mep" ? "Resultado: dato en revisión. No se realiza el cálculo." : "Resultado: cotización no disponible.";
       return;
     }
 
@@ -1114,22 +1127,6 @@ function renderDailyBrief() {
 
   const setMeta = (t) => { if (metaEl) metaEl.textContent = t || ""; };
 
-  const today = new Date().toISOString().slice(0, 10);
-  const cacheKey = "cotizaya_brief_" + today;
-
-  // Cache diario
-  try {
-    const cachedRaw = localStorage.getItem(cacheKey);
-    if (cachedRaw) {
-      const cached = JSON.parse(cachedRaw);
-      if (cached?.text) {
-        textEl.textContent = cached.text;
-        setMeta(cached.meta || "");
-        return;
-      }
-    }
-  } catch (_) {}
-
   const blueV = state?.fiat?.usd_blue?.venta;
   const ofiV  = state?.fiat?.usd_oficial?.venta;
   const mepV  = state?.fiat?.usd_mep?.venta;
@@ -1160,9 +1157,7 @@ function renderDailyBrief() {
   textEl.textContent = finalText;
   setMeta(meta);
 
-  try {
-    localStorage.setItem(cacheKey, JSON.stringify({ text: finalText, meta }));
-  } catch (_) {}
+
 }
 
 // ===============================
