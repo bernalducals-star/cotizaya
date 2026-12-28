@@ -7,10 +7,10 @@
   <title>Dólar Hoy en Argentina: Blue, Oficial, MEP, CCL, Cripto y Euro | CotizaYa</title>
   <meta
     name="description"
-    content="Cotización del dólar Blue, Oficial, MEP, CCL, Cripto y Euro en tiempo real. Conversor, histórico, noticias económicas y actualización minuto a minuto."
+    content="Cotización del dólar Blue, Oficial, MEP, CCL, Cripto y Euro con el último dato disponible. Conversor, histórico, noticias económicas y actualización minuto a minuto."
   />
 <link rel="canonical" href="https://cotizaya.ar/" /> <meta property="og:title" content="Dólar Hoy en Argentina: Blue, Oficial, MEP, CCL, Cripto y Euro | CotizaYa" />
-  <meta property="og:description" content="Consultá el dólar blue, oficial, MEP y CCL en tiempo real. Euro y criptomonedas actualizados para Argentina." />
+  <meta property="og:description" content="Consultá el dólar blue, oficial, MEP y CCL con el último dato disponible. Euro y criptomonedas actualizados para Argentina." />
   <meta property="og:url" content="https://cotizaya.ar/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_AR" />
@@ -21,14 +21,14 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://cotizaya.ar/assets/img/og-image.png" />
   <meta name="twitter:title" content="Dólar Hoy en Argentina: Blue, Oficial, MEP, CCL, Cripto y Euro | CotizaYa" />
-  <meta name="twitter:description" content="Dólar blue, oficial, MEP y CCL en tiempo real para Argentina." />
+  <meta name="twitter:description" content="Dólar blue, oficial, MEP y CCL con el último dato disponible para Argentina." />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "CotizaYa",
   "url": "https://cotizaya.ar",
-  "description": "Cotización del dólar, euro y criptomonedas en tiempo real en Argentina. Dólar blue, oficial, MEP y CCL actualizados.",
+  "description": "Cotización del dólar, euro y criptomonedas con el último dato disponible en Argentina. Dólar blue, oficial, MEP y CCL actualizados.",
   "inLanguage": "es-AR",
   "publisher": {
     "@type": "Organization",
@@ -48,7 +48,7 @@
       "name": "¿A cuánto está el dólar blue hoy en Argentina?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El dólar blue en Argentina se actualiza en tiempo real en CotizaYa. Consultá el precio de compra y venta en nuestra página principal."
+        "text": "Consultamos el dólar blue cada minuto. Mostramos el último dato válido y su fecha de origen."
       }
     },
     {
@@ -362,6 +362,21 @@ body.cz-home.dark {
 @media(max-width:850px){.cz-home .hero-text{grid-template-columns:1fr;gap:12px}.cz-home .hero-update{text-align:left}.cz-home .vistazo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cz-home .vistazo-valor{font-size:25px}}
 @media(max-width:768px){.cz-home .topbar-inner{min-height:65px}.cz-home .nav{gap:4px}.cz-home .nav a{font-size:15px;padding:12px 14px}.cz-home .nav:not(.open){visibility:hidden}.cz-home .hero{padding-top:21px}.cz-home .news-list{grid-template-columns:1fr}}
 @media(max-width:480px){.cz-home .container,.cz-home .seo-text{padding-inline:15px}.cz-home .hero h1{font-size:32px;letter-spacing:-1px}.cz-home .vistazo-grid{gap:10px}.cz-home .vistazo-card{padding:13px;min-height:126px;gap:8px}.cz-home .vistazo-valor{font-size:21px}.cz-home .vistazo-label{font-size:10px}.cz-home .hero-cards{gap:10px}.cz-home .hero-card{padding:12px;grid-template-columns:1fr}.cz-home .hero-card .price span{font-size:14px}.cz-home .hero-card .hint{font-size:10px}.cz-home .card{padding:16px}.cz-home .table-wrapper{padding:0}.cz-home .resumen-diario-overlay{padding:19px}.cz-home .section{padding:20px 0}.cz-home .qr-widget{right:12px;bottom:12px}}
+/* Tablas con desplazamiento horizontal explícito y espacio lateral en móvil. */
+.cz-scroll-hint{display:none}
+@media(max-width:768px){
+  .cz-home .qr-widget{display:none!important}
+  .cz-home .table-wrapper{max-width:100%;overflow-x:auto}
+  .cz-home .table-wrapper table{min-width:400px}
+  .cz-home .table-wrapper th,.cz-home .table-wrapper td{padding:10px 12px}
+  .cz-home .table-wrapper td{white-space:nowrap}
+  .cz-home .table-wrapper td:first-child{white-space:normal}
+  .cz-home .cz-scroll-hint{display:block;margin:0 0 8px}
+  .cz-home .section.container{padding-inline:15px}
+  .cz-home #faq .grid-2{gap:12px}
+  .cz-home .vistazo-valor{overflow-wrap:normal}
+  .cz-home .vistazo-card:nth-child(3) .vistazo-valor{font-size:clamp(16px,4.3vw,25px)}
+}
 @media(prefers-reduced-motion:reduce){.cz-home *,.cz-home *:before,.cz-home *:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 </style>
@@ -514,7 +529,8 @@ body.cz-home.dark {
         <h2>Tabla comparativa de cotizaciones</h2>
         <p class="section-subtitle">Compra, venta y spread de las principales referencias del día.</p>
       </div>
-      <div class="table-wrapper card">
+      <p class="hint cz-scroll-hint">Deslizá la tabla para ver todas las columnas →</p>
+      <div class="table-wrapper card" role="region" aria-label="Tabla desplazable" tabindex="0">
         <table>
           <thead>
             <tr>
@@ -540,6 +556,7 @@ body.cz-home.dark {
           <h3>Euro Oficial</h3>
           <p>Compra: <span id="eur_oficial_compra">–</span></p>
           <p>Venta: <span id="eur_oficial_venta">–</span></p>
+          <p class="hint" id="eur_oficial_fecha">Fecha de origen no disponible</p>
         </div>
 
         <div class="card">
@@ -596,7 +613,8 @@ body.cz-home.dark {
         <p class="section-subtitle">Valores actualizados usando la API pública de CoinGecko.</p>
       </div>
 
-      <div class="table-wrapper card">
+      <p class="hint cz-scroll-hint">Deslizá la tabla para ver todas las columnas →</p>
+      <div class="table-wrapper card" role="region" aria-label="Tabla desplazable" tabindex="0">
         <table>
           <thead>
             <tr>
@@ -663,7 +681,7 @@ body.cz-home.dark {
           <a href="/conversor-bitcoin-peso-argentino" class="card converter-link-card">
             <div class="converter-link-icon">₿</div>
             <h3>Bitcoin a Peso</h3>
-            <p>Precio BTC en tiempo real. BTC, mBTC y satoshis.</p>
+            <p>Precio BTC con el último dato disponible. BTC, mBTC y satoshis.</p>
             <span class="converter-link-btn">Abrir conversor →</span>
           </a>
       </div>
@@ -707,7 +725,7 @@ body.cz-home.dark {
     <div class="grid-2">
       <article class="card">
         <h3>¿A cuánto está el dólar blue hoy?</h3>
-        <p>El dólar blue se actualiza en tiempo real en CotizaYa. Consultá el precio de compra y venta al inicio de esta página.</p>
+        <p>Consultamos el dólar blue cada minuto. Mostramos el último dato válido y su fecha de origen, incluso fuera de horario de mercado.</p>
       </article>
       <article class="card">
         <h3>¿Cuál es la diferencia entre dólar oficial y blue?</h3>
@@ -719,7 +737,7 @@ body.cz-home.dark {
       </article>
       <article class="card">
         <h3>¿Cada cuánto se actualizan las cotizaciones?</h3>
-        <p>Los valores se revalidan en intervalos cortos. Arriba podés ver la marca de tiempo de la última actualización disponible.</p>
+        <p>Consultamos las cotizaciones cada minuto. Fuera de horario hábil puede seguir visible el último dato válido disponible. La fecha de origen puede ser anterior a la hora de consulta.</p>
       </article>
     </div>
   </section>
@@ -731,7 +749,7 @@ body.cz-home.dark {
   </footer>
 
   <!-- Cache-buster para que no te tome el JS viejo en Netlify -->
- <script type="module" src="js/script.js?v=6-radar"></script>
+ <script type="module" src="js/script.js?v=7-cotizaciones"></script>
 <script>
   // En un vistazo — sincroniza desde IDs existentes
   function sincronizarVistazo() {

@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dólar Blue Hoy – Cotización en Tiempo Real | CotizaYa</title>
-  <meta name="description" content="¿A cuánto está el dólar blue hoy en Argentina? Precio de compra y venta actualizado en tiempo real. Comparación con oficial y MEP, brecha cambiaria, conversor y más." />
+  <title>Dólar Blue Hoy – Cotización con el último dato disponible | CotizaYa</title>
+  <meta name="description" content="¿A cuánto está el dólar blue hoy en Argentina? Precio de compra y venta actualizado según el último dato disponible. Comparación con oficial y MEP, brecha cambiaria, conversor y más." />
   <link rel="canonical" href="https://cotizaya.ar/dolar-blue" />
   <meta property="og:title" content="Dólar Blue Hoy – Cotización Actualizada | CotizaYa" />
-  <meta property="og:description" content="Precio del dólar blue en Argentina actualizado en tiempo real. Compra, venta, brecha cambiaria y comparación con oficial y MEP." />
+  <meta property="og:description" content="Precio del dólar blue en Argentina actualizado según el último dato disponible. Compra, venta, brecha cambiaria y comparación con oficial y MEP." />
   <meta property="og:url" content="https://cotizaya.ar/dolar-blue" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_AR" />
   <meta property="og:site_name" content="CotizaYa" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Dólar Blue Hoy – Cotización en Tiempo Real | CotizaYa" />
+  <meta name="twitter:title" content="Dólar Blue Hoy – Cotización con el último dato disponible | CotizaYa" />
   <meta name="twitter:description" content="Precio actualizado del dólar blue en Argentina. Compra, venta y brecha cambiaria." />
 
   <script type="application/ld+json">
@@ -37,7 +37,7 @@
       {
         "@type": "Question",
         "name": "¿A cuánto está el dólar blue hoy?",
-        "acceptedAnswer": { "@type": "Answer", "text": "El precio del dólar blue se actualiza en tiempo real en CotizaYa. Consultá la cotización de compra y venta en esta página." }
+        "acceptedAnswer": { "@type": "Answer", "text": "El precio del dólar blue se actualiza según el último dato disponible en CotizaYa. Consultá la cotización de compra y venta en esta página." }
       },
       {
         "@type": "Question",
@@ -133,7 +133,8 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
-<link rel="stylesheet" href="/cotizaya-design.css?v=1">
+<link rel="stylesheet" href="/cotizaya-design.css?v=2">
+  <script src="/js/quote-guard.js?v=1"></script>
 </head>
 <body>
 
@@ -163,7 +164,7 @@
     <!-- HERO -->
     <section class="landing-hero">
       <h1>Dólar Blue Hoy</h1>
-      <p class="hero-sub">Cotización actualizada en tiempo real — compra, venta y brecha cambiaria</p>
+      <p class="hero-sub">Cotización actualizada según el último dato disponible — compra, venta y brecha cambiaria</p>
       <div class="price-highlight">
         <div class="price-box">
           <div class="label">Compra</div>
@@ -218,6 +219,7 @@
           </div>
         </div>
         <div class="chips" id="conv-chips"></div>
+      <p id="conv-data-status" role="status" class="quote-status" hidden></p>
       </div>
     </section>
 
@@ -253,7 +255,7 @@
       <div class="grid-2">
         <article class="card faq-item">
           <h3>¿A cuánto está el dólar blue hoy?</h3>
-          <p>El precio de compra y venta del dólar blue se actualiza en tiempo real en esta página usando datos de DolarAPI.com. Los valores se refrescan automáticamente cada 5 minutos.</p>
+          <p>El precio de compra y venta del dólar blue se actualiza según el último dato disponible en esta página usando datos de DolarAPI.com. Los valores se refrescan automáticamente cada 5 minutos.</p>
         </article>
         <article class="card faq-item">
           <h3>¿Cuál es la diferencia entre el blue y el oficial?</h3>
@@ -265,7 +267,7 @@
         </article>
         <article class="card faq-item">
           <h3>¿Qué es la brecha cambiaria?</h3>
-          <p>Es la diferencia porcentual entre el dólar oficial y el blue. Una brecha baja (menos del 5%) indica menor distorsión cambiaria. En esta página la calculamos en tiempo real.</p>
+          <p>Es la diferencia porcentual entre el dólar oficial y el blue. Una brecha baja (menos del 5%) indica menor distorsión cambiaria. En esta página la calculamos según el último dato disponible.</p>
         </article>
         <article class="card faq-item">
           <h3>¿Cuándo conviene comprar dólares?</h3>
@@ -330,60 +332,50 @@
   let blueVenta = null;
   let convMode = true; // true = USD→ARS
 
+  let lastEdited="top";
   async function loadData(){
-    try{
-      const [bR,oR,mR,tR,yR]=await Promise.all([
-  fetch('https://dolarapi.com/v1/dolares/blue'),
-  fetch('https://dolarapi.com/v1/dolares/oficial'),
-  fetch('https://dolarapi.com/v1/dolares/bolsa'),
-  fetch('https://dolarapi.com/v1/dolares/tarjeta'),
-  fetch('https://dolarapi.com/v1/dolares/mayorista')
-]);
-const blue=await bR.json(), of=await oR.json(), mep=await mR.json(), tar=await tR.json(), may=await yR.json();
-
-      blueVenta = blue.venta;
-      document.getElementById('blue-compra').textContent=fmt(blue.compra);
-      document.getElementById('blue-venta').textContent=fmt(blue.venta);
-
-      if(blue.fechaActualizacion){
-        const d=new Date(blue.fechaActualizacion);
-        document.getElementById('blue-timestamp').textContent=d.toLocaleString('es-AR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
-      }
-
-      if(blue.venta&&of.venta){
-        const b=((blue.venta-of.venta)/of.venta*100).toFixed(1);
-        document.getElementById('brecha-oficial').textContent=b+'%';
-        document.getElementById('brecha-oficial').style.color=b>10?'#f97316':'#22c55e';
-      }
-      document.getElementById('oficial-venta-ref').textContent=fmt(of.venta);
-      document.getElementById('mep-venta-ref').textContent=fmt(mep.venta);
-      if(blue.compra&&blue.venta){
-        document.getElementById('spread-blue').textContent=((blue.venta-blue.compra)/blue.venta*100).toFixed(1)+'%';
-      }
-
-      const rows=[
-        {name:'Dólar Blue',compra:blue.compra,venta:blue.venta},
-        {name:'Dólar Oficial',compra:of.compra,venta:of.venta},
-        {name:'Dólar MEP',compra:mep.compra,venta:mep.venta},
-        {name:'Dólar Tarjeta',compra:tar.compra,venta:tar.venta},
-        {name:'Dólar Mayorista',compra:may.compra,venta:may.venta}
-      ];
-      document.getElementById('comparison-body').innerHTML=rows.map(r=>{
-        const sp=r.compra&&r.venta?((r.venta-r.compra)/r.venta*100).toFixed(1)+'%':'–';
-        return `<tr><td><strong>${r.name}</strong></td><td>${fmt(r.compra)}</td><td>${fmt(r.venta)}</td><td>${sp}</td></tr>`;
-      }).join('');
-
-      buildChips();
-    }catch(e){
-      console.error('Error:',e);
-      document.getElementById('blue-compra').textContent='Error';
-      document.getElementById('blue-venta').textContent='Error';
+    const guard=globalThis.CotizaYaQuotes;
+    const quotes=await guard.readQuotes(["blue", "oficial", "mep", "tarjeta", "mayorista"]);
+    const main=quotes["blue"];
+    const set=(id,value)=>{document.getElementById(id).textContent=value;};
+    blueVenta=main.venta;
+    set("blue-compra",fmt(main.compra));
+    set("blue-venta",main.venta?fmt(main.venta):(main.status||"–"));
+    document.getElementById("blue-venta").classList.toggle("quote-unavailable",!main.venta);
+    set("blue-timestamp",guard.note(main,false)+(main.reason?" · "+main.reason:""));
+    {
+      const n=quotes["blue"].venta,d=quotes["oficial"].venta;
+      const p=n&&d?((n-d)/d*100).toFixed(1):null;
+      set("brecha-oficial",p===null?"–":p+"%");
+      document.getElementById("brecha-oficial").title=(n&&d)?guard.note(quotes["blue"],false)+" / "+guard.note(quotes["oficial"],false):"Comparación no disponible";
     }
+    set("oficial-venta-ref",quotes["oficial"].venta?fmt(quotes["oficial"].venta):(quotes["oficial"].status||"–"));
+    document.getElementById("oficial-venta-ref").title=guard.note(quotes["oficial"],false);
+    set("mep-venta-ref",quotes["mep"].venta?fmt(quotes["mep"].venta):(quotes["mep"].status||"–"));
+    document.getElementById("mep-venta-ref").title=guard.note(quotes["mep"],false);
+    set("spread-blue",main.compra&&main.venta?((main.venta-main.compra)/main.venta*100).toFixed(1)+"%":"–");
+    const labels={"blue": "Dólar Blue", "oficial": "Dólar Oficial", "mep": "Dólar MEP", "ccl": "Dólar CCL", "tarjeta": "Dólar Tarjeta", "mayorista": "Dólar Mayorista", "eur": "Euro (EUR)"};
+    document.getElementById("comparison-body").innerHTML=["blue", "oficial", "mep", "tarjeta", "mayorista"].map(k=>{
+      const q=quotes[k];
+      const sp=q.compra&&q.venta?((q.venta-q.compra)/q.venta*100).toFixed(1)+"%":"–";
+      const date=q.venta?guard.dateLabel(q,false):q.status;
+      const detail=q.warning?date+" · Diferencia con blue >8%":date;
+      return `<tr><td><strong>${labels[k]}</strong><small class="quote-table-note">${detail||"–"}</small></td><td>${fmt(q.compra)}</td><td>${fmt(q.venta)}</td><td>${sp}</td></tr>`;
+    }).join("");
+    const top=document.getElementById("conv-input-top"),bot=document.getElementById("conv-input-bot");
+    top.disabled=bot.disabled=!blueVenta;
+    if(!blueVenta){top.value="";bot.value="";}
+    const notice=document.getElementById("conv-data-status");
+    notice.textContent=blueVenta?(main.warning||""):(main.status+" · No se realizan cálculos sin un dato válido.");
+    notice.hidden=!notice.textContent;
+    buildChips();
+    document.querySelectorAll("#conv-chips .chip").forEach(chip=>chip.disabled=!blueVenta);
+    if(blueVenta && (lastEdited==="top"?top.value:bot.value)!=="") convert(lastEdited);
   }
 
   // Conversor
   function convert(from){
-    if(!blueVenta)return;
+    lastEdited=from; if(!blueVenta){document.getElementById(from==="top"?"conv-input-bot":"conv-input-top").value="";return;}
     const top=document.getElementById('conv-input-top'),bot=document.getElementById('conv-input-bot');
     if(from==='top'){
       const v=parseFloat(top.value)||0;
@@ -403,7 +395,7 @@ const blue=await bR.json(), of=await oR.json(), mep=await mR.json(), tar=await t
     const c=document.getElementById('conv-chips');
     const amounts=convMode?[1,10,50,100,500]:[1000,5000,10000,50000,100000];
     c.innerHTML=amounts.map(n=>`<button class="chip">${convMode?'USD ':'$'}${n.toLocaleString('es-AR')}</button>`).join('');
-    c.querySelectorAll('.chip').forEach((btn,i)=>{
+    c.querySelectorAll('.chip').forEach((btn,i)=>{btn.disabled=!blueVenta;
       btn.addEventListener('click',()=>{document.getElementById('conv-input-top').value=amounts[i];convert('top');});
     });
   }

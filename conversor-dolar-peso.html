@@ -18,7 +18,7 @@
     "@type": "WebApplication",
     "name": "Conversor Dólar Peso Argentino",
     "url": "https://cotizaya.ar/conversor-dolar-peso",
-    "description": "Convertí dólares a pesos argentinos con cotizaciones en tiempo real del dólar blue, oficial y MEP.",
+    "description": "Convertí dólares a pesos argentinos con cotizaciones con el último dato disponible del dólar blue, oficial y MEP.",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web"
   }
@@ -563,8 +563,9 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
-<link rel="stylesheet" href="/cotizaya-design.css?v=1">
+<link rel="stylesheet" href="/cotizaya-design.css?v=2">
 <script src="/cotizaya-theme.js?v=1"></script>
+  <script src="/js/quote-guard.js?v=1"></script>
 </head>
 <body>
 
@@ -581,7 +582,7 @@
 
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-badge">Cotización en tiempo real</div>
+    <div class="hero-badge">Último dato disponible</div>
     <h1>Conversor <em>Dólar</em><br>a Peso Argentino</h1>
     <p>Blue, oficial y MEP. Escribí el monto y el resultado aparece al instante.</p>
   </section>
@@ -603,8 +604,8 @@
       <!-- Rate display -->
       <div class="rate-display">
         <div>
-          <div class="rate-label">Cotización actual</div>
-          <div class="rate-sub" id="rate-sub">Venta · Actualizado hoy</div>
+          <div class="rate-label">Cotización de referencia</div>
+          <div class="rate-sub" id="rate-sub">Consultando DolarAPI…</div>
         </div>
         <div style="text-align:right">
           <div class="rate-value" id="rate-display">Cargando...</div>
@@ -675,16 +676,19 @@
       <div class="comp-card active-tipo" id="comp-blue">
         <div class="comp-name">Blue</div>
         <div class="comp-rate" id="crate-blue">—</div>
+        <div class="quote-table-note" id="cdate-blue"></div>
         <div class="comp-result zero" id="cresult-blue">Ingresá un monto</div>
       </div>
       <div class="comp-card" id="comp-oficial">
         <div class="comp-name">Oficial</div>
         <div class="comp-rate" id="crate-oficial">—</div>
+        <div class="quote-table-note" id="cdate-oficial"></div>
         <div class="comp-result zero" id="cresult-oficial">Ingresá un monto</div>
       </div>
       <div class="comp-card" id="comp-mep">
         <div class="comp-name">MEP</div>
         <div class="comp-rate" id="crate-mep">—</div>
+        <div class="quote-table-note" id="cdate-mep"></div>
         <div class="comp-result zero" id="cresult-mep">Ingresá un monto</div>
       </div>
     </div>
@@ -699,10 +703,10 @@
     <p>Depende de tu situación. Si vas a comprar o vender dólares en el mercado informal, usá el <strong>dólar blue</strong>. Si es una operación bancaria formal, usá el <strong>dólar oficial</strong>. Si operás a través de un broker o invertís en bolsa, el <strong>dólar MEP</strong> es el más relevante.</p>
 
     <h2>Tabla de conversión: dólares a pesos argentinos (blue)</h2>
-    <p>Estos son los montos más consultados de USD a ARS al tipo blue, actualizados con la cotización del día:</p>
+    <p>Estos son los montos más consultados de USD a ARS al tipo blue, calculados con la última cotización blue válida:</p>
     <div class="rate-table-wrap">
       <table class="rate-table" id="rate-table">
-        <caption>Cotización blue actualizada del día</caption>
+        <caption>Cotización blue de referencia</caption>
         <thead>
           <tr><th>Dólares (USD)</th><th>Pesos argentinos (ARS)</th></tr>
         </thead>
@@ -716,7 +720,7 @@
     <div class="seo-faq">
       <div class="faq-item">
         <div class="faq-q">¿Con qué frecuencia se actualiza la cotización?</div>
-        <div class="faq-a">Las cotizaciones se actualizan diariamente con datos de Bluelytics. Para el dólar blue, el precio puede variar durante el día; la cotización mostrada refleja el último valor registrado.</div>
+        <div class="faq-a">Consultamos DolarAPI cada minuto y mostramos el último dato válido de cada mercado con su fecha de origen. Si falta un dato o el MEP no supera los controles preventivos, no se calcula con esa cotización.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Por qué hay diferencia entre el dólar blue y el oficial?</div>
@@ -735,13 +739,14 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-    <p>© 2026 <a href="/">CotizaYa</a> · Cotizaciones en tiempo real · <a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a></p>
+    <p>© 2026 <a href="/">CotizaYa</a> · Cotizaciones de referencia · <a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a></p>
     <p style="margin-top:4px;">Información con fines informativos. No constituye asesoramiento financiero.</p>
   </footer>
 
   <script>
     // ── STATE ──
-    const rates = { blue: 0, oficial: 0, mep: 0 };
+    let quotes = {};
+    const rates = { blue: null, oficial: null, mep: null };
     let currentTipo = 'blue';
     let direction = 'from-usd'; // 'from-usd' o 'from-ars'
 
@@ -776,50 +781,8 @@
 
     // ── LOAD RATES ──
     async function loadRates() {
-      let timestamp = null;
-      let gotLive = false;
-
-      // Intento 1: DolarAPI (datos en vivo)
-      try {
-        const [oficialRes, blueRes, mepRes] = await Promise.all([
-          fetch('https://dolarapi.com/v1/dolares/oficial'),
-          fetch('https://dolarapi.com/v1/dolares/blue'),
-          fetch('https://dolarapi.com/v1/dolares/bolsa')
-        ]);
-        if (oficialRes.ok) {
-          const d = await oficialRes.json();
-          if (d.venta > 0) { rates.oficial = d.venta; timestamp = d.fechaActualizacion; gotLive = true; }
-        }
-        if (blueRes.ok) {
-          const d = await blueRes.json();
-          if (d.venta > 0) { rates.blue = d.venta; gotLive = true; }
-        }
-        if (mepRes.ok) {
-          const d = await mepRes.json();
-          if (d.venta > 0) { rates.mep = d.venta; }
-        }
-      } catch(e) {}
-
-      // Intento 2: historial.json (fallback)
-      if (!gotLive) {
-        try {
-          const r = await fetch('/datos/historial.json');
-          const data = await r.json();
-          const latest = {};
-          for (const item of data) {
-            const src = (item.source || '').toLowerCase();
-            if (!latest[src] || item.date > latest[src].date) latest[src] = item;
-          }
-          rates.blue    = latest['blue']?.value_sell    || 1435;
-          rates.oficial = latest['oficial']?.value_sell || 1462;
-          rates.mep     = latest['oficial']?.value_buy  || 1411;
-          timestamp = latest['oficial']?.date;
-        } catch {
-          rates.blue = 1435; rates.oficial = 1462; rates.mep = 1411;
-        }
-      }
-
-      if (timestamp) { const ts = document.getElementById('rate-timestamp'); if (ts) ts.textContent = 'Actualizado: ' + new Date(timestamp).toLocaleString('es-AR'); }
+      quotes = await globalThis.CotizaYaQuotes.readQuotes(['blue','oficial','mep']);
+      Object.keys(rates).forEach(k => rates[k] = quotes[k]?.venta || null);
       updateRateDisplay();
       updateComparativa();
       convert();
@@ -829,7 +792,8 @@
     function buildRateTable(rate) {
       const amounts = [1, 10, 50, 100, 200, 500, 1000, 5000];
       const tbody = document.getElementById('rate-table-body');
-      if (!tbody || !rate) return;
+      if (!tbody) return;
+      if (!rate) { tbody.innerHTML = '<tr><td colspan="2">Cotización blue no disponible.</td></tr>'; return; }
       tbody.innerHTML = amounts.map(a => {
         const result = a * rate;
         return '<tr><td class="rt-from">' + fmtNum(a) + ' USD</td><td class="rt-ars">' + fmtMoney(Math.round(result)) + '</td></tr>';
@@ -838,11 +802,20 @@
 
     // ── UPDATE UI ──
     function updateRateDisplay() {
-      const r = rates[currentTipo];
-      document.getElementById('rate-display').textContent = r ? fmtMoney(r) : '—';
-      document.getElementById('crate-blue').textContent    = rates.blue    ? fmtMoney(rates.blue)    : '—';
-      document.getElementById('crate-oficial').textContent = rates.oficial ? fmtMoney(rates.oficial) : '—';
-      document.getElementById('crate-mep').textContent     = rates.mep     ? fmtMoney(rates.mep)     : '—';
+      const q=quotes[currentTipo], r=rates[currentTipo];
+      const display=document.getElementById('rate-display');
+      display.textContent=r?fmtMoney(r):q?.status||'Cotización no disponible';
+      display.classList.toggle('quote-unavailable',!r);
+      document.getElementById('rate-sub').textContent=r?'Venta · DolarAPI':q?.status||'Sin cotización';
+      document.getElementById('rate-timestamp').textContent=q?globalThis.CotizaYaQuotes.note(q)+(q.reason?' · '+q.reason:''):'Esperando la fuente';
+      ['blue','oficial','mep'].forEach(k=>{
+        const row=quotes[k];
+        const el=document.getElementById('crate-'+k);
+        el.textContent=rates[k]?fmtMoney(rates[k]):row?.status||'—';
+        el.classList.toggle('quote-unavailable',!rates[k]);
+        const date=document.getElementById('cdate-'+k);
+        date.textContent=row?globalThis.CotizaYaQuotes.note(row,false):'';
+      });
     }
 
     function updateComparativa() {
@@ -873,31 +846,33 @@
     function convert() {
       const inputEl = document.getElementById('input-from');
       const raw = parseInput(inputEl.value);
-      const rate = rates[currentTipo] || 1;
+      const rate = rates[currentTipo];
 
-      let result = 0;
-      if (direction === 'from-usd') {
-        result = raw * rate;
-      } else {
-        result = raw / rate;
-      }
+      const result = rate ? (direction === 'from-usd' ? raw * rate : raw / rate) : null;
 
       const resultEl = document.getElementById('result-value');
-      if (raw === 0) {
+      if (!rate) {
+        resultEl.textContent = quotes[currentTipo]?.status || 'Cotización no disponible';
+        resultEl.classList.add('zero','quote-unavailable');
+      } else if (raw === 0) {
+        resultEl.classList.remove('quote-unavailable');
         resultEl.textContent = '0';
         resultEl.classList.add('zero');
       } else {
         resultEl.textContent = direction === 'from-usd'
           ? fmtMoney(result)
           : 'USD ' + result.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-        resultEl.classList.remove('zero');
+        resultEl.classList.remove('zero','quote-unavailable');
       }
 
       // Comparativa results
       ['blue','oficial','mep'].forEach(t => {
         const el = document.getElementById('cresult-' + t);
-        const r = rates[t] || 1;
-        if (raw === 0 || !r) {
+        const r = rates[t];
+        if (!r) {
+          el.textContent = 'Sin cálculo';
+          el.classList.add('zero');
+        } else if (raw === 0) {
           el.textContent = 'Ingresá un monto';
           el.classList.add('zero');
         } else {
@@ -957,6 +932,7 @@
     // ── INIT ──
     updateLabels();
     loadRates();
+    setInterval(loadRates, 60*1000);
   </script>
 
 

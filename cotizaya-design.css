@@ -107,3 +107,9 @@ html.cz-page{--card:var(--cz-surface);--card2:var(--cz-sub);--sub:var(--cz-muted
 }
 .cz-page body .site-header .logo,.cz-page body .topbar .logo,.cz-page body .nav-logo{gap:0}
 .cz-page body .site-header .logo:before,.cz-page body .topbar .logo:before,.cz-page body .nav-logo:before{margin-right:8px}
+
+/* Controles de cotización: texto de error y fechas nunca se confunden con un precio. */
+.quote-table-note{display:block;font-size:.73rem;color:var(--muted,inherit);line-height:1.35;margin-top:4px;white-space:normal;overflow-wrap:anywhere}
+.quote-status{font-size:.85rem;line-height:1.45;padding:8px 0}
+.quote-unavailable{font-size:.9rem!important;line-height:1.35;overflow-wrap:normal}
+@media(max-width:768px){.qr-widget{display:none!important}}
