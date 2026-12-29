@@ -363,6 +363,15 @@ body.cz-home.dark {
 @media(max-width:768px){.cz-home .topbar-inner{min-height:65px}.cz-home .nav{gap:4px}.cz-home .nav a{font-size:15px;padding:12px 14px}.cz-home .nav:not(.open){visibility:hidden}.cz-home .hero{padding-top:21px}.cz-home .news-list{grid-template-columns:1fr}}
 @media(max-width:480px){.cz-home .container,.cz-home .seo-text{padding-inline:15px}.cz-home .hero h1{font-size:32px;letter-spacing:-1px}.cz-home .vistazo-grid{gap:10px}.cz-home .vistazo-card{padding:13px;min-height:126px;gap:8px}.cz-home .vistazo-valor{font-size:21px}.cz-home .vistazo-label{font-size:10px}.cz-home .hero-cards{gap:10px}.cz-home .hero-card{padding:12px;grid-template-columns:1fr}.cz-home .hero-card .price span{font-size:14px}.cz-home .hero-card .hint{font-size:10px}.cz-home .card{padding:16px}.cz-home .table-wrapper{padding:0}.cz-home .resumen-diario-overlay{padding:19px}.cz-home .section{padding:20px 0}.cz-home .qr-widget{right:12px;bottom:12px}}
 /* Tablas con desplazamiento horizontal explícito y espacio lateral en móvil. */
+.cz-home .cz-editorial-home{margin-bottom:16px;padding:18px}
+.cz-home .cz-editorial-home h3{margin:0 0 12px;font-size:20px}
+.cz-home .cz-editorial-home-feature{background:var(--accent-soft);border:1px solid var(--border-color);border-radius:12px;padding:16px;margin:0 0 12px}
+.cz-home .cz-editorial-home-feature h4{font-size:19px;line-height:1.35;margin:8px 0}
+.cz-home .cz-editorial-home-feature p{margin:7px 0;line-height:1.5}
+.cz-home .cz-editorial-kicker{font-size:11px;letter-spacing:.025em;font-weight:700;color:var(--accent)}
+.cz-home .cz-editorial-home a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.cz-home .cz-editorial-read{display:inline-block;margin-top:4px}
+@media(max-width:480px){.cz-home .cz-editorial-home{padding:14px}.cz-home .cz-editorial-home-feature{padding:13px}.cz-home .cz-editorial-home-feature h4{font-size:18px}}
 .cz-scroll-hint{display:none}
 @media(max-width:768px){
   .cz-home .qr-widget{display:none!important}
@@ -691,16 +700,28 @@ body.cz-home.dark {
 <section id="noticias" class="section">
   <div class="section-header">
     <h2>Noticias</h2>
-    <p class="section-subtitle">Radar de economía argentina, dólar y cripto. Los titulares enlazan a los medios que los publicaron.</p>
+    <p class="section-subtitle">Análisis propios de CotizaYa y un radar de economía argentina, dólar y cripto, claramente diferenciados.</p>
   </div>
+
+  <section class="card cz-editorial-home" aria-labelledby="articulos-propios-inicio">
+    <h3 id="articulos-propios-inicio">Artículos propios</h3>
+    <article class="cz-editorial-home-feature">
+      <p class="cz-editorial-kicker">COTIZAYA · ANÁLISIS DE DATOS · 29/12/2026</p>
+      <h4><a href="/noticias/brecha-dolar-blue-oficial-18-25-diciembre-2026/">Dólar blue y oficial: la brecha pasó del 2,42% al 3,02% entre el 18 y el 25 de diciembre</a></h4>
+      <p>Comparamos los registros de venta del 18 al 25/12/2026, con una tabla, un gráfico propio y un ejemplo en pesos.</p>
+      <a class="cz-editorial-read" href="/noticias/brecha-dolar-blue-oficial-18-25-diciembre-2026/">Leer artículo en CotizaYa →</a>
+    </article>
+    <p><a href="/noticias/#articulos-propios">Ver artículos propios →</a></p>
+  </section>
 
   <div class="news-box card">
     <div class="news-head">
-      <h3>Últimos titulares</h3>
+      <h3>Radar de titulares externos</h3>
       <small id="news-status">Cargando…</small>
     </div>
+    <p class="section-subtitle">Estos titulares enlazan a los medios que los publicaron.</p>
     <div id="news-list" class="news-list"></div>
-    <p style="margin-top:16px"><a class="btn" href="/noticias/">Ver todos los titulares →</a></p>
+    <p style="margin-top:16px"><a class="btn" href="/noticias/#radar">Ver radar de titulares externos →</a></p>
   </div>
 
   <div class="grid-2" style="margin-top: 18px;">

@@ -6,6 +6,7 @@ const BASE_URL = "https://cotizaya.ar";
 const staticUrls = [
   { loc: "/", changefreq: "hourly", priority: "1.0" },
   { loc: "/noticias/", changefreq: "daily", priority: "0.7" },
+  { loc: "/noticias/brecha-dolar-blue-oficial-18-25-diciembre-2026/", changefreq: "monthly", priority: "0.7" },
   { loc: "/aprender/", changefreq: "monthly", priority: "0.7" },
   { loc: "/que-es-el-dolar-blue", changefreq: "monthly", priority: "0.7" },
   { loc: "/que-es-el-dolar-mep", changefreq: "monthly", priority: "0.7" },
