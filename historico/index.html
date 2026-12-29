@@ -12,15 +12,21 @@
 <link rel="stylesheet" href="/cotizaya-design.css?v=2">
 <script src="/cotizaya-theme.js?v=1"></script>
 <style>
+/* .section y .footer-inner de styles.css anulan el margen lateral de .container. */
+.cz-page body main.container.section,.cz-page body .footer .container.footer-inner{box-sizing:border-box;width:100%;min-width:0;max-width:1120px;padding-inline:16px}
+.history-head h1,.history-card h2,.history-card h3,.history-market dd,.history-gap strong{color:var(--cz-ink);overflow-wrap:break-word}
+.history-card,.history-market,.history-gap{box-sizing:border-box;max-width:100%;min-width:0}
+.history-card p,.history-head p,.footer-inner p{overflow-wrap:break-word}
+.history-form button,.history-actions button,#retry{max-width:100%;min-width:0;white-space:normal}
 .history-head{padding:28px 0 12px}.history-head h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 12px}
 .history-card{background:var(--cz-surface);border:1px solid var(--cz-border);border-radius:16px;padding:clamp(14px,3vw,26px);margin:16px 0;min-width:0}
 .history-form,.history-actions{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px;margin:16px 0}
 .history-form label{display:flex;flex-direction:column;gap:6px;font-weight:700;min-width:0;flex:1 1 180px}
 .history-form input{box-sizing:border-box;max-width:100%;min-width:0;font:inherit;color:var(--cz-ink);background:var(--cz-surface);border:1px solid var(--cz-border);padding:10px 12px;border-radius:9px}
-.history-form button,.history-actions button,#retry{font:inherit;background:var(--cz-accent);color:var(--cz-surface);border:1px solid var(--cz-accent);padding:10px 16px;border-radius:9px;font-weight:700;cursor:pointer}
+.history-form button,.history-actions button,#retry{font:inherit;background:var(--cz-accent);color:var(--cz-on-accent);border:1px solid var(--cz-accent);padding:10px 16px;border-radius:9px;font-weight:700;cursor:pointer}
 .history-form button:disabled,.history-actions button:disabled{opacity:.45;cursor:default}
 .history-markets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.history-market{border:1px solid var(--cz-border);border-radius:12px;padding:14px;min-width:0}
-.history-market h3{margin:0 0 8px}.history-market dl{display:grid;grid-template-columns:1fr 1fr;gap:8px; margin:0}.history-market dt{color:var(--cz-muted);font-size:13px}.history-market dd{margin:4px 0;font-weight:700;font-size:clamp(17px,3vw,25px);overflow-wrap:anywhere}
+.history-market h3{margin:0 0 8px}.history-market dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px; margin:0}.history-market dt{color:var(--cz-muted);font-size:13px}.history-market dd{margin:4px 0;font-weight:700;font-size:clamp(17px,3vw,25px);overflow-wrap:anywhere}
 .history-note{color:var(--cz-muted);line-height:1.55}.history-status{margin:12px 0;font-weight:600}.history-gap{background:var(--cz-accent-soft);padding:16px;border-radius:12px;border:1px solid var(--cz-border);margin-top:12px}
 .history-gap strong{font-size:27px;display:block;margin:5px 0}.history-card a,.history-head a{color:var(--cz-accent);text-decoration:underline;text-underline-offset:3px}
 .history-card [hidden]{display:none!important}
