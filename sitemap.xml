@@ -20116,11 +20116,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cotizaya.ar/historico/2013-04-05/</loc>
-    <changefreq>never</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://cotizaya.ar/historico/2013-04-04/</loc>
     <changefreq>never</changefreq>
     <priority>0.5</priority>
@@ -22941,6 +22936,11 @@
   <url>
     <loc>https://cotizaya.ar/noticias/brecha-dolar-blue-oficial-18-25-diciembre-2026/</loc>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cotizaya.ar/historico/</loc>
+    <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
 </urlset>
