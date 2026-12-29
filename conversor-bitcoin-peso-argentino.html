@@ -383,7 +383,7 @@
 
       <div class="input-area">
         <div class="field-label">
-          <span>₿</span>
+          <span id="flag-from" aria-hidden="true">₿</span>
           <span id="label-from">Bitcoin (BTC)</span>
         </div>
         <div class="input-wrap">
@@ -397,7 +397,7 @@
           <div class="swap-line"></div>
         </div>
 
-        <div class="field-label"><span>🇦🇷</span><span id="label-to">Pesos Argentinos (ARS)</span></div>
+        <div class="field-label"><span id="flag-to" aria-hidden="true">🇦🇷</span><span id="label-to">Pesos Argentinos (ARS)</span></div>
         <div class="result-box">
           <div class="result-label">Resultado</div>
           <div class="result-value zero" id="result-value" aria-live="polite">Esperando cotización</div>
@@ -637,6 +637,8 @@
       const modeLabel = currentMode === 'btc' ? 'Bitcoin (BTC)' : currentMode === 'mbtc' ? 'milibitcoin (mBTC)' : 'Satoshis (SAT)';
       const modeCurr  = currentMode === 'btc' ? 'BTC' : currentMode === 'mbtc' ? 'mBTC' : 'SAT';
 
+      document.getElementById('flag-from').textContent = fromBtc ? '₿' : '🇦🇷';
+      document.getElementById('flag-to').textContent = fromBtc ? '🇦🇷' : '₿';
       document.getElementById('label-from').textContent = fromBtc ? modeLabel : 'Pesos Argentinos (ARS)';
       document.getElementById('label-to').textContent   = fromBtc ? 'Pesos Argentinos (ARS)' : modeLabel;
       document.getElementById('currency-from').textContent = fromBtc ? modeCurr : 'ARS';

@@ -542,7 +542,7 @@
       <div class="input-area">
         <div class="input-group">
           <div class="input-label">
-            <span>🇪🇺</span>
+            <span id="flag-from" aria-hidden="true">🇪🇺</span>
             <span id="label-from">Euros (EUR)</span>
           </div>
           <input
@@ -564,7 +564,7 @@
 
         <div class="input-group">
           <div class="input-label">
-            <span>🇦🇷</span>
+            <span id="flag-to" aria-hidden="true">🇦🇷</span>
             <span id="label-to">Pesos Argentinos (ARS)</span>
           </div>
           <div class="result-box">
@@ -743,6 +743,8 @@
 
     function updateLabels() {
       const fromEur = direction === 'from-eur';
+      document.getElementById('flag-from').textContent = fromEur ? '🇪🇺' : '🇦🇷';
+      document.getElementById('flag-to').textContent = fromEur ? '🇦🇷' : '🇪🇺';
       document.getElementById('label-from').textContent    = fromEur ? 'Euros (EUR)' : 'Pesos Argentinos (ARS)';
       document.getElementById('label-to').textContent      = fromEur ? 'Pesos Argentinos (ARS)' : 'Euros (EUR)';
       document.getElementById('currency-from').textContent = fromEur ? 'EUR' : 'ARS';
