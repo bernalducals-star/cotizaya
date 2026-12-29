@@ -216,7 +216,7 @@
       </div>
       <div style="text-align:center;font-size:11px;color:var(--text3);margin-top:4px;font-family:var(--mono,monospace)" id="rate-timestamp"></div>
       <div class="input-area">
-        <div class="field-label"><span>🇲🇽</span><span id="label-from">Pesos Mexicanos (MXN)</span></div>
+        <div class="field-label"><span id="flag-from" aria-hidden="true">🇲🇽</span><span id="label-from">Pesos Mexicanos (MXN)</span></div>
         <div class="input-wrap">
           <input class="input-field" id="input-from" type="text" inputmode="numeric" placeholder="0" autocomplete="off" />
           <span class="input-curr" id="currency-from">MXN</span>
@@ -226,7 +226,7 @@
           <button class="swap-btn" id="swap-btn">⇅</button>
           <div class="swap-line"></div>
         </div>
-        <div class="field-label"><span>🇦🇷</span><span id="label-to">Pesos Argentinos (ARS)</span></div>
+        <div class="field-label"><span id="flag-to" aria-hidden="true">🇦🇷</span><span id="label-to">Pesos Argentinos (ARS)</span></div>
         <div class="result-box">
           <div class="result-label">Resultado</div>
           <div class="result-value zero" id="result-value">0</div>
@@ -371,6 +371,8 @@
 
     function updateLabels() {
       const f=direction==='from-mxn';
+      document.getElementById('flag-from').textContent = f ? '🇲🇽' : '🇦🇷';
+      document.getElementById('flag-to').textContent = f ? '🇦🇷' : '🇲🇽';
       document.getElementById('label-from').textContent = f?'Pesos Mexicanos (MXN)':'Pesos Argentinos (ARS)';
       document.getElementById('label-to').textContent = f?'Pesos Argentinos (ARS)':'Pesos Mexicanos (MXN)';
       document.getElementById('currency-from').textContent = f?'MXN':'ARS';

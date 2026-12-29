@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Real Brasileño a Peso Argentino hoy — Cuánto vale 1 BRL en ARS | CotizaYa</title>
-  <meta name="description" content="¿Cuánto vale el real brasileño en pesos argentinos hoy? Convertí BRL a ARS con cotización actualizada al instante. Ideal para viajes y turismo. Gratis, sin registro." />
+  <meta name="description" content="¿Cuánto vale el real brasileño en pesos argentinos hoy? Convertí BRL a ARS con última cotización disponible. Ideal para viajes y turismo. Gratis, sin registro." />
   <link rel="canonical" href="https://cotizaya.ar/conversor-real-peso-argentino" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Conversor Real Brasileño Peso Argentino","url":"https://cotizaya.ar/conversor-real-peso-argentino","applicationCategory":"FinanceApplication"}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -155,6 +155,7 @@
     .site-footer { background: var(--br-green); padding: 24px; text-align: center; }
     .site-footer p { font-family: var(--mono); font-size: 11px; color: rgba(255,255,255,0.5); line-height: 1.8; }
     .site-footer a { color: var(--br-yellow); text-decoration: none; }
+    .rate-bar-val,.result-value{overflow-wrap:anywhere;min-width:0}
   </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9801320510437563" crossorigin="anonymous"></script>
 
@@ -176,8 +177,9 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
-<link rel="stylesheet" href="/cotizaya-design.css?v=1">
+<link rel="stylesheet" href="/cotizaya-design.css?v=2">
 <script src="/cotizaya-theme.js?v=1"></script>
+  <script src="/js/quote-guard.js?v=2-conversores"></script>
 </head>
 <body>
   <header class="site-header">
@@ -204,7 +206,7 @@
       </div>
       <div style="text-align:center;font-size:11px;color:var(--text3);margin-top:4px;font-family:var(--mono,monospace)" id="rate-timestamp"></div>
       <div class="input-area">
-        <div class="field-label"><span>🇧🇷</span><span id="label-from">Reales Brasileños (BRL)</span></div>
+        <div class="field-label"><span id="flag-from" aria-hidden="true">🇧🇷</span><span id="label-from">Reales Brasileños (BRL)</span></div>
         <div class="input-wrap">
           <input class="input-field" id="input-from" type="text" inputmode="numeric" placeholder="0" autocomplete="off" />
           <span class="input-curr" id="currency-from">BRL</span>
@@ -214,10 +216,10 @@
           <button class="swap-btn" id="swap-btn">⇅</button>
           <div class="swap-line"></div>
         </div>
-        <div class="field-label"><span>🇦🇷</span><span id="label-to">Pesos Argentinos (ARS)</span></div>
+        <div class="field-label"><span id="flag-to" aria-hidden="true">🇦🇷</span><span id="label-to">Pesos Argentinos (ARS)</span></div>
         <div class="result-box">
           <div class="result-label">Resultado</div>
-          <div class="result-value zero" id="result-value">0</div>
+          <div class="result-value zero" id="result-value" aria-live="polite">Esperando cotización</div>
         </div>
       </div>
       <div class="quick-amounts">
@@ -238,19 +240,19 @@
 
   <div class="info-wrap">
     <div class="info-card">
-      La cotización se calcula usando la paridad <strong>BRL/USD</strong> del mercado internacional (aprox. 5–5.5 BRL por dólar) cruzada con el dólar oficial argentino. Brasil es el principal socio comercial de Argentina y el real es muy operado en la región.
+      La cotización de referencia usa el precio de venta BRL/ARS publicado por DolarAPI, junto con su fecha de origen. Usamos el dato de venta como referencia en ambos sentidos: el importe efectivo puede diferir. No utilizamos una paridad fija. Brasil es el principal socio comercial de Argentina y el real es muy operado en la región.
     </div>
   </div>
 
   <section class="seo-section">
     <h2>¿Cuánto vale el real brasileño en Argentina?</h2>
-    <p>El real (BRL) es la moneda oficial de Brasil y una de las más importantes de América Latina. Para calcular su equivalente en pesos argentinos, se usa la paridad BRL/USD del mercado internacional cruzada con el tipo de cambio oficial del dólar en Argentina.</p>
+    <p>El real (BRL) es la moneda oficial de Brasil y una de las más importantes de América Latina. El conversor calcula su equivalente en pesos argentinos con el precio de venta del real publicado por DolarAPI; es una referencia, no un precio garantizado.</p>
 
     <h2>Tabla de conversión: reales a pesos argentinos</h2>
-    <p>Estos son los montos más consultados de BRL a ARS, actualizados con la cotización del día:</p>
+    <p>Estos son los montos más consultados de BRL a ARS, calculados con la última cotización válida:</p>
     <div class="rate-table-wrap">
       <table class="rate-table" id="rate-table">
-        <caption>Actualizado con la cotización oficial del día</caption>
+        <caption>Cotización de referencia · DolarAPI</caption>
         <thead>
           <tr><th>Reales (BRL)</th><th>Pesos argentinos (ARS)</th></tr>
         </thead>
@@ -264,11 +266,11 @@
     <div>
       <div class="faq-item">
         <div class="faq-q">¿Cuánto son 100 reales en pesos argentinos?</div>
-        <div class="faq-a">El valor varía día a día según la cotización oficial. Usá el conversor de arriba o la tabla para ver el monto actualizado al instante.</div>
+        <div class="faq-a">Usá el conversor de arriba o la tabla para ver el monto según la última cotización disponible y su fecha.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Cuánto son 1000 reales en pesos argentinos?</div>
-        <div class="faq-a">Podés verlo directamente en la tabla de conversión o escribir "1000" en el conversor de arriba para obtener el resultado exacto con la cotización de hoy.</div>
+        <div class="faq-a">Podés verlo directamente en la tabla de conversión o escribir "1000" en el conversor de arriba para obtener un resultado orientativo con la última cotización válida.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Puedo cambiar reales en Argentina?</div>
@@ -280,7 +282,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Con qué frecuencia se actualiza la cotización?</div>
-        <div class="faq-a">La cotización se actualiza diariamente usando el dólar oficial argentino y la paridad BRL/USD del mercado internacional.</div>
+        <div class="faq-a">Consultamos DolarAPI al abrir la página y cada minuto. Mostramos la fecha real del dato; si no hay un precio válido, el conversor no inventa una cotización.</div>
       </div>
     </div>
   </section>
@@ -291,9 +293,8 @@
   </footer>
 
   <script>
-    const BRL_USD_FALLBACK = 5.2;
-    let arsOficial = 0;
-    let currentRate = 0;
+    let currentRate = null;
+    let loaded = false;
     let direction = 'from-brl';
 
     function fmt(n) { return '$' + Number(n).toLocaleString('es-AR', {minimumFractionDigits:0,maximumFractionDigits:2}); }
@@ -307,49 +308,38 @@
     function getRate() { return currentRate; }
 
     async function loadRates() {
-      let rate = null, timestamp = null;
-      try {
-        const r = await fetch('https://dolarapi.com/v1/cotizaciones/brl');
-        if (r.ok) { const data = await r.json(); if (data.venta > 0) { rate = data.venta; timestamp = data.fechaActualizacion; } }
-      } catch(e) {}
-      if (!rate) {
-        try {
-          const r = await fetch('/datos/historial.json'); const data = await r.json(); const latest = {};
-          for (const item of data) { const src=(item.source||'').toLowerCase(); if (!latest[src]||item.date>latest[src].date) latest[src]=item; }
-          arsOficial = latest['oficial']?.value_sell || 1462; rate = arsOficial / BRL_USD_FALLBACK; timestamp = latest['oficial']?.date;
-        } catch { rate = 1462 / BRL_USD_FALLBACK; }
-      }
-      currentRate = rate;
-      document.getElementById('rate-display').textContent = fmt(rate.toFixed(2));
-      if (timestamp) { const ts = document.getElementById('rate-timestamp'); if (ts) ts.textContent = 'Actualizado: ' + new Date(timestamp).toLocaleString('es-AR'); }
+      const guard=globalThis.CotizaYaQuotes;
+      const {brl}=await guard.readQuotes(["brl"]);
+      currentRate=brl.venta;
+      loaded=true;
+      const el=document.getElementById("rate-display");
+      el.textContent=currentRate?fmt(currentRate):"Cotización no disponible";
+      el.classList.toggle("quote-unavailable",!currentRate);
+      document.getElementById("rate-timestamp").textContent=guard.note(brl);
       convert();
-      buildRateTable(rate);
+      buildRateTable(currentRate);
     }
-
     function buildRateTable(rate) {
-      const amounts = [10, 50, 100, 300, 500, 1000, 3000, 5000, 10000];
-      const tbody = document.getElementById('rate-table-body');
-      if (!tbody) return;
-      tbody.innerHTML = amounts.map(a => {
-        const result = a * rate;
-        return '<tr><td class="rt-brl">' + fmtNum(a) + ' BRL</td><td class="rt-ars">' + fmt(Math.round(result)) + '</td></tr>';
-      }).join('');
+      const amounts=[10,50,100,300,500,1000,3000,5000,10000],tbody=document.getElementById("rate-table-body");
+      if (!rate) {tbody.innerHTML='<tr><td colspan="2">Cotización BRL/ARS no disponible.</td></tr>';return;}
+      tbody.innerHTML=amounts.map(a=>`<tr><td class="rt-brl">${fmtNum(a)} BRL</td><td class="rt-ars">${fmt(a*rate)}</td></tr>`).join("");
     }
-
     function convert() {
-      const raw = parseInput(document.getElementById('input-from').value);
-      const rate = getRate() || 1;
-      let result = direction==='from-brl' ? raw*rate : raw/rate;
-      const el = document.getElementById('result-value');
-      if (raw===0) { el.textContent='0'; el.classList.add('zero'); }
-      else {
-        el.textContent = direction==='from-brl' ? fmt(Math.round(result)) : 'R$ '+result.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
-        el.classList.remove('zero');
-      }
+      const raw=parseInput(document.getElementById("input-from").value), rate=getRate(),el=document.getElementById("result-value");
+      el.classList.remove("quote-unavailable");
+      if (!rate) {el.textContent=loaded?"Cotización no disponible":"Esperando cotización";el.classList.add("zero","quote-unavailable");return;}
+      if (!Number.isFinite(raw)||raw<0) {el.textContent="Monto no válido";el.classList.add("zero","quote-unavailable");return;}
+      if (raw===0) {el.textContent="0";el.classList.add("zero");return;}
+      const result=direction==="from-brl"?raw*rate:raw/rate;
+      if (!Number.isFinite(result)) {el.textContent="Monto no válido";el.classList.add("zero","quote-unavailable");return;}
+      el.textContent=direction==="from-brl"?fmt(result):"R$ "+result.toLocaleString("es-AR",{minimumFractionDigits:2,maximumFractionDigits:2});
+      el.classList.remove("zero");
     }
 
     function updateLabels() {
       const f=direction==='from-brl';
+      document.getElementById('flag-from').textContent = f ? '🇧🇷' : '🇦🇷';
+      document.getElementById('flag-to').textContent = f ? '🇦🇷' : '🇧🇷';
       document.getElementById('label-from').textContent = f?'Reales Brasileños (BRL)':'Pesos Argentinos (ARS)';
       document.getElementById('label-to').textContent = f?'Pesos Argentinos (ARS)':'Reales Brasileños (BRL)';
       document.getElementById('currency-from').textContent = f?'BRL':'ARS';
@@ -374,7 +364,7 @@
       document.getElementById('input-from').value=formatInput(String(c.dataset.amount)); convert();
     });
 
-    updateLabels(); loadRates();
+    updateLabels(); loadRates(); setInterval(loadRates,60*1000);
   </script>
 
 <!-- QR Widget styles -->
