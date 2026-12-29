@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="cz-page">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Histórico del dólar blue y oficial por fecha | CotizaYa</title>
+<meta name="description" content="Consultá los registros históricos del dólar blue y oficial en Argentina por fecha, compará compra, venta y brecha cambiaria con datos de Bluelytics.">
+<link rel="canonical" href="https://cotizaya.ar/historico/">
+<meta property="og:title" content="Histórico del dólar por fecha | CotizaYa">
+<meta property="og:url" content="https://cotizaya.ar/historico/">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/cotizaya-design.css?v=2">
+<script src="/cotizaya-theme.js?v=1"></script>
+<style>
+.history-head{padding:28px 0 12px}.history-head h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 12px}
+.history-card{background:var(--cz-surface);border:1px solid var(--cz-border);border-radius:16px;padding:clamp(14px,3vw,26px);margin:16px 0;min-width:0}
+.history-form,.history-actions{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px;margin:16px 0}
+.history-form label{display:flex;flex-direction:column;gap:6px;font-weight:700;min-width:0;flex:1 1 180px}
+.history-form input{box-sizing:border-box;max-width:100%;min-width:0;font:inherit;color:var(--cz-ink);background:var(--cz-surface);border:1px solid var(--cz-border);padding:10px 12px;border-radius:9px}
+.history-form button,.history-actions button,#retry{font:inherit;background:var(--cz-accent);color:var(--cz-surface);border:1px solid var(--cz-accent);padding:10px 16px;border-radius:9px;font-weight:700;cursor:pointer}
+.history-form button:disabled,.history-actions button:disabled{opacity:.45;cursor:default}
+.history-markets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.history-market{border:1px solid var(--cz-border);border-radius:12px;padding:14px;min-width:0}
+.history-market h3{margin:0 0 8px}.history-market dl{display:grid;grid-template-columns:1fr 1fr;gap:8px; margin:0}.history-market dt{color:var(--cz-muted);font-size:13px}.history-market dd{margin:4px 0;font-weight:700;font-size:clamp(17px,3vw,25px);overflow-wrap:anywhere}
+.history-note{color:var(--cz-muted);line-height:1.55}.history-status{margin:12px 0;font-weight:600}.history-gap{background:var(--cz-accent-soft);padding:16px;border-radius:12px;border:1px solid var(--cz-border);margin-top:12px}
+.history-gap strong{font-size:27px;display:block;margin:5px 0}.history-card a,.history-head a{color:var(--cz-accent);text-decoration:underline;text-underline-offset:3px}
+.history-card [hidden]{display:none!important}
+@media(max-width:540px){.history-markets{grid-template-columns:1fr}.history-form button{width:100%}.history-head{padding-top:20px}.history-actions button{flex:1 1 130px}.history-card{margin:12px 0}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container topbar-inner">
+<a href="/" class="logo">Cotiza<span>Ya</span></a>
+<nav class="nav"><a href="/">Inicio</a><a href="/#conversores">Conversores</a><a href="/calculadora">Calculadora histórica</a><a href="/aprender">Aprender</a><a href="/noticias/">Noticias</a></nav>
+<button id="theme-toggle" type="button" aria-label="Cambiar tema"><span id="theme-icon"></span></button>
+</div></header>
+<main class="container section">
+<section class="history-head"><h1>Histórico del dólar blue y oficial</h1><p class="section-subtitle">Elegí una fecha para consultar las cotizaciones de referencia registradas en Argentina y comparar la diferencia entre ambos tipos de dólar.</p></section>
+<section class="history-card" aria-labelledby="history-title">
+<h2 id="history-title">Buscar por fecha</h2>
+<p class="history-note" id="range">Cargando fechas disponibles…</p>
+<form id="history-form" class="history-form">
+<label for="date">Fecha del registro<input id="date" type="date" required disabled></label>
+<button id="find" type="submit" disabled>Consultar</button>
+</form>
+<div class="history-actions"><button id="prev" type="button" disabled>← Registro anterior</button><button id="next" type="button" disabled>Registro siguiente →</button></div>
+<p id="status" class="history-status" role="status" aria-live="polite">Cargando historial…</p>
+<button id="retry" type="button" hidden>Volver a cargar</button>
+<noscript><p>Activá JavaScript para elegir una fecha. También podés <a href="/datos/historial.json">consultar los datos del histórico</a>.</p></noscript>
+<div id="result" hidden>
+<h2 id="result-date"></h2>
+<div class="history-markets">
+<section class="history-market" aria-label="Dólar oficial"><h3>Dólar oficial</h3><dl><div><dt>Compra</dt><dd id="official-buy"></dd></div><div><dt>Venta</dt><dd id="official-sell"></dd></div></dl><p id="official-status" class="history-note"></p></section>
+<section class="history-market" aria-label="Dólar blue"><h3>Dólar blue</h3><dl><div><dt>Compra</dt><dd id="blue-buy"></dd></div><div><dt>Venta</dt><dd id="blue-sell"></dd></div></dl><p id="blue-status" class="history-note"></p></section>
+</div>
+<div class="history-gap"><span>Brecha entre precios de venta</span><strong id="gap"></strong><p id="gap-note" class="history-note"></p></div>
+<p id="detail-wrap" hidden><a id="detail">Ver ficha de esta fecha →</a></p>
+</div>
+</section>
+<section class="history-card" aria-labelledby="source-heading">
+<h2 id="source-heading">Cómo leer estos datos</h2>
+<p>Los valores están expresados en pesos argentinos por dólar estadounidense. La brecha de venta se calcula como (blue − oficial) ÷ oficial × 100. Si falta un valor o existe una inconsistencia, no calculamos la brecha.</p>
+<p>Fuente: registros de <a href="https://api.bluelytics.com.ar/v2/evolution.json" target="_blank" rel="noopener noreferrer">Bluelytics</a> conservados en el <a href="/datos/historial.json">histórico de CotizaYa</a>. Elaboración y cálculos propios. La fecha corresponde al registro de la fuente, no necesariamente a una rueda de mercado: fines de semana y feriados pueden repetir valores de días anteriores.</p>
+<p class="history-note">Son referencias históricas, no precios garantizados ni información sobre acceso a cada mercado. Pueden existir fechas sin datos; no las reemplazamos con otros días.</p>
+<p><a href="/que-es-la-brecha-cambiaria">Qué es la brecha cambiaria</a> · <a href="/calculadora">Calculadora histórica</a> · <a href="/metodologia">Metodología</a></p>
+</section>
+</main>
+<footer class="footer"><div class="container footer-inner"><a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a> · <a href="/contact.html">Contacto</a><p>© 2026 CotizaYa · Información orientativa, no constituye asesoramiento financiero.</p></div></footer>
+<script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id),input=$('date'),find=$('find'),prev=$('prev'),next=$('next'),result=$('result'),detail=$('detail'),detailWrap=$('detail-wrap');
+const money=new Intl.NumberFormat('es-AR',{style:'currency',currency:'ARS',minimumFractionDigits:2,maximumFractionDigits:2});
+const pct=new Intl.NumberFormat('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const requested=new URLSearchParams(location.search).get('fecha');
+let markets=new Map(),dates=[],published=new Set(),ready=false,selection='';
+function validDate(d){if(typeof d!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(d))return false;const x=new Date(d+'T00:00:00Z');return Number.isFinite(x.getTime())&&x.toISOString().slice(0,10)===d}
+function argentinaToday(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+'-'+p.month+'-'+p.day}
+const label=d=>d.split('-').reverse().join('/');
+const positive=x=>typeof x==='number'&&Number.isFinite(x)&&x>0;
+function normalize(rows){
+ if(!Array.isArray(rows))throw Error('formato inválido');
+ const out=new Map(),today=argentinaToday();
+ for(const row of rows){
+  if(!row||!validDate(row.date)||row.date>today||!['Oficial','Blue'].includes(row.source))continue;
+  const day=out.get(row.date)||{},key=row.source;
+  const buy=positive(row.value_buy)?row.value_buy:null,sell=positive(row.value_sell)?row.value_sell:null;
+  const record={buy,sell,valid:buy!==null&&sell!==null&&buy<=sell,conflict:false};
+  if(day[key]&&(day[key].conflict||day[key].buy!==buy||day[key].sell!==sell))day[key]={buy:null,sell:null,valid:false,conflict:true};else day[key]=record;
+  out.set(row.date,day);
+ }
+ if(!out.size)throw Error('sin registros');
+ return out;
+}
+async function getJSON(url){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),9000);try{const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(timer)}}
+function hideResult(){result.hidden=true;detail.removeAttribute('href');detailWrap.hidden=true;for(const id of ['result-date','official-buy','official-sell','blue-buy','blue-sell','official-status','blue-status','gap','gap-note'])$(id).textContent=''}
+function link(){detailWrap.hidden=true;detail.removeAttribute('href');if(!result.hidden&&published.has(selection)){detail.href='/historico/'+selection+'/';detailWrap.hidden=false}}
+function showMarket(prefix,record){$(prefix+'-buy').textContent=record&&record.buy!==null?money.format(record.buy):'—';$(prefix+'-sell').textContent=record&&record.sell!==null?money.format(record.sell):'—';$(prefix+'-status').textContent=!record?'Sin dato para esta fecha.':record.valid?'Registro disponible.':'Dato en revisión: inconsistencia en el registro.'}
+function nav(date){prev.disabled=!ready||!dates.some(d=>d<date);next.disabled=!ready||!dates.some(d=>d>date)}
+function render(date){
+ if(!ready)return;
+ hideResult();selection=date;
+ if(!validDate(date)){$('status').textContent='Elegí una fecha válida.';prev.disabled=next.disabled=true;return}
+ nav(date);
+ const day=markets.get(date);
+ if(!day){$('status').textContent='No hay registro para el '+label(date)+'. No usamos otra fecha como sustituto.';return}
+ $('status').textContent='Registro del '+label(date)+'.';
+ $('result-date').textContent='Cotizaciones del '+label(date);
+ showMarket('official',day.Oficial);showMarket('blue',day.Blue);
+ if(day.Oficial?.valid&&day.Blue?.valid){const gap=(day.Blue.sell-day.Oficial.sell)/day.Oficial.sell*100;$('gap').textContent=Number.isFinite(gap)?pct.format(gap)+' %':'No disponible';$('gap-note').textContent=Number.isFinite(gap)?'Diferencia relativa al precio de venta oficial.':'No se calcula: resultado fuera de rango.'}
+ else{$('gap').textContent='No disponible';$('gap-note').textContent='No se calcula: falta un registro válido de alguno de los mercados.'}
+ result.hidden=false;link();
+}
+function choose(date){input.value=date;render(date)}
+$('history-form').addEventListener('submit',e=>{e.preventDefault();render(input.value)});
+input.addEventListener('change',()=>render(input.value));
+prev.addEventListener('click',()=>{if(!ready)return;const d=dates.filter(d=>d<selection).at(-1);if(d)choose(d)});
+next.addEventListener('click',()=>{if(!ready)return;const d=dates.find(d=>d>selection);if(d)choose(d)});
+async function load(){
+ ready=false;input.disabled=find.disabled=prev.disabled=next.disabled=true;hideResult();$('retry').hidden=true;markets=new Map();dates=[];published=new Set();$('status').textContent='Cargando historial…';$('range').textContent='Cargando fechas disponibles…';
+ getJSON('/historico/fechas-publicadas.json').then(rows=>{if(Array.isArray(rows))published=new Set(rows.filter(validDate));link()}).catch(()=>{});
+ try{const rows=await getJSON('/datos/historial.json');markets=normalize(rows);dates=[...markets.keys()].sort();input.min=dates[0];input.max=dates.at(-1);$('range').textContent='Registros desde '+label(input.min)+' hasta '+label(input.max)+'. Algunas fechas pueden faltar.';ready=true;input.disabled=find.disabled=false;if(requested!==null){if(validDate(requested))choose(requested);else{input.value='';render('')}}else choose(dates.at(-1))}
+ catch(e){hideResult();$('range').textContent='Fechas no disponibles.';$('status').textContent='No pudimos cargar el historial. No mostramos valores sustitutos.';$('retry').hidden=false}
+}
+$('retry').addEventListener('click',load);load();
+})();
+</script>
+</body>
+</html>
