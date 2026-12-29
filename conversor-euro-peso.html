@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Euro a Peso Argentino hoy — Cuánto vale 1 EUR en ARS | CotizaYa</title>
-  <meta name="description" content="¿Cuánto vale el euro en pesos argentinos hoy? Convertí EUR a ARS con cotización oficial actualizada al instante. Calculadora gratis, sin registro." />
+  <meta name="description" content="¿Cuánto vale el euro en pesos argentinos hoy? Convertí EUR a ARS con última cotización oficial disponible. Calculadora gratis, sin registro." />
   <link rel="canonical" href="https://cotizaya.ar/conversor-euro-peso" />
 
   <meta property="og:title" content="Conversor Euro a Peso Argentino — CotizaYa" />
-  <meta property="og:description" content="Convertí euros a pesos al instante con la cotización oficial actualizada." />
+  <meta property="og:description" content="Convertí euros a pesos al instante con la última cotización oficial disponible." />
   <meta property="og:type" content="website" />
 
   <script type="application/ld+json">
@@ -17,7 +17,7 @@
     "@type": "WebApplication",
     "name": "Conversor Euro Peso Argentino",
     "url": "https://cotizaya.ar/conversor-euro-peso",
-    "description": "Convertí euros a pesos argentinos con cotización actualizada diariamente.",
+    "description": "Convertí euros a pesos argentinos con última cotización publicada.",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web"
   }
@@ -480,6 +480,8 @@
       .cross-grid { grid-template-columns: 1fr; }
       .result-value { font-size: 28px; }
     }
+    .cross-card,.rate-display>div,.result-box{min-width:0}
+    .rate-value,.cross-val,.result-value,.cross-result{overflow-wrap:anywhere}
   </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9801320510437563" crossorigin="anonymous"></script>
 
@@ -501,8 +503,9 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
-<link rel="stylesheet" href="/cotizaya-design.css?v=1">
+<link rel="stylesheet" href="/cotizaya-design.css?v=2">
 <script src="/cotizaya-theme.js?v=1"></script>
+  <script src="/js/quote-guard.js?v=2-conversores"></script>
 </head>
 <body>
 
@@ -517,7 +520,7 @@
   </header>
 
   <section class="hero">
-    <div class="hero-badge">Cotización actualizada diariamente</div>
+    <div class="hero-badge">Último dato disponible</div>
     <h1>Conversor <em>Euro</em><br>a Peso Argentino</h1>
     <p>Escribí el monto en euros o en pesos y el resultado aparece al instante.</p>
   </section>
@@ -528,7 +531,7 @@
       <div class="rate-display">
         <div>
           <div class="rate-label">Cotización Euro Oficial</div>
-          <div class="rate-sub">Venta · Actualizado hoy</div>
+          <div class="rate-sub">Venta · DolarAPI</div>
         </div>
         <div style="text-align:right">
           <div class="rate-value" id="rate-display">Cargando...</div>
@@ -566,7 +569,7 @@
           </div>
           <div class="result-box">
             <div class="result-label">Resultado</div>
-            <div class="result-value zero" id="result-value">0</div>
+            <div class="result-value zero" id="result-value" aria-live="polite">Esperando cotización</div>
           </div>
         </div>
       </div>
@@ -593,7 +596,7 @@
     <div class="info-card">
       <div class="info-icon">ℹ️</div>
       <div class="info-text">
-        La cotización del euro en Argentina se calcula tomando el tipo de cambio oficial del dólar y aplicando el cruce EUR/USD del mercado internacional. <strong>No existe un mercado blue del euro</strong> como tal — las operaciones informales suelen referenciarse al dólar blue.
+        La referencia oficial utiliza el precio de venta EUR/ARS publicado por DolarAPI. La referencia alternativa se estima multiplicando el último EUR/USD de Frankfurter por el último USD blue/ARS de DolarAPI; mostramos la fecha de cada dato. En ambos sentidos usamos valores de venta como referencia; el importe efectivo puede diferir. <strong>Es una estimación, no una cotización directa de euro informal ni un precio garantizado.</strong>
       </div>
     </div>
   </div>
@@ -603,13 +606,15 @@
     <div class="cross-title">También podés calcular</div>
     <div class="cross-grid">
       <div class="cross-card">
-        <div class="cross-name">1 EUR en Dólar Blue</div>
+        <div class="cross-name">EUR en ARS · estimación vía blue</div>
         <div class="cross-val" id="eur-blue-rate">—</div>
+        <div class="quote-table-note" id="eur-blue-fecha">Esperando fuente</div>
         <div class="cross-result zero" id="eur-blue-result">Ingresá un monto</div>
       </div>
       <div class="cross-card">
-        <div class="cross-name">1 EUR en Dólar Oficial</div>
+        <div class="cross-name">EUR en ARS · oficial</div>
         <div class="cross-val" id="eur-oficial-rate">—</div>
+        <div class="quote-table-note" id="eur-oficial-fecha">Esperando fuente</div>
         <div class="cross-result zero" id="eur-oficial-result">Ingresá un monto</div>
       </div>
     </div>
@@ -618,16 +623,16 @@
   <!-- SEO content -->
   <section class="seo-section">
     <h2>¿Cómo se calcula el euro en pesos argentinos?</h2>
-    <p>A diferencia del dólar, el euro no tiene una cotización directa en Argentina. El precio se obtiene cruzando el tipo de cambio oficial del dólar con la paridad EUR/USD en el mercado internacional. Por eso el valor del euro en pesos varía no solo con la política cambiaria argentina, sino también con lo que pase en los mercados globales.</p>
+    <p>Para este conversor consultamos directamente el dato EUR/ARS de DolarAPI. Como comparación ofrecemos una estimación del euro vía dólar blue con sus dos fuentes y fechas. Ambas son referencias; el importe de una operación puede variar según proveedor, costos y momento.</p>
 
     <h2>¿Hay dólar blue para el euro?</h2>
-    <p>No existe formalmente un "euro blue" en Argentina. Los pocos turistas europeos que quieren cambiar euros en el mercado informal generalmente lo hacen convirtiendo primero a dólares (dado que el mercado informal opera principalmente en dólares estadounidenses) y luego cambiando al tipo blue.</p>
+    <p>Nuestro valor alternativo no es una cotización del mercado informal de euros. Es un cálculo orientativo: EUR/USD × USD blue/ARS. Sirve para comparar referencias, no para conocer un precio real de compraventa.</p>
 
     <h2>Tabla de conversión: euros a pesos argentinos</h2>
-    <p>Estos son los montos más consultados de EUR a ARS, actualizados con la cotización del día:</p>
+    <p>Estos son los montos más consultados de EUR a ARS, calculados con la última cotización oficial válida:</p>
     <div class="rate-table-wrap">
       <table class="rate-table" id="rate-table">
-        <caption>Cotización actualizada del día</caption>
+        <caption>Cotización de referencia · DolarAPI</caption>
         <thead>
           <tr><th>Euros (EUR)</th><th>Pesos argentinos (ARS)</th></tr>
         </thead>
@@ -649,7 +654,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Con qué frecuencia se actualiza la cotización?</div>
-        <div class="faq-a">La cotización se actualiza diariamente con los datos más recientes disponibles. El cruce EUR/USD puede variar durante el día; el valor mostrado refleja el último registro disponible.</div>
+        <div class="faq-a">Consultamos las fuentes al abrir la página y cada minuto. Mostramos sus fechas de origen; en días no hábiles pueden corresponder a un cierre anterior. Si una referencia falta, no calculamos con valores supuestos.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Puedo usar tarjeta de crédito en euros en Argentina?</div>
@@ -659,16 +664,14 @@
   </section>
 
   <footer class="site-footer">
-    <p>© 2026 <a href="/">CotizaYa</a> · Cotizaciones en tiempo real · <a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a></p>
+    <p>© 2026 <a href="/">CotizaYa</a> · Cotizaciones de referencia · <a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a></p>
     <p style="margin-top:4px;">Información con fines informativos. No constituye asesoramiento financiero.</p>
   </footer>
 
   <script>
-    const EUR_USD_FALLBACK = 1.08;
-
-    const rates = { oficial: 0, blue: 0 };
-    let eurArsRate = 0;
-    let eurBlueRate = 0;
+    let eurArsRate = null;
+    let eurBlueRate = null;
+    let loaded = false;
     let direction = 'from-eur';
 
     function fmtNum(n) {
@@ -690,110 +693,52 @@
     }
 
     async function loadRates() {
-      let timestamp = null;
-      let gotLive = false;
-
-      // Intento 1: DolarAPI (datos en vivo)
-      try {
-        const [eurRes, blueRes] = await Promise.all([
-          fetch('https://dolarapi.com/v1/cotizaciones/eur'),
-          fetch('https://dolarapi.com/v1/dolares/blue')
-        ]);
-        if (eurRes.ok) {
-          const eurData = await eurRes.json();
-          if (eurData.venta > 0) {
-            eurArsRate = eurData.venta;
-            timestamp = eurData.fechaActualizacion;
-            gotLive = true;
-          }
-        }
-        if (blueRes.ok) {
-          const blueData = await blueRes.json();
-          if (blueData.venta > 0) {
-            eurBlueRate = blueData.venta * EUR_USD_FALLBACK;
-          }
-        }
-      } catch(e) {}
-
-      // Intento 2: historial.json (fallback)
-      if (!gotLive) {
-        try {
-          const r = await fetch('/datos/historial.json');
-          const data = await r.json();
-          const latest = {};
-          for (const item of data) {
-            const src = (item.source || '').toLowerCase();
-            if (!latest[src] || item.date > latest[src].date) latest[src] = item;
-          }
-          rates.oficial = latest['oficial']?.value_sell || 1462;
-          rates.blue    = latest['blue']?.value_sell    || 1435;
-          eurArsRate = rates.oficial * EUR_USD_FALLBACK;
-          eurBlueRate = rates.blue * EUR_USD_FALLBACK;
-          timestamp = latest['oficial']?.date;
-        } catch {
-          eurArsRate = 1462 * EUR_USD_FALLBACK;
-          eurBlueRate = 1435 * EUR_USD_FALLBACK;
-        }
+      const guard=globalThis.CotizaYaQuotes;
+      const [quotes,fx]=await Promise.all([guard.readQuotes(["eur","blue"]),guard.readEuroUSD()]);
+      const eur=quotes.eur, estimate=guard.euroBlueEstimate(quotes.blue,fx);
+      eurArsRate=eur.venta;
+      eurBlueRate=estimate?.rate||null;
+      loaded=true;
+      function render(id,value){
+        const el=document.getElementById(id);
+        el.textContent=value?fmtMoney(value):"Cotización no disponible";
+        el.classList.toggle("quote-unavailable",!value);
       }
-
-      document.getElementById('rate-display').textContent = fmtMoney(Math.round(eurArsRate));
-      document.getElementById('eur-blue-rate').textContent    = fmtMoney(Math.round(eurBlueRate));
-      document.getElementById('eur-oficial-rate').textContent = fmtMoney(Math.round(eurArsRate));
-      if (timestamp) { const ts = document.getElementById('rate-timestamp'); if (ts) ts.textContent = 'Actualizado: ' + new Date(timestamp).toLocaleString('es-AR'); }
-
+      render("rate-display",eurArsRate);
+      render("eur-oficial-rate",eurArsRate);
+      render("eur-blue-rate",eurBlueRate);
+      document.getElementById("rate-timestamp").textContent=guard.note(eur);
+      document.getElementById("eur-oficial-fecha").textContent=guard.note(eur,false);
+      document.getElementById("eur-blue-fecha").textContent=estimate
+        ?"Estimación · EUR/USD Frankfurter "+estimate.fxDate.split("-").reverse().join("/")+" · USD blue/ARS DolarAPI "+guard.dateLabel(quotes.blue)
+        :"Estimación no disponible: falta al menos una fuente válida.";
       convert();
       buildRateTable(eurArsRate);
     }
-
     function buildRateTable(rate) {
-      const amounts = [1, 10, 50, 100, 200, 500, 1000, 5000];
-      const tbody = document.getElementById('rate-table-body');
-      if (!tbody || !rate) return;
-      tbody.innerHTML = amounts.map(a => {
-        const result = a * rate;
-        return '<tr><td class="rt-from">' + fmtNum(a) + ' EUR</td><td class="rt-ars">' + fmtMoney(Math.round(result)) + '</td></tr>';
-      }).join('');
+      const amounts=[1,10,50,100,200,500,1000,5000], tbody=document.getElementById("rate-table-body");
+      if (!rate) {tbody.innerHTML='<tr><td colspan="2">Cotización EUR/ARS no disponible.</td></tr>';return;}
+      tbody.innerHTML=amounts.map(a=>`<tr><td class="rt-from">${fmtNum(a)} EUR</td><td class="rt-ars">${fmtMoney(a*rate)}</td></tr>`).join("");
     }
-
-    function getEurArs() {
-      return eurArsRate;
-    }
-
     function convert() {
-      const raw = parseInput(document.getElementById('input-from').value);
-      const eurArs = getEurArs() || 1;
-
-      let result = 0;
-      if (direction === 'from-eur') {
-        result = raw * eurArs;
-      } else {
-        result = raw / eurArs;
+      const raw=parseInput(document.getElementById("input-from").value);
+      const fromEur=direction==="from-eur", unavailable=loaded?"Cotización no disponible":"Esperando cotización";
+      function render(id,rate,isMain=false) {
+        const el=document.getElementById(id);
+        el.classList.remove("quote-unavailable");
+        if (!rate) {
+          el.textContent=unavailable;el.classList.add("zero","quote-unavailable");return;
+        }
+        if (!Number.isFinite(raw)||raw<0) {el.textContent="Monto no válido";el.classList.add("zero","quote-unavailable");return;}
+        if (raw===0) {el.textContent=isMain?"0":"Ingresá un monto";el.classList.add("zero");return;}
+        const result=fromEur?raw*rate:raw/rate;
+        if (!Number.isFinite(result)) {el.textContent="Monto no válido";el.classList.add("zero","quote-unavailable");return;}
+        el.textContent=fromEur?fmtMoney(result):"€ "+result.toLocaleString("es-AR",{minimumFractionDigits:2,maximumFractionDigits:2});
+        el.classList.remove("zero");
       }
-
-      const resultEl = document.getElementById('result-value');
-      if (raw === 0) {
-        resultEl.textContent = '0';
-        resultEl.classList.add('zero');
-      } else {
-        resultEl.textContent = direction === 'from-eur'
-          ? fmtMoney(Math.round(result))
-          : '€ ' + result.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-        resultEl.classList.remove('zero');
-      }
-
-      // Cross results
-      const eurBlueArs = rates.blue * EUR_USD || 1;
-      const blueEl    = document.getElementById('eur-blue-result');
-      const oficialEl = document.getElementById('eur-oficial-result');
-
-      if (raw === 0) {
-        [blueEl, oficialEl].forEach(el => { el.textContent = 'Ingresá un monto'; el.classList.add('zero'); });
-      } else {
-        const amountEur = direction === 'from-eur' ? raw : raw / eurArs;
-        blueEl.textContent    = fmtMoney(Math.round(amountEur * eurBlueArs));
-        oficialEl.textContent = fmtMoney(Math.round(amountEur * eurArs));
-        [blueEl, oficialEl].forEach(el => el.classList.remove('zero'));
-      }
+      render("result-value",eurArsRate,true);
+      render("eur-oficial-result",eurArsRate);
+      render("eur-blue-result",eurBlueRate);
     }
 
     function updateLabels() {
@@ -838,6 +783,7 @@
 
     updateLabels();
     loadRates();
+    setInterval(loadRates,60*1000);
   </script>
 
 

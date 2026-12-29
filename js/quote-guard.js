@@ -74,5 +74,46 @@
     if(kinds.includes("mep")) out.mep=validate(raw[kinds.indexOf("mep")],"mep",out.blue);
     return out;
   }
-  root.CotizaYaQuotes=Object.freeze({validate,unavailable,positive,sourceTime,dateLabel,note,readQuotes});
+  // CoinGecko /simple/price returns prices in the requested currencies and
+  // last_updated_at in Unix seconds (not the time our page made the request).
+  const btcURL="https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,ars&include_last_updated_at=true&include_24hr_change=true";
+  async function readBitcoin(read=readJSON) {
+    const empty={usd:null,ars:null,usdChange:null,arsChange:null,fechaActualizacion:null};
+    try {
+      const row=(await read(btcURL))?.bitcoin;
+      const unix=row?.last_updated_at;
+      if (!Number.isSafeInteger(unix) || unix<1230940800 || unix*1000>Date.now()+5*60*1000) return empty;
+      const fecha=new Date(unix*1000).toISOString();
+      if (!sourceTime(fecha)) return empty;
+      const usd=positive(row?.usd), ars=positive(row?.ars);
+      const numeric=v=>typeof v==="number"&&Number.isFinite(v)?v:null;
+      if (!usd&&!ars) return empty;
+      return {usd, ars, usdChange:usd?numeric(row?.usd_24h_change):null,
+        arsChange:ars?numeric(row?.ars_24h_change):null, fechaActualizacion:fecha};
+    } catch (_) { return empty; }
+  }
+  // Frankfurter publishes dated EUR/USD reference rates. No fixed conversion
+  // constants; if either leg is missing the separate blue estimate is omitted.
+  const euroUSDURL="https://api.frankfurter.dev/v2/rates?base=EUR&quotes=USD";
+  function validDay(day) {
+    if (typeof day!=="string" || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return false;
+    const d=new Date(day+"T00:00:00Z");
+    return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===day&&day<=new Date().toISOString().slice(0,10);
+  }
+  async function readEuroUSD(read=readJSON) {
+    try {
+      const rows=await read(euroUSDURL);
+      const matches=Array.isArray(rows)?rows.filter(x=>x?.base==="EUR"&&x?.quote==="USD"):[];
+      if (matches.length!==1) return null;
+      const row=matches[0], rate=positive(row.rate);
+      return rate&&validDay(row.date)?{rate,date:row.date}:null;
+    } catch (_) { return null; }
+  }
+  function euroBlueEstimate(blue, fx) {
+    const rate=positive(blue?.venta), cross=positive(fx?.rate);
+    if (!rate || !sourceTime(blue?.fechaActualizacion) || !cross || !validDay(fx?.date)) return null;
+    const result=positive(rate*cross);
+    return result?{rate:result, blueDate:blue.fechaActualizacion, fxDate:fx.date}:null;
+  }
+  root.CotizaYaQuotes=Object.freeze({validate,unavailable,positive,sourceTime,dateLabel,note,readQuotes,readBitcoin,readEuroUSD,euroBlueEstimate});
 })(globalThis);

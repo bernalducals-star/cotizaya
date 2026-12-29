@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bitcoin a Peso Argentino hoy — Cuánto vale 1 BTC en ARS | CotizaYa</title>
-  <meta name="description" content="¿Cuánto vale Bitcoin en pesos argentinos hoy? Convertí BTC a ARS con precio en tiempo real. Calculá tus satoshis al instante, gratis y sin registro." />
+  <meta name="description" content="¿Cuánto vale Bitcoin en pesos argentinos hoy? Convertí BTC a ARS con último precio de referencia. Calculá tus satoshis al instante, gratis y sin registro." />
   <link rel="canonical" href="https://cotizaya.ar/conversor-bitcoin-peso-argentino" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Conversor Bitcoin Peso Argentino","url":"https://cotizaya.ar/conversor-bitcoin-peso-argentino","applicationCategory":"FinanceApplication"}</script>
 
@@ -293,6 +293,8 @@
       .sat-grid { grid-template-columns: 1fr; }
       .ticker-stats { grid-template-columns: 1fr 1fr; }
     }
+    .ticker-main,.ticker-right,.stat-item,.result-box{min-width:0}
+    .ticker-usd,.ticker-ars,.stat-value,.result-value{overflow-wrap:anywhere}
   </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9801320510437563" crossorigin="anonymous"></script>
 
@@ -314,8 +316,9 @@
   gtag('js', new Date());
   gtag('config', 'G-CHC3TPXEEW');
 </script>
-<link rel="stylesheet" href="/cotizaya-design.css?v=1">
+<link rel="stylesheet" href="/cotizaya-design.css?v=2">
 <script src="/cotizaya-theme.js?v=1"></script>
+  <script src="/js/quote-guard.js?v=2-conversores"></script>
 </head>
 <body>
 
@@ -334,7 +337,7 @@
     <h1>Bitcoin a<br><em>Peso Argentino</em></h1>
     <div class="live-badge">
       <div class="live-dot"></div>
-      Precio en tiempo real
+      Precio de referencia
     </div>
   </section>
 
@@ -348,19 +351,19 @@
       </div>
       <div class="ticker-right">
         <div class="ticker-change" id="btc-change">—</div>
-        <div class="ticker-change-label">Últimas 24hs</div>
+        <div class="ticker-change-label">USD · Últimas 24 h</div>
       </div>
       <div class="ticker-stats">
         <div class="stat-item">
-          <div class="stat-label">Máx 24hs</div>
+          <div class="stat-label">Fuente</div>
           <div class="stat-value" id="btc-high">—</div>
         </div>
         <div class="stat-item">
-          <div class="stat-label">Mín 24hs</div>
+          <div class="stat-label">ARS · 24 h</div>
           <div class="stat-value" id="btc-low">—</div>
         </div>
         <div class="stat-item">
-          <div class="stat-label">Actualizado</div>
+          <div class="stat-label">Fecha del dato (AR)</div>
           <div class="stat-value" id="btc-updated">—</div>
         </div>
       </div>
@@ -397,7 +400,7 @@
         <div class="field-label"><span>🇦🇷</span><span id="label-to">Pesos Argentinos (ARS)</span></div>
         <div class="result-box">
           <div class="result-label">Resultado</div>
-          <div class="result-value zero" id="result-value">0</div>
+          <div class="result-value zero" id="result-value" aria-live="polite">Esperando cotización</div>
           <div class="result-sub" id="result-sub"></div>
         </div>
       </div>
@@ -452,13 +455,13 @@
   <!-- SEO -->
   <section class="seo-section">
     <h2>Bitcoin en pesos argentinos — precio hoy</h2>
-    <p>El precio de Bitcoin se obtiene en tiempo real desde la API pública de CoinGecko. Para calcular el equivalente en pesos argentinos, multiplicamos el precio en dólares por el tipo de cambio oficial del dólar en Argentina.</p>
+    <p>Consultamos los precios de Bitcoin en USD y ARS publicados por CoinGecko, igual que en nuestra portada. Los valores son referencias del mercado cripto, no una promesa de compra o venta. La conversión en pesos utiliza directamente el dato BTC/ARS publicado; no se calcula con un tipo de dólar fijo.</p>
 
     <h2>Tabla de conversión: Bitcoin a pesos argentinos</h2>
-    <p>Estos son los montos más consultados de BTC a ARS, actualizados con el precio del momento:</p>
+    <p>Estos son los montos más consultados de BTC a ARS, calculados con el último precio válido de referencia:</p>
     <div class="rate-table-wrap">
       <table class="rate-table" id="rate-table">
-        <caption>Actualizado en tiempo real con el precio de CoinGecko</caption>
+        <caption>Cotización de referencia · CoinGecko</caption>
         <thead>
           <tr><th>Bitcoin (BTC)</th><th>Pesos argentinos (ARS)</th></tr>
         </thead>
@@ -475,11 +478,11 @@
     <div>
       <div class="faq-item">
         <div class="faq-q">¿Cuánto es 1 Bitcoin en pesos argentinos?</div>
-        <div class="faq-a">Podés verlo en la tabla de arriba o en el conversor, siempre actualizado con el precio en vivo de Bitcoin y el dólar oficial argentino.</div>
+        <div class="faq-a">Podés ver el valor BTC/ARS suministrado por CoinGecko arriba. Si la fuente no entrega un precio válido en pesos, no mostramos una conversión estimada.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Con qué frecuencia se actualiza el precio de Bitcoin?</div>
-        <div class="faq-a">El precio se actualiza cada vez que abrís o refrescás la página, consultando la API pública de CoinGecko en tiempo real. Bitcoin cotiza las 24 horas del día, los 7 días de la semana.</div>
+        <div class="faq-a">Consultamos CoinGecko al abrir la página y cada minuto. Bitcoin cotiza todos los días, pero la fuente puede demorar o no responder; se muestra la fecha real de su dato y solo calculamos con precios válidos.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Puedo comprar Bitcoin en Argentina?</div>
@@ -487,7 +490,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Por qué difiere el precio de Bitcoin en pesos según el exchange?</div>
-        <div class="faq-a">Cada exchange aplica su propio spread (diferencia entre compra y venta) y usa su propio tipo de cambio USD/ARS. Algunos usan el oficial, otros el MEP o un valor propio.</div>
+        <div class="faq-a">Cada exchange puede tener precios, comisiones y diferencias entre compra y venta propias. El precio de referencia de CoinGecko no garantiza el valor de una operación en un exchange.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Qué es mBTC?</div>
@@ -503,19 +506,14 @@
 
   <script>
     // ── STATE ──
-    let btcUsd = 0;
-    let arsOficial = 0;
+    let btcQuote = {usd:null,ars:null,usdChange:null,arsChange:null,fechaActualizacion:null};
+    let loaded = false;
     let currentMode = 'btc'; // btc | mbtc | sat
     let direction = 'from-btc'; // from-btc | from-ars
 
     // ── FORMAT ──
-    function fmtUsd(n) { return '$' + Number(n).toLocaleString('en-US', {minimumFractionDigits:0,maximumFractionDigits:0}); }
-    function fmtArs(n) { return '$' + Number(n).toLocaleString('es-AR', {minimumFractionDigits:0,maximumFractionDigits:0}); }
-    function fmtArsShort(n) {
-      if (n >= 1e9) return '$' + (n/1e9).toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2}) + 'B';
-      if (n >= 1e6) return '$' + (n/1e6).toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2}) + 'M';
-      return fmtArs(n);
-    }
+    function fmtUsd(n) { return '$' + Number(n).toLocaleString('es-AR', {minimumFractionDigits:0,maximumFractionDigits:2}); }
+    function fmtArs(n) { return '$' + Number(n).toLocaleString('es-AR', {minimumFractionDigits:0,maximumFractionDigits:2}); }
     function fmtNum(n, decimals=8) { return Number(n).toLocaleString('es-AR',{minimumFractionDigits:0,maximumFractionDigits:decimals}); }
 
     function formatInput(v) {
@@ -558,142 +556,79 @@
       return raw;
     }
     function getArsPerUnit() {
-      const arsPerBtc = btcUsd * arsOficial;
-      if (currentMode === 'btc') return arsPerBtc;
-      if (currentMode === 'mbtc') return arsPerBtc / 1000;
-      if (currentMode === 'sat') return arsPerBtc / 1e8;
-      return arsPerBtc;
+      if (!btcQuote.ars) return null;
+      return btcQuote.ars * getBtcFromInput(1);
     }
-
-    // ── LOAD DATA ──
+    function unavailableText() { return loaded ? "Cotización no disponible" : "Esperando cotización"; }
     async function loadAll() {
-      await Promise.all([loadBtcPrice(), loadArsRate()]);
+      btcQuote = await globalThis.CotizaYaQuotes.readBitcoin();
+      loaded = true;
       updateTicker();
       updateSatCalculator();
       convert();
-      buildRateTable(btcUsd * arsOficial);
+      buildRateTable(btcQuote.ars);
     }
-
     function buildRateTable(arsPerBtc) {
-      const amounts = [0.001, 0.01, 0.1, 0.5, 1, 2, 5, 10];
-      const tbody = document.getElementById('rate-table-body');
-      if (!tbody) return;
-      tbody.innerHTML = amounts.map(a => {
-        const result = a * arsPerBtc;
-        return '<tr><td class="rt-from">' + fmtNum(a, 3) + ' BTC</td><td class="rt-ars">$' + Math.round(result).toLocaleString('es-AR') + '</td></tr>';
-      }).join('');
+      const amounts=[0.001,0.01,0.1,0.5,1,2,5,10];
+      const tbody=document.getElementById("rate-table-body");
+      if (!arsPerBtc) { tbody.innerHTML='<tr><td colspan="2">Cotización BTC/ARS no disponible.</td></tr>'; return; }
+      tbody.innerHTML=amounts.map(a=>`<tr><td class="rt-from">${fmtNum(a,3)} BTC</td><td class="rt-ars">${fmtArs(a*arsPerBtc)}</td></tr>`).join("");
     }
-
-    async function loadBtcPrice() {
-      try {
-        const r = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true&include_high_24h=true&include_low_24h=true');
-        const d = await r.json();
-        btcUsd = d.bitcoin.usd || 0;
-        window._btcData = d.bitcoin;
-      } catch {
-        btcUsd = 95000; // fallback
-        window._btcData = { usd: 95000, usd_24h_change: 0, usd_24h_high: 95000, usd_24h_low: 93000 };
-      }
-    }
-
-    async function loadArsRate() {
-      // Intento 1: DolarAPI (datos en vivo)
-      try {
-        const r = await fetch('https://dolarapi.com/v1/dolares/oficial');
-        if (r.ok) {
-          const data = await r.json();
-          if (data.venta > 0) { arsOficial = data.venta; return; }
-        }
-      } catch(e) {}
-      // Intento 2: historial.json (fallback)
-      try {
-        const r = await fetch('/datos/historial.json');
-        const data = await r.json();
-        const latest = {};
-        for (const item of data) {
-          const src = (item.source||'').toLowerCase();
-          if (!latest[src]||item.date>latest[src].date) latest[src]=item;
-        }
-        arsOficial = latest['oficial']?.value_sell || 1462;
-      } catch { arsOficial = 1462; }
-    }
-
     function updateTicker() {
-      const d = window._btcData || {};
-      const arsPerBtc = btcUsd * arsOficial;
-
-      document.getElementById('btc-usd').textContent = fmtUsd(btcUsd);
-      document.getElementById('btc-usd').classList.remove('loading-shimmer');
-      document.getElementById('btc-ars-equiv').textContent = fmtArsShort(arsPerBtc) + ' ARS';
-
-      const change = d.usd_24h_change || 0;
-      const changeEl = document.getElementById('btc-change');
-      changeEl.textContent = (change >= 0 ? '+' : '') + change.toFixed(2) + '%';
-      changeEl.className = 'ticker-change ' + (change >= 0 ? 'up' : 'down');
-
-      document.getElementById('btc-high').textContent = d.usd_24h_high ? fmtUsd(d.usd_24h_high) : '—';
-      document.getElementById('btc-low').textContent  = d.usd_24h_low  ? fmtUsd(d.usd_24h_low)  : '—';
-
-      const now = new Date();
-      document.getElementById('btc-updated').textContent = now.toLocaleTimeString('es-AR', {hour:'2-digit',minute:'2-digit'});
+      const data=btcQuote;
+      const usdEl=document.getElementById("btc-usd");
+      usdEl.textContent=data.usd?"US"+fmtUsd(data.usd):"USD no disponible";
+      usdEl.classList.remove("loading-shimmer");
+      usdEl.classList.toggle("quote-unavailable",!data.usd);
+      document.getElementById("btc-ars-equiv").textContent=data.ars?fmtArs(data.ars)+" ARS":"ARS no disponible";
+      const changeEl=document.getElementById("btc-change"), change=data.usdChange;
+      const changeText=v=>Number.isFinite(v)?(v>=0?"+":"")+v.toFixed(2)+"%":"—";
+      changeEl.textContent=changeText(change);
+      changeEl.className="ticker-change"+(Number.isFinite(change)?(change>=0?" up":" down"):"");
+      document.getElementById("btc-high").textContent="CoinGecko";
+      document.getElementById("btc-low").textContent=changeText(data.arsChange);
+      document.getElementById("btc-updated").textContent=data.fechaActualizacion?globalThis.CotizaYaQuotes.dateLabel(data):"Sin dato";
     }
-
     function updateSatCalculator() {
-      const arsPerBtc = btcUsd * arsOficial;
-      const satAmounts = [1000, 10000, 100000, 1000000];
-      const ids = ['1k','10k','100k','1m'];
-      satAmounts.forEach((sats, i) => {
-        const btc = sats / 1e8;
-        const usd = btc * btcUsd;
-        const ars = btc * arsPerBtc / btcUsd * btcUsd; // = btc * arsPerBtc / btcUsd * btcUsd simplificado
-        const arsVal = btc * arsOficial * btcUsd / btcUsd * btcUsd; // simplificado: sats/1e8 * btcUsd * arsOficial
-        const arsCalc = (sats / 1e8) * btcUsd * arsOficial;
-        document.getElementById('sat-'+ids[i]).textContent = 'USD ' + usd.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:4});
-        document.getElementById('sat-'+ids[i]+'-ars').textContent = fmtArsShort(arsCalc);
+      const sats=[1000,10000,100000,1000000], ids=["1k","10k","100k","1m"];
+      sats.forEach((amount,i)=>{
+        const btc=amount/1e8;
+        document.getElementById("sat-"+ids[i]).textContent=btcQuote.usd?"USD "+(btc*btcQuote.usd).toLocaleString("es-AR",{minimumFractionDigits:2,maximumFractionDigits:4}):"USD no disponible";
+        document.getElementById("sat-"+ids[i]+"-ars").textContent=btcQuote.ars?fmtArs(btc*btcQuote.ars):"ARS no disponible";
       });
     }
-
-    // ── CONVERT ──
     function convert() {
-      if (!btcUsd || !arsOficial) return;
-      const raw = parseInput(document.getElementById('input-from').value);
-      const arsPerUnit = getArsPerUnit();
-      const arsPerBtc = btcUsd * arsOficial;
-
-      let result = 0;
-      let subText = '';
-
-      if (direction === 'from-btc') {
-        result = raw * arsPerUnit;
-        const btcAmount = getBtcFromInput(raw);
-        if (raw > 0) {
-          subText = '≈ USD ' + (btcAmount * btcUsd).toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
-          if (currentMode !== 'sat') {
-            subText += ' · ' + Math.round(btcAmount * 1e8).toLocaleString('es-AR') + ' SAT';
-          }
-        }
-      } else {
-        // from ARS
-        result = raw / arsPerUnit;
-        const btcResult = result / (currentMode==='btc'?1:currentMode==='mbtc'?1/1000:1/1e8);
-        if (raw > 0) subText = '≈ USD ' + (btcResult * btcUsd).toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+      const raw=parseInput(document.getElementById("input-from").value);
+      const rate=getArsPerUnit(), el=document.getElementById("result-value"), sub=document.getElementById("result-sub");
+      el.classList.remove("quote-unavailable");
+      sub.textContent="";
+      if (!Number.isFinite(raw) || raw<0) {
+        el.textContent="Monto no válido";el.classList.add("zero","quote-unavailable");return;
       }
-
-      const el = document.getElementById('result-value');
-      const subEl = document.getElementById('result-sub');
-
-      if (raw === 0) {
-        el.textContent = '0'; el.classList.add('zero'); subEl.textContent = '';
-      } else {
-        if (direction === 'from-btc') {
-          el.textContent = fmtArsShort(result);
-        } else {
-          const decimals = currentMode === 'sat' ? 0 : currentMode === 'mbtc' ? 5 : 8;
-          el.textContent = fmtNum(result, decimals) + ' ' + (currentMode === 'btc' ? 'BTC' : currentMode === 'mbtc' ? 'mBTC' : 'SAT');
-        }
-        el.classList.remove('zero');
-        subEl.textContent = subText;
+      // USD remains useful for a BTC amount even when the ARS quote is unavailable.
+      const usdText=btcAmount=>btcQuote.usd&&Number.isFinite(btcAmount*btcQuote.usd)
+        ?"≈ USD "+(btcAmount*btcQuote.usd).toLocaleString("es-AR",{minimumFractionDigits:2,maximumFractionDigits:2}):"";
+      if (!rate) {
+        el.textContent=unavailableText();
+        el.classList.add("zero","quote-unavailable");
+        if (raw>0&&direction==="from-btc") sub.textContent=usdText(getBtcFromInput(raw));
+        return;
       }
+      if (raw===0) {el.textContent="0";el.classList.add("zero");return;}
+      const result=direction==="from-btc"?raw*rate:raw/rate;
+      if (!Number.isFinite(result)) {el.textContent="Monto no válido";el.classList.add("zero","quote-unavailable");return;}
+      if (direction==="from-btc") {
+        el.textContent=fmtArs(result);
+        const btcAmount=getBtcFromInput(raw);
+        sub.textContent=usdText(btcAmount);
+        if (currentMode!=="sat"&&Number.isFinite(btcAmount*1e8))
+          sub.textContent+=(sub.textContent?" · ":"")+Math.round(btcAmount*1e8).toLocaleString("es-AR")+" SAT";
+      } else {
+        const decimals=currentMode==="sat"?0:currentMode==="mbtc"?5:8;
+        el.textContent=fmtNum(result,decimals)+" "+(currentMode==="btc"?"BTC":currentMode==="mbtc"?"mBTC":"SAT");
+        sub.textContent=usdText(getBtcFromInput(result));
+      }
+      el.classList.remove("zero");
     }
 
     // ── LABELS & CHIPS ──
@@ -765,7 +700,7 @@
     });
 
     // ── INIT ──
-    updateLabels(); updateChips(); loadAll();
+    updateLabels(); updateChips(); loadAll(); setInterval(loadAll,60*1000);
   </script>
 
 
