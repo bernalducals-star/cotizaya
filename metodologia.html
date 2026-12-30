@@ -41,37 +41,40 @@ th{font-weight:600}
 <div class="cz-subnav"><a class="volver" href="/">Volver a CotizaYa</a><button id="theme-toggle" type="button" aria-label="Cambiar tema"><span id="theme-icon"></span></button></div>
 
 <h1>Transparencia y metodología</h1>
-<p class="fecha">Última revisión: 25 de diciembre de 2026</p>
+<p class="fecha">Última revisión: 30 de diciembre de 2026</p>
 
 <p>CotizaYa muestra cotizaciones del dólar y otras monedas en Argentina, con conversores, historial y noticias económicas. Esta página explica, sin vueltas, de dónde sale cada cosa, qué parte se redacta con inteligencia artificial (IA) y qué límites tiene el sitio hoy.</p>
 
 <div class="nota">
-<p><strong>En resumen:</strong> los valores numéricos vienen de fuentes externas y no los inventa la IA. La IA se usa como asistencia para redactar notas, explicaciones y otros textos editoriales. El cierre histórico se calcula directamente con código. Hoy no todos esos textos pasan por revisión humana.</p>
+<p><strong>En resumen:</strong> los valores numéricos vienen de fuentes externas y no los inventa la IA. La IA se usa como asistencia para redactar notas y explicaciones. El cierre histórico se calcula directamente con código. El contenido editorial nuevo sigue un proceso de verificación de fuentes y cálculos; conservamos material anterior que no necesariamente pasó por esa revisión.</p>
 </div>
 
 <h2>De dónde salen los datos</h2>
 <ul>
 <li><strong>Cotizaciones del dólar</strong> (blue, oficial, MEP, CCL, tarjeta, mayorista): se consultan a <a href="https://dolarapi.com" rel="noopener">DolarAPI</a>.</li>
+<li><strong>Histórico blue y oficial:</strong> se conserva una copia de los registros de <a href="https://api.bluelytics.com.ar/v2/evolution.json" rel="noopener">Bluelytics</a>. El <a href="/historico/">selector histórico</a> permite consultar sus fechas, incluidas las que no tienen una ficha individual.</li>
+<li><strong>Otras monedas:</strong> DolarAPI para euro, real, peso uruguayo y peso chileno; <a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a> para paridades internacionales utilizadas en las estimaciones del peso mexicano y del euro blue. Los cruces se indican como estimaciones, con las fechas de ambos datos.</li>
 <li><strong>Criptomonedas:</strong> se consultan a <a href="https://www.coingecko.com" rel="noopener">CoinGecko</a>.</li>
 <li><strong>Últimos titulares:</strong> se toman de los feeds RSS de medios periodísticos. Cada titular enlaza a la nota original, que pertenece a su medio.</li>
 </ul>
 
 <h2>Qué calcula el sistema</h2>
-<p>Las diferencias entre cotizaciones (por ejemplo, la brecha entre el dólar blue y el oficial), las variaciones y las conversiones se calculan con código a partir de los datos anteriores. No las estima ni las escribe la IA.</p>
+<p>Las diferencias entre cotizaciones (por ejemplo, la brecha entre el dólar blue y el oficial), las variaciones y las conversiones se calculan con código a partir de los datos anteriores. No las estima ni las escribe la IA. Las cotizaciones y fechas de origen se identifican en las secciones correspondientes; cuando falta un dato válido o hay una inconsistencia detectada, las herramientas afectadas indican que ese dato no está disponible o en revisión y no fabrican una tasa.</p>
 
 <h2>Cómo se calcula el cierre histórico</h2>
-<p><strong>Cierres históricos:</strong> el último cierre disponible de blue y oficial se calcula con los valores de venta de ambas referencias para una misma fecha anterior al día en curso en Argentina. No utiliza IA. La brecha se expresa en pesos y como porcentaje del oficial. MEP y euro se consultan por separado.</p>
+<p><strong>Cierres históricos:</strong> el último cierre disponible de blue y oficial se calcula con los valores de venta de ambas referencias para una misma fecha anterior al día en curso en Argentina. No utiliza IA. La brecha se expresa en pesos y como porcentaje del oficial. MEP y euro se consultan por separado. La fecha del registro no implica que haya habido una rueda de mercado: los feriados y fines de semana pueden repetir valores. La brecha se calcula solo con datos válidos de ambos mercados.</p>
 <h2>Qué se redacta con IA</h2>
 <ul>
 
-<li><strong>Notas y explicaciones económicas:</strong> artículos sobre temas como el dólar, el monotributo o las percepciones, redactados con asistencia de IA.</li>
-<li><strong>Páginas históricas:</strong> incluyen párrafos contextuales generados con ayuda de scripts e IA, junto con los valores de cada fecha.</li>
+<li><strong>Artículos propios nuevos:</strong> partimos de datos verificables, documentamos fuentes y fechas, calculamos con código y contrastamos las cifras antes de publicar. La IA asiste en la redacción; la nota identifica su origen y distingue los hechos de los ejemplos. Un ejemplo es nuestro <a href="/noticias/brecha-dolar-blue-oficial-18-25-diciembre-2026/">análisis de la brecha del 18 al 25 de diciembre</a>.</li>
+<li><strong>Radar de titulares externos:</strong> separado de los artículos propios en <a href="/noticias/">Noticias</a>. Los titulares se seleccionan automáticamente de fuentes RSS y llevan al medio original.</li>
+<li><strong>Contenido anterior:</strong> incluye notas sobre temas como el monotributo o las percepciones y fichas históricas con párrafos contextuales generados con ayuda de scripts e IA. Es material legado, que no necesariamente pasó por el mismo proceso de verificación editorial nuevo.</li>
 </ul>
-<p>Las páginas que contienen texto redactado con IA lo indican con un aviso.</p>
+<p>En los artículos nuevos indicamos expresamente la asistencia de IA y las fuentes utilizadas.</p>
 
 <h2>Límites actuales</h2>
 <ul>
-<li>No todos los textos generados con IA son revisados por una persona antes de publicarse.</li>
+<li>No todos los textos antiguos generados con IA fueron revisados por una persona antes de publicarse. Los controles automatizados y la revisión de una nota nueva no garantizan que no pueda contener errores.</li>
 <li>Las fuentes externas pueden fallar o demorarse. Si una cotización no se actualiza, puede verse un valor anterior.</li>
 <li>El último cierre disponible describe lo que muestran los datos; no pretende explicar sus causas.</li>
 <li>El histórico de cotizaciones conserva los valores de cada fecha disponible; puede demorar en incorporar un cierre reciente.</li>
@@ -84,7 +87,7 @@ th{font-weight:600}
 <p>Si ves una cotización incorrecta, una cuenta mal hecha o un texto que no cuadra con los datos, escribinos a <a href="mailto:cotizayaargentina@gmail.com">cotizayaargentina@gmail.com</a> con el enlace de la página y qué viste. Corregimos lo que corresponda.</p>
 
 <h2>Publicidad</h2>
-<p>CotizaYa puede mostrar anuncios de Google AdSense. La publicidad no influye en las cotizaciones ni en el contenido. Más detalles en la <a href="/privacidad">política de privacidad</a>.</p>
+<p>CotizaYa puede mostrar anuncios de Google AdSense. La publicidad no influye en las cotizaciones ni en el contenido. Más detalles en la <a href="/privacy">política de privacidad</a>.</p>
 
 </main>
 </body>
