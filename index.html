@@ -386,6 +386,16 @@ body.cz-home.dark {
   .cz-home .vistazo-valor{overflow-wrap:normal}
   .cz-home .vistazo-card:nth-child(3) .vistazo-valor{font-size:clamp(16px,4.3vw,25px)}
 }
+/* Apoyo voluntario: bloque independiente al final, sin alterar las herramientas. */
+.cz-home .cz-support{margin:0 auto 24px;padding-inline:16px}
+.cz-home .cz-support-card{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;background:var(--card-bg);border:1px solid var(--border-color);border-radius:14px;padding:18px 20px;box-sizing:border-box}
+.cz-home .cz-support-copy{flex:1 1 280px;min-width:0}
+.cz-home .cz-support-copy h2{font-size:18px;line-height:1.3;color:var(--text-color);margin:0 0 5px}
+.cz-home .cz-support-copy p{font-size:14px;line-height:1.5;color:var(--muted-text);margin:0}
+.cz-home .cz-support-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:9px 16px;border:1px solid var(--accent);border-radius:9px;background:var(--accent);color:var(--cz-on-accent);font-size:14px;font-weight:700;text-align:center;text-decoration:none;box-sizing:border-box}
+.cz-home .cz-support-action:hover{text-decoration:underline;text-underline-offset:3px}
+.cz-home .cz-support-action:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:540px){.cz-home .cz-support-card{padding:16px;gap:12px}.cz-home .cz-support-action{width:100%}}
 @media(prefers-reduced-motion:reduce){.cz-home *,.cz-home *:before,.cz-home *:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 </style>
@@ -760,6 +770,16 @@ body.cz-home.dark {
         <h3>¿Cada cuánto se actualizan las cotizaciones?</h3>
         <p>Consultamos las cotizaciones cada minuto. Fuera de horario hábil puede seguir visible el último dato válido disponible. La fecha de origen puede ser anterior a la hora de consulta.</p>
       </article>
+    </div>
+  </section>
+
+  <section class="container cz-support" aria-labelledby="support-title">
+    <div class="cz-support-card">
+      <div class="cz-support-copy">
+        <h2 id="support-title">¿Te sirve CotizaYa?</h2>
+        <p>Tu aporte voluntario ayuda a mantener las herramientas gratuitas y a seguir mejorando el sitio.</p>
+      </div>
+      <a class="cz-support-action" href="https://matecito.co/cotizaya.ar" target="_blank" rel="noopener noreferrer" aria-label="Apoyá este proyecto en Matecito (abre en otra pestaña)">Apoyá este proyecto ↗</a>
     </div>
   </section>
 
