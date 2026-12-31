@@ -319,6 +319,7 @@
 <link rel="stylesheet" href="/cotizaya-design.css?v=2">
 <script src="/cotizaya-theme.js?v=1"></script>
   <script src="/js/quote-guard.js?v=2-conversores"></script>
+<script src="/js/offline-converters.js"></script>
 </head>
 <body>
 
@@ -561,7 +562,7 @@
     }
     function unavailableText() { return loaded ? "Cotización no disponible" : "Esperando cotización"; }
     async function loadAll() {
-      btcQuote = await globalThis.CotizaYaQuotes.readBitcoin();
+      btcQuote = await globalThis.CotizaYaOffline.readBitcoin();
       loaded = true;
       updateTicker();
       updateSatCalculator();
@@ -797,6 +798,7 @@
 </script>
 
 <script defer src="/js/copyright-year.js"></script>
+<script>window.addEventListener("online",loadAll);window.addEventListener("offline",loadAll);</script>
 </body>
 </html>
 
