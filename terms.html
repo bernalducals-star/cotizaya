@@ -326,12 +326,12 @@
   </div>
 
   <footer>
-    © <span id="yr"></span> CotizaYa · La información publicada es orientativa y no constituye asesoramiento financiero ·
+    © <span id="yr">2026</span> CotizaYa · La información publicada es orientativa y no constituye asesoramiento financiero ·
     <a href="/contact">Contacto</a> · <a href="/privacy">Privacidad</a>
   </footer>
 
   <script>
-    document.getElementById("yr").textContent = new Date().getFullYear();
+    document.getElementById("yr").textContent = new Intl.DateTimeFormat('es-AR', {timeZone: 'America/Argentina/Buenos_Aires', year: 'numeric'}).format(new Date());
   </script>
 </body>
 </html>
