@@ -231,6 +231,8 @@
 </script>
 <link rel="stylesheet" href="/cotizaya-design.css?v=1">
 <script src="/cotizaya-theme.js?v=1"></script>
+<script src="/js/quote-guard.js?v=2-conversores"></script>
+<script src="/js/offline-converters.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -367,7 +369,7 @@
       convert();
       try {
         const { getReferenceQuote } = await import('/js/cotizaciones-referencia.js?v=1');
-        const quote = await getReferenceQuote('UYU');
+        const quote = await globalThis.CotizaYaOffline.readReference('UYU',getReferenceQuote);
         currentRate = quote.rate;
         display.textContent = fmt(quote.rate);
         stamp.textContent = quote.label;
@@ -375,7 +377,7 @@
       } catch (error) {
         currentRate = null;
         display.textContent = 'No disponible';
-        stamp.textContent = 'No pudimos obtener un dato válido. Volvé a cargar la página para reintentar.';
+        stamp.textContent = 'No pudimos obtener un dato válido. Revisá si guardaste una cotización válida o volvé a cargar al conectarte.';
         const tbody = document.getElementById('rate-table-body');
         if (tbody) tbody.innerHTML = '<tr><td colspan="2">Cotización no disponible</td></tr>';
         console.warn('Cotización UYU no disponible', error);
@@ -533,6 +535,7 @@
 </script>
 
 <script defer src="/js/copyright-year.js"></script>
+<script>window.addEventListener("online",loadRates);window.addEventListener("offline",loadRates);</script>
 </body>
 </html>
 

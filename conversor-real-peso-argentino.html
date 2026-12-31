@@ -180,6 +180,7 @@
 <link rel="stylesheet" href="/cotizaya-design.css?v=2">
 <script src="/cotizaya-theme.js?v=1"></script>
   <script src="/js/quote-guard.js?v=2-conversores"></script>
+<script src="/js/offline-converters.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -309,7 +310,7 @@
 
     async function loadRates() {
       const guard=globalThis.CotizaYaQuotes;
-      const {brl}=await guard.readQuotes(["brl"]);
+      const {brl}=await globalThis.CotizaYaOffline.readQuotes(["brl"]);
       currentRate=brl.venta;
       loaded=true;
       const el=document.getElementById("rate-display");
@@ -458,6 +459,7 @@
 </script>
 
 <script defer src="/js/copyright-year.js"></script>
+<script>window.addEventListener("online",loadRates);window.addEventListener("offline",loadRates);</script>
 </body>
 </html>
 

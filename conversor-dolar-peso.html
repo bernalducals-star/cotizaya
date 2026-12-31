@@ -566,6 +566,7 @@
 <link rel="stylesheet" href="/cotizaya-design.css?v=2">
 <script src="/cotizaya-theme.js?v=1"></script>
   <script src="/js/quote-guard.js?v=1"></script>
+<script src="/js/offline-converters.js"></script>
 </head>
 <body>
 
@@ -781,7 +782,7 @@
 
     // ── LOAD RATES ──
     async function loadRates() {
-      quotes = await globalThis.CotizaYaQuotes.readQuotes(['blue','oficial','mep']);
+      quotes = await globalThis.CotizaYaOffline.readQuotes(['blue','oficial','mep']);
       Object.keys(rates).forEach(k => rates[k] = quotes[k]?.venta || null);
       updateRateDisplay();
       updateComparativa();
@@ -1029,6 +1030,7 @@
 </script>
 
 <script defer src="/js/copyright-year.js"></script>
+<script>window.addEventListener("online",loadRates);window.addEventListener("offline",loadRates);</script>
 </body>
 </html>
 
