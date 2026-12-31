@@ -48,7 +48,7 @@ const CONFIG = {
 };
 
 document.addEventListener("DOMContentLoaded", async () => { 
-  setText("year", new Date().getFullYear());
+  setText("year", new Intl.DateTimeFormat('es-AR', {timeZone: 'America/Argentina/Buenos_Aires', year: 'numeric'}).format(new Date()));
   initTheme();
   init();
 

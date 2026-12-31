@@ -58,7 +58,7 @@
 <button class="btn cz-news-more" id="more" hidden>Ver más titulares externos</button>
 </section>
 </main>
-<footer class="footer"><div class="container footer-inner"><a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a> · <a href="/contact.html">Contacto</a> · <a href="/metodologia">Metodología</a><p>© 2026 CotizaYa · Información orientativa, no constituye asesoramiento financiero.</p></div></footer>
+<footer class="footer"><div class="container footer-inner"><a href="/privacy.html">Privacidad</a> · <a href="/terms.html">Términos</a> · <a href="/contact.html">Contacto</a> · <a href="/metodologia">Metodología</a><p>© <span data-copyright-year>2026</span> CotizaYa · Información orientativa, no constituye asesoramiento financiero.</p></div></footer>
 <script>
 (function(){
 'use strict';
@@ -82,4 +82,5 @@ more.addEventListener('click',()=>{limit+=18;render()});
 fetch('/noticias/noticias.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('no disponible');return r.json()}).then(data=>{if(!Array.isArray(data))throw Error('formato inválido');rows=data.filter(x=>x&&typeof x.title==='string'&&x.title.trim()&&safeURL(x.link)).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));['todas',...new Set(rows.map(x=>x.category).filter(x=>typeof x==='string'&&x.trim()))].forEach(filterButton);render()}).catch(()=>{status.textContent='No pudimos cargar las noticias ahora. Probá de nuevo en unos minutos.'});
 })();
 </script>
+<script defer src="/js/copyright-year.js"></script>
 </body></html>
