@@ -10,3 +10,6 @@ http://www.cotizaya.ar/* https://cotizaya.ar/:splat 301
 /aprender/que-es-el-dolar-mep /que-es-el-dolar-mep 301
 /aprender/brecha-cambiaria/ /que-es-la-brecha-cambiaria 301
 /aprender/brecha-cambiaria /que-es-la-brecha-cambiaria 301
+
+/aprender /aprender/ 301
+/aprender.html /aprender/ 301
